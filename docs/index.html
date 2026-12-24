@@ -17,6 +17,7 @@
   textarea { width:100%; min-height:90px; margin-top:10px; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; }
   button { font:inherit; background:var(--brand); color:#fff; border:0; border-radius:8px; padding:9px 16px; cursor:pointer; }
   button.ghost { background:#fff; color:var(--brand); border:1px solid var(--brand); }
+  button:disabled { opacity:.4; cursor:default; }
   .note { font-size:14px; color:var(--muted); margin-top:8px; }
   .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin: 6px 0 14px; }
   .chip { border:1px solid var(--line); background:#fff; border-radius:999px; padding:4px 12px; font-size:14px; cursor:pointer; }
@@ -83,6 +84,7 @@
     </details>
     <h2>Open now and right for you <span class="count" id="bestCount"></span></h2>
     <div id="best"></div>
+    <div class="bar" id="pager" style="justify-content:center"></div>
   </div>
   <p class="note" id="updated"></p>
   <details class="fail" id="failBox" hidden><summary>Pages that could not be read today</summary><ul id="fails"></ul></details>
@@ -108,7 +110,7 @@ async function embed(texts) {                       // meaning vectors, one per 
 const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
 const chunksOf = text => { const c = text.replace(/\s+/g, " ").trim(), out = [];
   for (let i = 0; i < c.length; i += 450) out.push(c.slice(Math.max(0, i - 60), i + 450)); return out.slice(0, 30); };
-let SEMANTIC = true, SHOWN = [];
+let SEMANTIC = true, SHOWN = [], PAGE = 0, PAGE_SIZE = 25, LAST_KEY = "";
 const VERDICT_ORDER = { exact: 0, good: 1, partial: 2, no: 3 };
 const AI_SCHEMA = { type: "object", properties: {
   verdict: { type: "string", enum: ["exact", "good", "partial", "no"] }, reason: { type: "string" },
@@ -241,10 +243,20 @@ function render() {
   if ($("aiHideNo") && $("aiHideNo").checked) jobs = jobs.filter(j => !(j._ai && j._ai.verdict === "no"));
   jobs.sort(sortMode === "match" ? (a, b) => ((VERDICT_ORDER[a._ai?.verdict] ?? 1.5) - (VERDICT_ORDER[b._ai?.verdict] ?? 1.5)) || (b._m.rank - a._m.rank)
                                  : (a, b) => (a.closing || "9999").localeCompare(b.closing || "9999"));
-  SHOWN = jobs.slice(0, 40);
-  $("best").innerHTML = jobs.slice(0, 40).map(j => card(j, true)).join("") ||
+  SHOWN = jobs.slice(0, 40);                       // the AI check reads the best 40 of the whole list, whatever page you are on
+  const key = [q, catFilter, [...pickedRegions].join(), $("anywhere").checked, $("showAll").checked, $("avoid").value, sortMode, $("aiHideNo").checked, PAGE_SIZE].join("|");
+  if (key !== LAST_KEY) { PAGE = 0; LAST_KEY = key; }  // a new filter or search starts again at page 1
+  const pages = Math.max(1, Math.ceil(jobs.length / PAGE_SIZE));
+  PAGE = Math.min(PAGE, pages - 1);
+  const from = PAGE * PAGE_SIZE;
+  $("best").innerHTML = jobs.slice(from, from + PAGE_SIZE).map(j => card(j, true)).join("") ||
     `<div class="empty">No open notices fit this resume right now. New ones are checked every morning.</div>`;
   $("bestCount").textContent = `(${jobs.length})`;
+  $("pager").innerHTML = jobs.length <= 0 ? "" :
+    `<button class="ghost" data-p="prev" ${PAGE === 0 ? "disabled" : ""}>← Previous</button>
+     <span class="note">Showing ${from + 1}–${Math.min(from + PAGE_SIZE, jobs.length)} of ${jobs.length} · page ${PAGE + 1} of ${pages}</span>
+     <button class="ghost" data-p="next" ${PAGE >= pages - 1 ? "disabled" : ""}>Next →</button>
+     <select id="pageSize">${[10, 25, 50, 100].map(n => `<option value="${n}" ${n === PAGE_SIZE ? "selected" : ""}>${n} per page</option>`).join("")}</select>`;
   $("sortBtn").textContent = sortMode === "match" ? "Sort: best match" : "Sort: closing soonest";
 }
 
@@ -393,6 +405,8 @@ async function makeJudge(provider) {
 
 $("aiProvider").onchange = () => { const v = $("aiProvider").value; $("aiOllama").hidden = v !== "ollama"; $("aiOpenrouter").hidden = v !== "openrouter"; };
 if (localStorage.getItem("orKey")) { $("orKey").value = localStorage.getItem("orKey"); $("orRemember").checked = true; }
+$("pager").onclick = e => { const d = e.target.dataset.p; if (!d) return; PAGE += d === "next" ? 1 : -1; render(); $("best").scrollIntoView({ behavior: "smooth", block: "start" }); };
+$("pager").onchange = e => { if (e.target.id === "pageSize") { PAGE_SIZE = +e.target.value; render(); } };
 $("aiHideNo").onchange = () => PROFILE && render();
 $("aiRun").onclick = async () => {
   if (!PROFILE) { $("aiStatus").textContent = "Upload a resume first."; return; }
