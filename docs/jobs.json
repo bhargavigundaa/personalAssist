@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:39+05:30",
+ "generated": "2026-12-24T14:23+05:30",
  "sources_ok": 28,
  "sources_total": 50,
  "failed": [
@@ -65,7 +65,7 @@
   },
   {
    "source": "Indian Bank",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.indianbank.in', port=443): Max retries exceeded with url: /career/ (Caused by ConnectTimeo"
+   "reason": "0 links found (page may be JavaScript-rendered)"
   },
   {
    "source": "UCO Bank",
@@ -73,7 +73,7 @@
   },
   {
    "source": "Bank of Maharashtra",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='bankofmaharashtra.in', port=443): Max retries exceeded with url: /current-openings (Caused by "
+   "reason": "ConnectionError: HTTPSConnectionPool(host='bankofmaharashtra.in', port=443): Max retries exceeded with url: /current-openings (Caused by "
   },
   {
    "source": "Punjab & Sind Bank",
@@ -1645,6 +1645,19 @@
    ]
   },
   {
+   "title": "Lead Financial Services",
+   "context": "Lead Financial Services | Mumbai | Division: Relationship Management & Key Initiatives Place of posting: Mumbai Experience: 5 -8years of work experience Qualification: Graduation (preferably BE/B.Tech + Post Graduation (MBA Preferred) Key responsibilities: \\u2022 Relationship Management : Actively manage relationships with Large Corp",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
    "title": "EA to Executive Director -Growth",
    "context": "EA to Executive Director -Growth | Mumbai | Executive Assistant (EA) - Job Description Job Title Executive Assistant (EA) Reporting To Managing Director & CEO / Executive Director / Senior Leadership Executive Role Purpose The Executive Assistant provides high-level administrative, operational and coordination support to the MD/CEO or assigne",
    "url": "https://careers.npci.org.in/jobs/Careers",
@@ -1686,19 +1699,6 @@
   {
    "title": "Senior Associate Relationship Management (BIU)",
    "context": "Senior Associate Relationship Management (BIU) | Mumbai | About the Role We are looking for a proactive and detail-oriented individual to support strategic initiatives across the digital payments ecosystem. The role involves working closely with banks, internal product teams, business stakeholders, and ecosystem partners to track project progress, drive pa",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Lead Financial Services",
-   "context": "Lead Financial Services | Mumbai | Role Name \\u2013 Financial Services Division: Relationship Management & Key Initiatives Place of Posting: Mumbai Experience: 5 to10 years of relevant work experience Qualification: BE/B.Tech (Preferred) / Post Graduation (MBA preferred) Role Summary NPCI is seeking a Lead \\u2013 Financial Services t",
    "url": "https://careers.npci.org.in/jobs/Careers",
    "source": "NPCI careers",
    "category": "tech",
@@ -2115,19 +2115,6 @@
   {
    "title": "Senior Associate Customer Success",
    "context": "Senior Associate Customer Success | Mumbai | Key Responsibilities A) Operational Excellence & Bank Engagement Monitor and address day-to-day operational issues between internal teams and member banks; act as the SPOC for operational queries and escalations. Drive performance improvement initiatives for major banks through Root Cause Analysis (",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Solutions",
-   "context": "Senior Associate Solutions | Mumbai | Job Title: Senior Associate \\u2013 Solutions (Interoperability) Division: Project Delivery Years of Experience : 2 to 6 years Education : B.E/B.Tech with Professional degrees like MBA, MCA or equivalent Location : Goregaon East, Mumbai Fulltime Permanent Role Job Responsibilities Engagement begins w",
    "url": "https://careers.npci.org.in/jobs/Careers",
    "source": "NPCI careers",
    "category": "tech",
@@ -3103,8 +3090,8 @@
    "regions": []
   },
   {
-   "title": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147654407 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
-   "context": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147654407 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+   "title": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147749367 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+   "context": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147749367 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
    "url": "https://www.planetecomsolutions.com/",
    "source": "UCO Bank",
    "category": "bank",

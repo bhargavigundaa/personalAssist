@@ -95,18 +95,29 @@ def load_config():
     return cfg, sources
 
 
-def fetch(url):
-    """Return (html, note). Falls back to unverified SSL for broken govt certificates."""
+def fetch(url, max_seconds=45):
+    """Return (html, note). Falls back to unverified SSL for broken govt certificates.
+    `requests` only limits the wait BETWEEN bytes, so a site that drips data could hang for ever: cap the total time too."""
+    import time
     last = None
     for attempt in range(2):
         for verify in (True, False):
             try:
-                r = requests.get(url, headers={"User-Agent": UA}, timeout=20, verify=verify)
+                t0 = time.monotonic()
+                r = requests.get(url, headers={"User-Agent": UA}, timeout=(8, 15), verify=verify, stream=True)
                 r.raise_for_status()
-                return r.text, ("ssl-unverified" if not verify else "")
+                body = bytearray()
+                for chunk in r.iter_content(65536):
+                    body += chunk
+                    if time.monotonic() - t0 > max_seconds or len(body) > 12_000_000:
+                        raise requests.exceptions.Timeout(f"gave up after {max_seconds}s / 12 MB")
+                r.encoding = r.encoding or r.apparent_encoding
+                return bytes(body).decode(r.encoding or "utf-8", errors="replace"), ("ssl-unverified" if not verify else "")
             except requests.exceptions.SSLError as e:
                 last = e
                 continue  # retry with verify=False
+            except requests.exceptions.ConnectTimeout as e:
+                raise e   # host unreachable: a second attempt only wastes time
             except requests.RequestException as e:
                 last = e
                 break
@@ -127,7 +138,7 @@ def pdf_posts(page_url, closing_dmy, parent_title):
         pdfs = [u for u in pdfs if re.search(r"advertis|advt", u, re.I)] or pdfs
         if not pdfs:
             return []
-        r = requests.get(urljoin(page_url, pdfs[0]), headers={"User-Agent": UA}, timeout=40)
+        r = requests.get(urljoin(page_url, pdfs[0]), headers={"User-Agent": UA}, timeout=(8, 30))
         r.raise_for_status()
         text = "\n".join(p.extract_text() or "" for p in PdfReader(BytesIO(r.content)).pages)
     except Exception:  # noqa: BLE001 - enrichment is best effort
