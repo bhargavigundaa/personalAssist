@@ -705,6 +705,25 @@
   "tier": "listed",
   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12"
  },
+ "1e2450a1d3975eb6a8c972c3505928b9b1776dea": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-24",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147755887 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
+ },
  "1e7f419caf0d6d3c122c4b8e7c63413a764917d6": {
   "baseline": true,
   "category": "bank",

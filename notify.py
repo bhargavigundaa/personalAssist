@@ -274,6 +274,14 @@ def score_link(link, category, cfg):
 
 
 def run_source(src, cfg):
+    import time
+    t0 = time.monotonic()
+    res = _run_source(src, cfg)
+    print(f"  {time.monotonic() - t0:5.1f}s  {src['name']}: {res['error'] or str(len(res['links'])) + ' links'}", file=sys.stderr, flush=True)
+    return res
+
+
+def _run_source(src, cfg):
     res = {"source": src, "links": [], "error": None, "note": ""}
     try:
         html, note = fetch(src["url"])
@@ -421,6 +429,26 @@ def main():
 
     docs = ROOT / "docs"
     docs.mkdir(exist_ok=True)
+
+    # A source that failed today (blocked, slow, down) keeps its last known openings, so one bad day does not erase them.
+    errored = {r["source"]["name"] for r in results if r["error"]}
+    prev_path = docs / "jobs.json"
+    if errored and prev_path.exists():
+        try:
+            prev = json.loads(prev_path.read_text())["jobs"]
+        except (ValueError, KeyError):
+            prev = []
+        keep_undated_after = (today - timedelta(days=7)).isoformat()
+        kept = 0
+        for j in prev:
+            if j["source"] not in errored:
+                continue
+            still_open = j["closing"] >= today.isoformat() if j["closing"] else j["first_seen"] >= keep_undated_after
+            key = hashlib.sha1(f"{j['url']}|{j['title']}".encode()).hexdigest()
+            if still_open and key not in jobs:
+                jobs[key] = {**j, "carried_over": True}
+                kept += 1
+        print(f"Kept {kept} earlier listings from {len(errored)} sources that failed today.", file=sys.stderr)
     (docs / "jobs.json").write_text(json.dumps({
         "generated": now.isoformat(timespec="minutes"),
         "sources_ok": len(results) - sum(1 for r in results if r["error"]),

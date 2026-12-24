@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T14:26+05:30",
- "sources_ok": 23,
+ "generated": "2026-12-24T14:42+05:30",
+ "sources_ok": 28,
  "sources_total": 50,
  "failed": [
   {
@@ -9,7 +9,7 @@
   },
   {
    "source": "UIDAI work with UIDAI",
-   "reason": "HTTPError: 404 Client Error: Not Found for url: https://uidai.gov.in/en/about-uidai/work-with-uidai"
+   "reason": "SSLError: HTTPSConnectionPool(host='uidai.gov.in', port=443): Max retries exceeded with url: /en/about-uidai/work-with-uidai (Caus"
   },
   {
    "source": "NIC recruitment",
@@ -36,16 +36,8 @@
    "reason": "fetched with ssl-unverified (works, but certificate is broken)"
   },
   {
-   "source": "Digital India Corp ORA",
-   "reason": "HTTPError: 403 Client Error: Forbidden for url: https://ora.digitalindiacorporation.in/"
-  },
-  {
-   "source": "DRDO RAC",
-   "reason": "ConnectionError: HTTPSConnectionPool(host='rac.gov.in', port=443): Max retries exceeded with url: /index.php?lang=en&id=0 (Caused by NewC"
-  },
-  {
    "source": "RailTel careers",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.railtelindia.com', port=443): Max retries exceeded with url: /careers.html (Caused by Conn"
+   "reason": "ConnectionError: HTTPSConnectionPool(host='www.railtelindia.com', port=443): Max retries exceeded with url: /careers.html (Caused by Name"
   },
   {
    "source": "BDL careers",
@@ -53,19 +45,11 @@
   },
   {
    "source": "Coal India careers",
-   "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.coalindia.in/careers/"
+   "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.coalindia.in/careers/"
   },
   {
    "source": "SSC notices",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='ssc.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPS"
-  },
-  {
-   "source": "TGPSC direct recruitment",
-   "reason": "HTTPError: 403 Client Error: Forbidden for url: https://websitenew.tgpsc.gov.in/directRecruitment"
-  },
-  {
-   "source": "Telangana ITE&C",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='it.telangana.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErr"
+   "reason": "0 links found (page may be JavaScript-rendered)"
   },
   {
    "source": "T-Hub careers",
@@ -81,7 +65,7 @@
   },
   {
    "source": "Indian Bank",
-   "reason": "0 links found (page may be JavaScript-rendered)"
+   "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.indianbank.in', port=443): Max retries exceeded with url: /career/ (Caused by ConnectTimeo"
   },
   {
    "source": "UCO Bank",
@@ -101,11 +85,7 @@
   },
   {
    "source": "NVS recruitment",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='navodaya.gov.in', port=443): Max retries exceeded with url: /nvs/en/Recruitment/Recruitment-No"
-  },
-  {
-   "source": "TSEMRS",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='tsemrs.telangana.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
+   "reason": "0 links found (page may be JavaScript-rendered)"
   },
   {
    "source": "KV Gachibowli",
@@ -717,6 +697,171 @@
    "url": "https://www.canarabank.bank.in/documents/d/guest/designated-officers-1",
    "source": "Canara Bank",
    "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Defence Research and Development Organisation Recruitment & Assessment Centre (RAC) Search",
+   "context": "Defence Research and Development Organisation Recruitment & Assessment Centre (RAC) Search",
+   "url": "https://india.gov.in",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Selection for PG",
+   "context": "Programmes Recruitment Assessment Selection for PG LDCE",
+   "url": "https://rac.gov.in/content.php?lang=en&id=41",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Programmes Recruitment Assessment Selection for PG LDCE",
+   "context": "Programmes Recruitment Assessment Selection for PG LDCE",
+   "url": "https://rac.gov.in/content.php?lang=en&id=17",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Career Opportunity",
+   "context": "Career Opportunity Direct Recruitment Lateral Entry",
+   "url": "Javascript:void(0);",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Direct Recruitment",
+   "context": "Career Opportunity Direct Recruitment Lateral Entry",
+   "url": "https://rac.gov.in/content.php?lang=en&id=62",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Lateral Entry",
+   "context": "Career Opportunity Direct Recruitment Lateral Entry",
+   "url": "https://rac.gov.in/content.php?lang=en&id=16",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Brief Advertisement",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157_brief.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Frequently Asked Questions - Administrative",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157_faq.pdf?ver=2",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Frequently Asked Questions - Technical",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/drdo/public/advt_157_faq_technical.pdf?ver=1",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Pay Equivalence Matrix",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157_payEquivalence_v1.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Tentative Schedule",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157_calendar04.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Advertisement Tentative Schedule",
+   "context": "Advertisement Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_156_v3.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Advertisement Pay Equivalence Criteria Tentative Schedule",
+   "context": "Advertisement Pay Equivalence Criteria Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_154.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Pay Equivalence Criteria",
+   "context": "Advertisement Pay Equivalence Criteria Tentative Schedule",
+   "url": "https://rac.gov.in/download/payEquivalenceCriteria_advt154.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
    "first_seen": "2026-12-24",
    "closing": null,
    "exam": false,
@@ -2642,6 +2787,162 @@
    "regions": []
   },
   {
+   "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
+   "context": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS Start Date: 23/12/2026 End Date 20/01/2027 05:00 PM Exam Date",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+   "context": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS Start Date: 30/10/2026 End Date 27/11/2026 05:00 PM Exam Date",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "06/G/TP/2026 - GENERAL RECRUITMENT TO THE POST OF TOWN PLANNING ASSISTANT IN TOWN AND COUNTRY PLANNING DEPARTMENT",
+   "context": "06/G/TP/2026 - GENERAL RECRUITMENT TO THE POST OF TOWN PLANNING ASSISTANT IN TOWN AND COUNTRY PLANNING DEPARTMENT Start Date: 15/07/2026 End Date 22/08/2026 05:00 PM Exam Date 28/12/2026",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGSUNBVElPTi1UT1dOLVBMQU5OSU5HLUFTU1QyMDI2MDcxMDE2NTcxNC5wZGY=r95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "05/G/TP/2026 - DIRECT RECRUITMENT FOR THE POST OF ASSISTANT DIRECTOR OF TOWN PLANNING IN TOWN AND COUNTRY PLANNING DEPARTMENT",
+   "context": "05/G/TP/2026 - DIRECT RECRUITMENT FOR THE POST OF ASSISTANT DIRECTOR OF TOWN PLANNING IN TOWN AND COUNTRY PLANNING DEPARTMENT Start Date: 10/07/2026 End Date 17/08/2026 05:00 PM Exam Date 29/12/2026",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA1LUctTk9USUZJQ0FUSU9OLUFTU1QtRElSLVRPV04tUExBTklORzIwMjYwNzE2MTYwODI5LnBkZg==r95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "03/OG/SD/2026 - GENERAL RECRUITMENT FOR THE POST OF SEED CERTIFICATION OFFICER IN TELANGANA SEED & ORGANIC CERTIFICATION AUTHORITY",
+   "context": "03/OG/SD/2026 - GENERAL RECRUITMENT FOR THE POST OF SEED CERTIFICATION OFFICER IN TELANGANA SEED & ORGANIC CERTIFICATION AUTHORITY Start Date: 07/07/2026 End Date 12/08/2026 05:00 PM Exam Date 30/12/2026",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGSUNBVElPTi1TRUVELUNFUlRJLU9GRklDRVIgKDEpMjAyNjA3MDIxNzIzMzIucGRmr95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "03/G/SE/2026 - GENERAL RECRUITMENT FOR THE POST OF DEPUTY EDUCATIONAL OFFICERS / GAZETTED HEAD MASTER GRADE-I IN SCHOOL EDUCATION DEPARTMENT",
+   "context": "03/G/SE/2026 - GENERAL RECRUITMENT FOR THE POST OF DEPUTY EDUCATIONAL OFFICERS / GAZETTED HEAD MASTER GRADE-I IN SCHOOL EDUCATION DEPARTMENT Start Date: 12/06/2026 End Date 19/07/2026 05:00 PM Exam Date 12/11/2026 & 13/11/2026",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL0RZLUUtTy1OT1RJRk4yMDI2MjAyNjA2MDUxODQ1NTkucGRmr95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Notifications for All Recruitments",
+   "context": "Notifications for All Recruitments",
+   "url": "https://websitenew.tgpsc.gov.in/directRecruitment",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Hon'ble Minister",
+   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
+   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=1&T=Honourable Minister",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "State Officers",
+   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
+   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=2&T=State Officers",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Regional Officers",
+   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
+   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=3&T=Regional Officers",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "School Principals",
+   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
+   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=4&T=District Officers",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Admisison into VIth Class and Backlog Vacancies in TGEMRS Institutions Apply Online",
+   "context": "Announcements Admisison into VIth Class and Backlog Vacancies in TGEMRS Institutions Apply Online",
+   "url": "https://tgemrs.aptonline.in/tgemrs/",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
    "title": "Engagement of AI/ML Advisor and Cyber Security Advisor on Contractual Basis>Advertisement No. HO/HRM/RECR/2026-27/COM-04",
    "context": "Engagement of AI/ML Advisor and Cyber Security Advisor on Contractual Basis>Advertisement No. HO/HRM/RECR/2026-27/COM-04",
    "url": "https://www.ucobank.com/documents/20120/1243995/Advertisement+AI-ML+%26+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923",
@@ -2785,8 +3086,8 @@
    "regions": []
   },
   {
-   "title": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147751843 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
-   "context": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147751843 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+   "title": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147755887 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+   "context": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147755887 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
    "url": "https://www.planetecomsolutions.com/",
    "source": "UCO Bank",
    "category": "bank",
