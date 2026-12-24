@@ -349,11 +349,20 @@ def find_regions(blob, default=None):
     return found or ([default] if default else [])
 
 
+NOT_A_JOB = re.compile(
+    r"regulatory disclosures?|frequently asked|\bFAQs?\b|pay equivalence|tentative schedule|public sector banks|insurance companies|"
+    r"financial institutions|door-?step|over \d+ lakhs?|know your|governing council|management structure|hon'?ble|school principals|"
+    r"you are here|post your query|other functionaries|^advertisements?\b|^apply now|archives|^career opportunity|selection for pg|"
+    r"^brief advertisement|^check latest updates|^lateral entry$|^crp (clerical|specialist)|view all|^other ongoing", re.I)
+
+
 def public_item(link, category, cfg, default_region=None):
     """Generic (not personal) listing: any still-open, job-looking row."""
     blob = f"{link['text']} {link['context']}"
     if cfg["exclude"].search(blob) or not JOB_LIKE.search(blob) or len(link["text"]) < 12:
         return None
+    if NOT_A_JOB.search(link["text"]):
+        return None   # menu items, FAQs, schedules, about-us pages: not a vacancy
     status, closing = posting_status(blob, cfg["today"])
     if status in ("closed", "stale"):
         return None

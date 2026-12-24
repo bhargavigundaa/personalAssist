@@ -23,6 +23,18 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/23062026_SBI+_+Detailed+Advt.+PO+26-27_09+-+Hindi.pdf/0f0ff4e1-2ef6-1e3f-719f-bb95ec1a2e13?t=1782216346313"
  },
+ "022912e3440a3ed1308d498e16c0cbdf78db94fe": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2026-12-24",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "Bank of Baroda",
+  "text": "Recruitment of Financial Literacy Counsellor on Contractual Basis",
+  "tier": "listed",
+  "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-financial-literacy-counsellor-on-contractual-basis-15-01"
+ },
  "02e6c1933e944f0d325e7cb2a059e59bcc057e7e": {
   "baseline": true,
   "category": "bank",
@@ -240,6 +252,25 @@
   "text": "5. Work Assistant (Technical) - IT IT \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
   "tier": "listed",
   "url": "https://recruitment.tifrh.res.in/apply-now/15"
+ },
+ "0ace89904ddcf9d2e136d5c9a8407c110dd724bc": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-24",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147796432 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
  },
  "0b0592337772816e8537b80f901a506ef00919f0": {
   "baseline": false,
@@ -981,6 +1012,24 @@
   "text": "Senior Associate Tech Relationship Management",
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers"
+ },
+ "2d9a833d36e3a3ece744044eb887983a4dbd21c0": {
+  "baseline": false,
+  "category": "bank",
+  "closing": "2026-12-31",
+  "first_seen": "2026-12-24",
+  "flags": [
+   "closes 31 Dec 2026"
+  ],
+  "matched": [
+   "CADRE ",
+   "SPECIALIST CADRE OFFICER"
+  ],
+  "score": 2,
+  "source": "SBI careers",
+  "text": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO:CRPD/SCO/2026-27/33 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTI",
+  "tier": "main",
+  "url": "https://sbi.co.in/documents/77530/57941334/24122026_SBI+-+CRPD-SCO-2026-27_33+-+Hindi.pdf/9fdab78b-3454-511d-455c-145ef7e78708?t=1798106437628"
  },
  "2e9866a4f366fcc73918110cdb8e1c59f09e350b": {
   "baseline": false,
@@ -4124,6 +4173,24 @@
   "text": "Brief Advertisement",
   "tier": "listed",
   "url": "https://rac.gov.in/download/advt_157_brief.pdf"
+ },
+ "aac2653120255c5c1c5e58f73f051cf300d607ba": {
+  "baseline": false,
+  "category": "bank",
+  "closing": "2026-12-31",
+  "first_seen": "2026-12-24",
+  "flags": [
+   "closes 31 Dec 2026"
+  ],
+  "matched": [
+   "CADRE ",
+   "SPECIALIST CADRE OFFICER"
+  ],
+  "score": 2,
+  "source": "SBI careers",
+  "text": "RECRUITMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO: CRPD/SCO/2026-27/35 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVER",
+  "tier": "main",
+  "url": "https://sbi.co.in/documents/77530/57941334/24122026_SBI+-+CRPD-SCO-2026-27_35+-+Hindi.pdf/7b070bb4-a652-2340-d552-6499d4869dfa?t=1798108160189"
  },
  "aae2046f2ff35a3a72f0f5dbd903f4903811c199": {
   "baseline": false,
