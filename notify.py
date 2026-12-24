@@ -353,7 +353,7 @@ NOT_A_JOB = re.compile(
     r"regulatory disclosures?|frequently asked|\bFAQs?\b|pay equivalence|tentative schedule|public sector banks|insurance companies|"
     r"financial institutions|door-?step|over \d+ lakhs?|know your|governing council|management structure|hon'?ble|school principals|"
     r"you are here|post your query|other functionaries|^advertisements?\b|^apply now|archives|^career opportunity|selection for pg|"
-    r"^brief advertisement|^check latest updates|^lateral entry$|^crp (clerical|specialist)|view all|^other ongoing", re.I)
+    r"web information manager|shortlist\w*|certification programmes?|development programmes?|professors? of practice|^registration \(click|^brief advertisement|^check latest updates|^lateral entry$|^crp (clerical|specialist)|view all|^other ongoing", re.I)
 
 
 def public_item(link, category, cfg, default_region=None):

@@ -50,7 +50,7 @@
     <div class="drop" id="drop"><b>Choose one or more resumes</b> or drop them here<br><span class="note">PDF or text files. Add several (for example a teaching and a tech resume) and each job shows the resume that fits it best. Read in your browser only, never uploaded.</span></div>
     <input type="file" id="file" accept=".pdf,.txt,.md" multiple hidden>
     <div style="margin-top:10px"><label class="note">Roles you want (optional, comma separated)<input type="text" id="wants" placeholder="e.g. Specialist Officer in a bank, Scientific Officer IT" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit"></label></div>
-    <div style="margin-top:8px"><label class="note">Never show jobs with these words in the title (comma separated)<input type="text" id="avoid" value="marketing, java, QA, testing, tester, support, helpdesk, networking, sales, procurement" placeholder="e.g. marketing, sales, procurement" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit"></label></div>
+    <div style="margin-top:8px"><label class="note">Never show jobs with these words in the title (comma separated)<input type="text" id="avoid" value="marketing, java, QA, testing, tester, support, helpdesk, infra, infrastructure, network, networking, sales, procurement, database, DBA, administrator" placeholder="e.g. marketing, sales, procurement" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit"></label></div>
     <details style="margin-top:10px"><summary class="note" style="cursor:pointer">Or paste your resume text</summary>
       <textarea id="paste" placeholder="Paste resume text here"></textarea>
       <button id="usePaste" style="margin-top:8px">Match jobs</button>
@@ -63,7 +63,7 @@
     <div class="bar" id="cats"></div>
     <div class="bar"><b>Location:</b><span id="regions"></span>
       <label class="note" style="margin:0 0 0 8px"><input type="checkbox" id="anywhere" checked> Include jobs with no city stated</label></div>
-    <div class="bar"><input type="search" id="q" placeholder="Search ALL open notices (e.g. TIFR, SBI, engineer)"><label class="note" style="margin:0"><input type="checkbox" id="showAll"> Show all open notices</label><button class="ghost" id="sortBtn">Sort: best match</button></div>
+    <div class="bar"><input type="search" id="q" placeholder="Search ALL open notices (e.g. TIFR, SBI, engineer)"><label class="note" style="margin:0"><input type="checkbox" id="showAll"> Show all open notices</label><label class="note" style="margin:0"><input type="checkbox" id="broad"> Include looser matches</label><button class="ghost" id="sortBtn">Sort: best match</button></div>
     <details class="box aibox" id="aiBox"><summary><b>AI check (optional)</b>: let a language model read each notice against your resume</summary>
       <label>Run the AI with
         <select id="aiProvider">
@@ -212,6 +212,39 @@ function card(j, top) {
     ${ai}<a class="open" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">Open official notice ↗</a></div>`;
 }
 
+// Strict gate: a job is shown only if its TITLE is a senior/lead role AND it is in an IT / digital / fintech domain (tech resumes),
+// or a teacher post (teaching resumes). Meaning-matching only ranks what passes; it can no longer let loose matches in.
+const SENIOR_TITLE = /\b(manager|lead|head|director|architect|principal|chief|vice[- ]president|dvp|avp|agm|dgm|specialist (cadre )?officers?|scientific officers?|scientists?|executives?|sme|consultant|cto|senior(?! (associate|assistant|clerk|technician))|sr\.?(?! (associate|assistant)))\b/i;
+const JUNIOR_TITLE = /\b(interns?|internship|trainee|apprentice|junior|fresher|clerk|clerical|stenographer|peon|attendant|technician|associate|assistant(?! (general manager|vice president)))\b/i;
+const LEADER_WORD = /\b(lead|manager|head|principal|architect)\b/i;
+const DOMAIN_WORDS = /\b(ict|technology|technologies|technical|digital|fintech|software|applications?|data|cloud|artificial intelligence|machine learning|cyber|information|engineering|engineer|product|platform|payments?|upi|devops|architecture|development|developer|computer|mobile|web|api|solutions?|innovation|analytics|banking)\b/i;
+const OTHER_PROFESSION = /\b(town|country planning|planning|civil|mechanical|electrical|agricultur\w*|horticulture|veterinary|medical|nursing|pharmac\w*|legal|law|forest\w*|survey\w*|statistic\w*|librar\w*|chemist\w*|biolog\w*|mining|geolog\w*|fire|security|safety|architecture and planning|accounts?|audit\w*|finance officer|hr|human resources?|company secretar\w*|literacy|rajbhasha|hindi|clerk)\b/i;
+const NOT_A_VACANCY = /web information manager|shortlist\w*|certification programmes?|development programmes?|professors? of practice|adjunct|registration \(click|visitor ?counter|walk-?in interview for the positions of|committee|pension|director general|vigilance|generalist|material science|microscopy|^click here|^download|apply online for registration|^EA to |executive director/i;
+const DOMAIN_CAPS = /\b(IT|AI|SO)\b/;
+const TEACH_TITLE = /\b(pgt|tgt|post[- ]graduate teachers?|teachers?|lecturers?|principal|vice[- ]principal|computer science|informatics)\b/i;
+function primaryKind(text) {   // is this resume mainly a teaching one or an engineering one?
+  const teach = (text.match(/\b(teach\w*|pgt|b\.?ed|school|students?|pedagog\w*|curriculum)\b/gi) || []).length;
+  const eng = (text.match(/\b(engineer\w*|develop\w*|software|manager|architect\w*|api|cloud|react|angular|node|platform|delivery|agile)\b/gi) || []).length;
+  return teach > eng ? "teaching" : "tech";
+}
+function yearsAsked(j) {
+  const txt = j.title + " " + j.context.slice(0, 400), found = [];
+  for (const m of txt.matchAll(/(\d{1,2})\s*\+?\s*(?:(?:to|-|–)\s*\d{1,2}\s*)?\+?\s*years?[^.;|]{0,45}?experience|experience[^.;|]{0,45}?(\d{1,2})\s*\+?\s*years?/gi)) found.push(+(m[1] || m[2]));
+  const ok = found.filter(n => n < 40);
+  return ok.length ? Math.min(...ok) : 0;   // the minimum the notice asks for
+}
+function passesGate(j, kind, years) {
+  const t = j.title, ctx = t + " " + j.context.slice(0, 200);
+  if (kind === "teaching") return TEACH_TITLE.test(t);
+  if (OTHER_PROFESSION.test(t) && !/\b(it|digital|software|technology|fintech|data|ai)\b/i.test(t)) return false;
+  if (NOT_A_VACANCY.test(t)) return false;
+  if (!SENIOR_TITLE.test(t)) return false;
+  if (JUNIOR_TITLE.test(t) && !LEADER_WORD.test(t)) return false;
+  const ask = yearsAsked(j);
+  if (years >= 8 && ask && (ask > years || ask <= 4)) return false;   // asks more than you have, or is a junior role
+  return DOMAIN_WORDS.test(ctx) || DOMAIN_CAPS.test(ctx) || /\bexecutives?\b|specialist (cadre )?officer/i.test(t);
+}
+
 function useful(j) {
   const m = j._m;
   return m.score > 0 && (m.why.length > 0 || m.words.length >= 2);   // keyword fallback: a real signal, not one stray word
@@ -229,6 +262,7 @@ function render() {
   const q = $("q").value.trim().toLowerCase();
   let pool;
   if ($("showAll").checked || q) pool = DATA.jobs;      // searching or "show all": ignore the match cutoff
+  else if (!$("broad").checked) pool = DATA.jobs.filter(j => j._m.gate && !j._m.hide);   // strict: right kind of title, right domain
   else if (SEMANTIC) {
     const fits = DATA.jobs.filter(j => !j._m.hide);
     const maxSem = Math.max(0.01, ...fits.map(j => j._m.sem));
@@ -245,7 +279,7 @@ function render() {
   jobs.sort(sortMode === "match" ? (a, b) => ((VERDICT_ORDER[a._ai?.verdict] ?? 1.5) - (VERDICT_ORDER[b._ai?.verdict] ?? 1.5)) || (b._m.rank - a._m.rank)
                                  : (a, b) => (a.closing || "9999").localeCompare(b.closing || "9999"));
   SHOWN = jobs.slice(0, 40);                       // the AI check reads the best 40 of the whole list, whatever page you are on
-  const key = [q, catFilter, [...pickedRegions].join(), $("anywhere").checked, $("showAll").checked, $("avoid").value, sortMode, $("aiHideNo").checked, PAGE_SIZE].join("|");
+  const key = [q, catFilter, [...pickedRegions].join(), $("anywhere").checked, $("showAll").checked, $("broad").checked, $("avoid").value, sortMode, $("aiHideNo").checked, PAGE_SIZE].join("|");
   if (key !== LAST_KEY) { PAGE = 0; LAST_KEY = key; }  // a new filter or search starts again at page 1
   const pages = Math.max(1, Math.ceil(jobs.length / PAGE_SIZE));
   PAGE = Math.min(PAGE, pages - 1);
@@ -261,6 +295,18 @@ function render() {
   $("sortBtn").textContent = sortMode === "match" ? "Sort: best match" : "Sort: closing soonest";
 }
 
+let ENABLED = new Set();
+function applyEnabled() {
+  for (const j of DATA.jobs) {
+    let best = null;
+    (j._ms || []).forEach((m, i) => {
+      if (!ENABLED.has(i)) return;
+      if (!best || (m.gate && !best.gate) || (m.gate === best.gate && (SEMANTIC ? m.sem > best.sem : m.score > best.score))) best = m;
+    });
+    j._m = best || j._ms[0];
+  }
+}
+
 async function showResults(resumes) {
   if (!DATA) { $("status").textContent = "Job list is still loading, try again in a moment."; return; }
   const ok = [], skipped = [];
@@ -268,7 +314,7 @@ async function showResults(resumes) {
     const profile = profileFrom(r.text);
     profile.chunks = chunksOf(r.text);
     profile.roles = [...roleTitles(r.text), ...$("wants").value.split(",").map(x => x.trim()).filter(Boolean)];
-    (profile.set.size < 15 ? skipped : ok).push({ name: r.name, profile, text: r.text });
+    (profile.set.size < 15 ? skipped : ok).push({ name: r.name, profile, text: r.text, kind: primaryKind(r.text) });
   }
   if (!ok.length) { $("status").textContent = "That looks too short to be a resume. Try other files or paste the text."; return; }
   PROFILE = ok;
@@ -307,14 +353,15 @@ async function showResults(resumes) {
         m.hide = other > fit + 0.03;                                                           // reads like another profession
         m.snippet = r.profile.chunks[sims.indexOf(top)].slice(0, 110);
       }
-      const better = !best || (SEMANTIC ? m.sem > best.sem : m.score > best.score);
-      if (better) best = m;
+      m.gate = passesGate(j, r.kind, r.profile.years);
+      (j._ms = j._ms || [])[ok.indexOf(r)] = m;
     }
-    j._m = best;
   }
+  ENABLED = new Set(ok.map((_, i) => i));
+  applyEnabled();
   $("profile").innerHTML = `<b>What I understood from your resume${ok.length > 1 ? "s" : ""}</b>` + ok.map(r => {
     const g = r.profile.groups.map(k => GROUPS[k].label);
-    return `<div class="meta"><b>${esc(r.name)}</b>: ` + (r.profile.years ? `about ${r.profile.years} years experience. ` : "") +
+    return `<div class="meta"><label><input type="checkbox" class="useR" data-i="${ok.indexOf(r)}" checked> use</label> <b>${esc(r.name)}</b> (${r.kind === "teaching" ? "teaching resume" : "engineering resume"}): ` + (r.profile.years ? `about ${r.profile.years} years experience. ` : "") +
       (g.length ? `Strengths: ${esc(g.join(", "))}` : "No clear role area found, using general keywords.") + `</div>`;
   }).join("");
   const cats = ["all", ...new Set(DATA.jobs.map(j => j.category))];
@@ -355,6 +402,7 @@ $("regions").onclick = e => { const r = e.target.dataset.r; if (!r) return;
   pickedRegions.has(r) ? pickedRegions.delete(r) : pickedRegions.add(r);
   e.target.classList.toggle("on", pickedRegions.has(r)); PROFILE && render(); };
 $("showAll").onchange = () => PROFILE && render();
+$("broad").onchange = () => PROFILE && render();
 $("anywhere").onchange = () => PROFILE && render();
 { const sv = localStorage.getItem("avoid"); if (sv && sv !== "marketing") $("avoid").value = sv; }
 $("avoid").oninput = () => { localStorage.setItem("avoid", $("avoid").value); PROFILE && render(); };
@@ -406,6 +454,10 @@ async function makeJudge(provider) {
 
 $("aiProvider").onchange = () => { const v = $("aiProvider").value; $("aiOllama").hidden = v !== "ollama"; $("aiOpenrouter").hidden = v !== "openrouter"; };
 if (localStorage.getItem("orKey")) { $("orKey").value = localStorage.getItem("orKey"); $("orRemember").checked = true; }
+$("profile").onchange = e => { if (!e.target.classList.contains("useR")) return;
+  e.target.checked ? ENABLED.add(+e.target.dataset.i) : ENABLED.delete(+e.target.dataset.i);
+  if (!ENABLED.size) { e.target.checked = true; ENABLED.add(+e.target.dataset.i); return; }
+  applyEnabled(); render(); };
 $("pager").onclick = e => { const d = e.target.dataset.p; if (!d) return; PAGE += d === "next" ? 1 : -1; render(); $("best").scrollIntoView({ behavior: "smooth", block: "start" }); };
 $("pager").onchange = e => { if (e.target.id === "pageSize") { PAGE_SIZE = +e.target.value; render(); } };
 $("aiHideNo").onchange = () => PROFILE && render();
