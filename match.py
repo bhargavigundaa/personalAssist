@@ -179,12 +179,17 @@ def main():
     ap.add_argument("--llm", choices=["ollama", "openrouter"], default="ollama")
     ap.add_argument("--model", default=None, help="default: qwen3:8b for ollama, meta-llama/llama-3.3-70b-instruct:free for openrouter")
     ap.add_argument("--judge-top", type=int, default=40, help="how many candidates the LLM reads")
+    ap.add_argument("--avoid", action="append", help="drop jobs with this word in the title (repeatable; also lines starting with - in targets.txt)")
     ap.add_argument("--min", type=float, default=0.62, help="minimum similarity to show")
     args = ap.parse_args()
 
     data = json.loads((ROOT / "docs" / "jobs.json").read_text())
     today = date.today().isoformat()
     jobs = [j for j in data["jobs"] if not j["closing"] or j["closing"] >= today]
+    tf = ROOT / "targets.txt"
+    avoid = [w.lower() for w in (args.avoid or [])] + ([l[1:].strip().lower() for l in tf.read_text().splitlines() if l.startswith("-")] if tf.exists() else [])
+    if avoid:
+        jobs = [j for j in jobs if not any(w and w in j["title"].lower() for w in avoid)]
     if args.region:
         jobs = [j for j in jobs if not j["regions"] or set(j["regions"]) & set(args.region)]
 
@@ -205,7 +210,7 @@ def main():
         parts = chunks(text)
         sims = job_vecs @ enc(parts).T                      # job text vs resume paragraphs
         tfile = ROOT / "targets.txt"
-        wanted = [l.strip() for l in tfile.read_text().splitlines() if l.strip() and not l.startswith("#")] if tfile.exists() else []
+        wanted = [l.strip() for l in tfile.read_text().splitlines() if l.strip() and not l.startswith(("#", "-"))] if tfile.exists() else []
         titles = (role_titles(text) or [parts[0][:80]]) + wanted + (args.want or [])
         tsim = (title_vecs @ enc(titles).T).max(axis=1)      # job title vs roles in the resume
         asim = (title_vecs @ enc(OTHER_FIELDS).T).max(axis=1)  # job title vs non-IT fields

@@ -49,6 +49,7 @@
     <div class="drop" id="drop"><b>Choose one or more resumes</b> or drop them here<br><span class="note">PDF or text files. Add several (for example a teaching and a tech resume) and each job shows the resume that fits it best. Read in your browser only, never uploaded.</span></div>
     <input type="file" id="file" accept=".pdf,.txt,.md" multiple hidden>
     <div style="margin-top:10px"><label class="note">Roles you want (optional, comma separated)<input type="text" id="wants" placeholder="e.g. Specialist Officer in a bank, Scientific Officer IT" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit"></label></div>
+    <div style="margin-top:8px"><label class="note">Never show jobs with these words in the title (comma separated)<input type="text" id="avoid" value="marketing" placeholder="e.g. marketing, sales, procurement" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit"></label></div>
     <details style="margin-top:10px"><summary class="note" style="cursor:pointer">Or paste your resume text</summary>
       <textarea id="paste" placeholder="Paste resume text here"></textarea>
       <button id="usePaste" style="margin-top:8px">Match jobs</button>
@@ -233,6 +234,8 @@ function render() {
   } else pool = DATA.jobs.filter(useful);
   const maxKw = Math.max(1, ...pool.map(j => j._m.score));
   for (const j of pool) j._m.rank = SEMANTIC ? 0.7 * j._m.sem + 0.3 * (j._m.score / maxKw) : j._m.score;
+  const avoid = $("avoid").value.split(",").map(x => x.trim().toLowerCase()).filter(Boolean);
+  pool = pool.filter(j => !avoid.some(w => j.title.toLowerCase().includes(w)));
   let jobs = pool.filter(j => (catFilter === "all" || j.category === catFilter) && regionOk(j) &&
     (!q || (j.title + " " + j.source).toLowerCase().includes(q)));
   if ($("aiHideNo") && $("aiHideNo").checked) jobs = jobs.filter(j => !(j._ai && j._ai.verdict === "no"));
@@ -340,6 +343,8 @@ $("regions").onclick = e => { const r = e.target.dataset.r; if (!r) return;
   e.target.classList.toggle("on", pickedRegions.has(r)); PROFILE && render(); };
 $("showAll").onchange = () => PROFILE && render();
 $("anywhere").onchange = () => PROFILE && render();
+$("avoid").value = localStorage.getItem("avoid") ?? $("avoid").value;
+$("avoid").oninput = () => { localStorage.setItem("avoid", $("avoid").value); PROFILE && render(); };
 $("q").oninput = () => PROFILE && render();
 $("sortBtn").onclick = () => { sortMode = sortMode === "match" ? "closing" : "match"; render(); };
 $("cats").onclick = e => { const c = e.target.dataset.c; if (!c) return; catFilter = c;
