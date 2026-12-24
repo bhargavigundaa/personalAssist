@@ -5948,6 +5948,25 @@
   "tier": "main",
   "url": "https://www.pnbindia.in/otp-aadhaar-seeding.html"
  },
+ "f838bbeb3391a8a6168edcccde1486ef5f24341e": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-24",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147751843 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
+ },
  "f83aae2f285b63729c07d2e06364e7e89758ccd4": {
   "baseline": true,
   "category": "tech",
