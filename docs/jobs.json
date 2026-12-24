@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:42+05:30",
+ "generated": "2026-12-24T15:31+05:30",
  "sources_ok": 28,
  "sources_total": 50,
  "failed": [
@@ -37,7 +37,7 @@
   },
   {
    "source": "RailTel careers",
-   "reason": "ConnectionError: HTTPSConnectionPool(host='www.railtelindia.com', port=443): Max retries exceeded with url: /careers.html (Caused by Name"
+   "reason": "SSLError: HTTPSConnectionPool(host='www.railtelindia.com', port=443): Max retries exceeded with url: /careers.html (Caused by SSLE"
   },
   {
    "source": "BDL careers",
@@ -65,7 +65,7 @@
   },
   {
    "source": "Indian Bank",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.indianbank.in', port=443): Max retries exceeded with url: /career/ (Caused by ConnectTimeo"
+   "reason": "0 links found (page may be JavaScript-rendered)"
   },
   {
    "source": "UCO Bank",
@@ -73,7 +73,7 @@
   },
   {
    "source": "Bank of Maharashtra",
-   "reason": "ConnectionError: HTTPSConnectionPool(host='bankofmaharashtra.in', port=443): Max retries exceeded with url: /current-openings (Caused by "
+   "reason": "ConnectTimeout: HTTPSConnectionPool(host='bankofmaharashtra.in', port=443): Max retries exceeded with url: /current-openings (Caused by "
   },
   {
    "source": "Punjab & Sind Bank",
@@ -703,17 +703,6 @@
    "regions": []
   },
   {
-   "title": "Defence Research and Development Organisation Recruitment & Assessment Centre (RAC) Search",
-   "context": "Defence Research and Development Organisation Recruitment & Assessment Centre (RAC) Search",
-   "url": "https://india.gov.in",
-   "source": "DRDO RAC",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
    "title": "Selection for PG",
    "context": "Programmes Recruitment Assessment Selection for PG LDCE",
    "url": "https://rac.gov.in/content.php?lang=en&id=41",
@@ -1189,50 +1178,6 @@
    "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
    "context": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
    "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
-   "source": "IBPS",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
-   "context": "SERVICES Personnel Selection Services for Recruitment, Promotion and Placement Assessment Centres Capacity Building Training for Interviewing Skills, Conduct of Group Discussions Nominating Experts",
-   "url": "https://www.ibps.in/index.php/services",
-   "source": "IBPS",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Assessment Centres",
-   "context": "SERVICES Personnel Selection Services for Recruitment, Promotion and Placement Assessment Centres Capacity Building Training for Interviewing Skills, Conduct of Group Discussions Nominating Experts",
-   "url": "https://www.ibps.in/index.php/services",
-   "source": "IBPS",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Capacity Building Training for Interviewing Skills, Conduct of Group Discussions",
-   "context": "SERVICES Personnel Selection Services for Recruitment, Promotion and Placement Assessment Centres Capacity Building Training for Interviewing Skills, Conduct of Group Discussions Nominating Experts",
-   "url": "https://www.ibps.in/index.php/services",
-   "source": "IBPS",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Nominating Experts",
-   "context": "SERVICES Personnel Selection Services for Recruitment, Promotion and Placement Assessment Centres Capacity Building Training for Interviewing Skills, Conduct of Group Discussions Nominating Experts",
-   "url": "https://www.ibps.in/index.php/services",
    "source": "IBPS",
    "category": "bank",
    "first_seen": "2026-12-24",
@@ -2343,19 +2288,6 @@
    ]
   },
   {
-   "title": "Office IT Infra (Tech) Engineering Delivery",
-   "context": "Office IT Infra (Tech) Engineering Delivery | Hyderabad | This role empowers and supports the entire Organization being at the center of Office IT infra, providing world class IT infra including Wi-Fi, Laptops, conference facility, AD management of entire Organization, managing Ubuntu, Mac and Windows OS including security compliance of National Critical I",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
    "title": "Senior Associate ART Engineer",
    "context": "Senior Associate ART Engineer | Hyderabad | The opportunity NPCI is looking for a highly skilled DevOps Engineer specializing in automation, Kubernetes, and system reliability engineering, with a strong focus on AI-driven testing and resilience engineering. In this role, you will architect and execute automated reliability testing frameworks,",
    "url": "https://careers.npci.org.in/jobs/Careers",
@@ -3086,8 +3018,8 @@
    "regions": []
   },
   {
-   "title": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147755887 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
-   "context": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147755887 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+   "title": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147768753 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+   "context": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147768753 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
    "url": "https://www.planetecomsolutions.com/",
    "source": "UCO Bank",
    "category": "bank",

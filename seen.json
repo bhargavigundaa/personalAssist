@@ -2339,6 +2339,25 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/HN+SECURITY+SBI+-+CRPD-SCO-2026-27_28+-+Hindi+%281%29.pdf/0badfcb4-7a93-b311-cd9f-6da105468b10?t=1795418535751"
  },
+ "6637a8d9e8bce4aee04c75a0bf4f38621c112ba6": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-24",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147768753 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
+ },
  "66b3c22fe73cad7becfd9c853c4dc83e2e3e7052": {
   "baseline": true,
   "category": "teaching",
@@ -5009,6 +5028,25 @@
   "text": "English (738 KB)",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/15042026_ADVERTISEMENT_ADV_CRPD_RS_2026_27_06.pdf/8cae2a8a-b88d-c8e4-6b34-33c49038304a?t=1776238460086"
+ },
+ "d19fae783c8856875deff17f256e6463b6dd7f40": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-24",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147768306 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
  },
  "d1e3abdd0047bc40d75e408135028d2f08740702": {
   "baseline": false,
