@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Match: upload your resume, see open government jobs</title>
+<style>
+  :root { --ink:#1b2430; --muted:#5b6776; --line:#dfe5ec; --bg:#f5f7fa; --brand:#1d5fa8; --good:#1a7f4b; --warn:#b45309; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .lead { color: var(--muted); margin: 0 0 20px; }
+  .box { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:16px; }
+  .drop { border:2px dashed #b7c4d4; border-radius:10px; padding:22px; text-align:center; cursor:pointer; }
+  .drop:hover, .drop.over { border-color: var(--brand); background:#f0f6fd; }
+  .drop b { color: var(--brand); }
+  textarea { width:100%; min-height:90px; margin-top:10px; padding:10px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+  button { font:inherit; background:var(--brand); color:#fff; border:0; border-radius:8px; padding:9px 16px; cursor:pointer; }
+  button.ghost { background:#fff; color:var(--brand); border:1px solid var(--brand); }
+  .note { font-size:14px; color:var(--muted); margin-top:8px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin: 6px 0 14px; }
+  .chip { border:1px solid var(--line); background:#fff; border-radius:999px; padding:4px 12px; font-size:14px; cursor:pointer; }
+  .chip.on { background:var(--brand); color:#fff; border-color:var(--brand); }
+  input[type=search] { flex:1; min-width:160px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+  .card { background:#fff; border:1px solid var(--line); border-left:5px solid var(--line); border-radius:10px; padding:14px 16px; margin-bottom:10px; }
+  .card.top { border-left-color: var(--good); }
+  .card h3 { margin:0 0 4px; font-size:17px; line-height:1.3; }
+  .meta { font-size:14px; color:var(--muted); }
+  .meta .soon { color: var(--warn); font-weight:600; }
+  .why { margin-top:8px; font-size:14px; }
+  .why .tag { display:inline-block; background:#e8f4ee; color:var(--good); border-radius:6px; padding:1px 8px; margin:2px 4px 2px 0; }
+  .why .warn { color: var(--warn); }
+  .card a.open { display:inline-block; margin-top:10px; color:var(--brand); font-weight:600; text-decoration:none; }
+  h2 { font-size:19px; margin: 22px 0 8px; }
+  .count { color: var(--muted); font-weight:400; font-size:15px; }
+  .empty { color:var(--muted); padding:20px 0; }
+  .ai { margin-top:8px; font-size:14px; padding:8px 10px; border-radius:8px; background:#f3f6fb; }
+  .ai b.v-exact{color:#0b7a3b} .ai b.v-good{color:#1a7f4b} .ai b.v-partial{color:#b45309} .ai b.v-no{color:#b42318}
+  .ai .iss { color: var(--warn); }
+  .aibox label { display:block; margin:6px 0; font-size:14px; }
+  .aibox input[type=text], .aibox input[type=password], .aibox select { padding:6px 8px; border:1px solid var(--line); border-radius:6px; font:inherit; max-width:100%; }
+  details.fail { margin-top:24px; font-size:14px; color:var(--muted); }
+</style></head>
+<body><main>
+  <h1>Find open government jobs that fit your resume</h1>
+  <p class="lead">Upload your resume and see which currently open notices match it, from <span id="srcCount">many</span> official recruitment pages. Updated every morning at 5 AM IST.</p>
+
+  <div class="box">
+    <div class="drop" id="drop"><b>Choose one or more resumes</b> or drop them here<br><span class="note">PDF or text files. Add several (for example a teaching and a tech resume) and each job shows the resume that fits it best. Read in your browser only, never uploaded.</span></div>
+    <input type="file" id="file" accept=".pdf,.txt,.md" multiple hidden>
+    <div style="margin-top:10px"><label class="note">Roles you want (optional, comma separated)<input type="text" id="wants" placeholder="e.g. Specialist Officer in a bank, Scientific Officer IT" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit"></label></div>
+    <details style="margin-top:10px"><summary class="note" style="cursor:pointer">Or paste your resume text</summary>
+      <textarea id="paste" placeholder="Paste resume text here"></textarea>
+      <button id="usePaste" style="margin-top:8px">Match jobs</button>
+    </details>
+    <div id="status" class="note"></div>
+  </div>
+
+  <div id="results" hidden>
+    <div id="profile" class="box"></div>
+    <div class="bar" id="cats"></div>
+    <div class="bar"><b>Location:</b><span id="regions"></span>
+      <label class="note" style="margin:0 0 0 8px"><input type="checkbox" id="anywhere" checked> Include jobs with no city stated</label></div>
+    <div class="bar"><input type="search" id="q" placeholder="Search ALL open notices (e.g. TIFR, SBI, engineer)"><label class="note" style="margin:0"><input type="checkbox" id="showAll"> Show all open notices</label><button class="ghost" id="sortBtn">Sort: best match</button></div>
+    <details class="box aibox" id="aiBox"><summary><b>AI check (optional)</b>: let a language model read each notice against your resume</summary>
+      <label>Run the AI with
+        <select id="aiProvider">
+          <option value="chrome">Chrome built-in Gemini Nano (free, private, no setup if your Chrome supports it)</option>
+          <option value="ollama">Ollama on my computer (free, private)</option>
+          <option value="openrouter">OpenRouter free model (needs my key; resume text is sent to OpenRouter)</option>
+        </select></label>
+      <div id="aiOllama" hidden><label>Model <input type="text" id="ollamaModel" value="qwen3:8b"></label>
+        <div class="note">Start Ollama allowing this site: <code>OLLAMA_ORIGINS="https://bhargavigundaa.github.io" ollama serve</code>. Chrome may ask permission to reach local network devices.</div></div>
+      <div id="aiOpenrouter" hidden><label>Model <input type="text" id="orModel" value="meta-llama/llama-3.3-70b-instruct:free" style="width:100%"></label>
+        <label>API key <input type="password" id="orKey" placeholder="sk-or-..." style="width:100%"></label>
+        <label><input type="checkbox" id="orRemember"> Remember the key in this browser only</label>
+        <div class="note">The key stays in your browser and is never saved to the site. Your resume text is sent to OpenRouter.</div></div>
+      <label>Check the top <input type="number" id="aiCount" value="15" min="3" max="40" style="width:70px"> notices
+        <button id="aiRun">Run AI check</button></label>
+      <label><input type="checkbox" id="aiHideNo" checked> Hide notices the AI says are not a fit</label>
+      <div class="note" id="aiStatus"></div>
+    </details>
+    <h2>Open now and right for you <span class="count" id="bestCount"></span></h2>
+    <div id="best"></div>
+  </div>
+  <p class="note" id="updated"></p>
+  <details class="fail" id="failBox" hidden><summary>Pages that could not be read today</summary><ul id="fails"></ul></details>
+</main>
+
+<script type="module">
+import * as pdfjs from "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.min.mjs";
+pdfjs.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.4.168/build/pdf.worker.min.mjs";
+
+import { pipeline, env } from "https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2";
+env.allowLocalModels = false;
+let embedder = null;
+const getEmbedder = async () => embedder || (embedder = await pipeline("feature-extraction", "Xenova/all-MiniLM-L6-v2"));
+async function embed(texts) {                       // meaning vectors, one per text
+  const e = await getEmbedder(), out = [];
+  for (let i = 0; i < texts.length; i += 16) {
+    const t = await e(texts.slice(i, i + 16), { pooling: "mean", normalize: true });
+    const dim = t.dims[1];
+    for (let k = 0; k < t.dims[0]; k++) out.push(t.data.slice(k * dim, (k + 1) * dim));
+  }
+  return out;
+}
+const dot = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) s += a[i] * b[i]; return s; };
+const chunksOf = text => { const c = text.replace(/\s+/g, " ").trim(), out = [];
+  for (let i = 0; i < c.length; i += 450) out.push(c.slice(Math.max(0, i - 60), i + 450)); return out.slice(0, 30); };
+let SEMANTIC = true, SHOWN = [];
+const VERDICT_ORDER = { exact: 0, good: 1, partial: 2, no: 3 };
+const AI_SCHEMA = { type: "object", properties: {
+  verdict: { type: "string", enum: ["exact", "good", "partial", "no"] }, reason: { type: "string" },
+  eligibility_issues: { type: "array", items: { type: "string" } }, missing: { type: "array", items: { type: "string" } } },
+  required: ["verdict", "reason", "eligibility_issues", "missing"] };
+const AI_SYSTEM = "You screen ONE job notice for ONE candidate, like a fair, experienced recruiter. Use only facts written in the notice and the resumes; if the notice does not state a requirement, do not invent it. Judge the underlying skills, seniority and domain, NOT the job title: a candidate whose current title differs can still be a strong fit (for example an engineering leader with fintech and payments experience fits digital-banking and fintech roles). verdict: 'exact' = the kind of work, the seniority and the domain match the resumes and no stated requirement is failed; 'good' = same field and level with one small gap; 'partial' = related field but a clear gap in skills, domain or level; 'no' = a different profession, or a stated requirement the candidate clearly fails (more years of experience than they have, an age range that excludes them, a degree they lack). reason: one plain sentence citing the strongest resume evidence (employer, role or skill). eligibility_issues: only requirements STATED in the notice that the candidate fails or may fail. missing: skills the notice wants that the resumes do not show. Answer in JSON only.";
+const OTHER_FIELDS = ["Town planning and urban development", "Civil engineering and construction", "Mechanical engineering",
+  "Electrical engineering and power", "Agriculture and horticulture", "Veterinary and animal husbandry", "Doctor, nurse and pharmacy",
+  "Legal and law officer", "Forest and wildlife", "Statistics and survey enumerator", "Clerk, stenographer and office assistant",
+  "Driver, peon and security guard", "Librarian and physical education", "Chemistry and biology laboratory", "Mining and geology",
+  "Fire safety and security officer"];
+const TITLE_LINE = /^\s*([A-Z][A-Za-z&\/, -]{4,60}?(?:Manager|Lead|Engineer|Architect|Developer|Teacher|Officer|Head|Director|Analyst|Scientist|Consultant)[A-Za-z&\/, -]{0,30}?)\s*(?:\||$)/gm;
+const roleTitles = text => { const out = []; for (const m of text.matchAll(TITLE_LINE)) { const t = m[1].trim().replace(/\s+/g, " ");
+  if (!out.some(x => x.toLowerCase() === t.toLowerCase())) out.push(t); } return out.slice(0, 12); };
+
+const $ = id => document.getElementById(id);
+const CAT = { teaching:"Teaching", tech:"Tech / Science", bank:"Banks", state:"Telangana" };
+const STOP = new Set(("a an the and or of to in for on at by with from as is are be this that these those it its you your i my we our "
+ + "recruitment recruiting notification notice notices advertisement advt post posts vacancy vacancies apply online application applications "
+ + "last date dated no ref dt www http https pdf click here view download read more new latest current openings opening job jobs career careers "
+ + "engagement contract basis various department govt government india indian national limited ltd pvt year years january february march april may june "
+ + "through location locations project projects position positions staff various walk interview interviews candidate candidates eligible eligibility qualification qualifications experience required requirement requirements basis tenure duration salary remuneration pay centre center office place email submit send document documents certificate details detail information instructions guidelines "
+ + "july august september october november december 2023 2024 2025 2026 2027 will can has have also per etc using used use").split(" "));
+const GROUPS = {
+  teaching: { label:"teaching background", rx:/\b(teacher|teaching|pgt|tgt|b\.?ed|cbse|school|lecturer|pedagog|curriculum)\b/i },
+  tech:     { label:"software / engineering skills", rx:/\b(software|developer|engineer|programming|javascript|python|java|react|angular|node|database|cloud|devops|api)\b/i },
+  bank:     { label:"banking / fintech experience", rx:/\b(bank|banking|fintech|payments?|upi|finance|financial)\b/i },
+  ai:       { label:"AI / data skills", rx:/\b(ai|artificial intelligence|machine learning|llm|data science|analytics|mcp)\b/i },
+};
+const SENIOR = /\b(senior|sr|lead|head|chief|principal|architect|manager|agm|dgm|director|consultant|scientist ?[efg]|scale ?(iii|iv|v)|specialist officer)\b/i;
+
+let DATA = null, PROFILE = null, sortMode = "match", catFilter = "all";
+const REGIONS = ["Hyderabad", "Bangalore", "Chennai", "Mumbai", "NCR"], pickedRegions = new Set();
+
+const tokens = text => (text.toLowerCase().match(/[a-z][a-z+#.]{1,}/g) || [])
+  .map(t => t.replace(/\.+$/, "").replace(/s$/, ""))
+  .filter(t => t.length > 1 && !STOP.has(t));
+
+function buildIndex(jobs) {
+  const df = new Map();
+  for (const j of jobs) {
+    j._tt = new Set(tokens(j.title)); j._ct = new Set(tokens(j.context));
+    for (const t of new Set([...j._tt, ...j._ct])) df.set(t, (df.get(t) || 0) + 1);
+  }
+  const N = jobs.length || 1;
+  // words that appear in more than 6% of all notices are boilerplate, not skills: ignore them
+  DATA.generic = new Set([...df].filter(([, c]) => c / N > 0.06).map(([t]) => t));
+  DATA.idf = t => Math.log(1 + N / (df.get(t) || 1));
+}
+
+function profileFrom(text) {
+  const set = new Set(tokens(text));
+  const years = Math.max(0, ...[...text.matchAll(/(\d{1,2})\s*\+?\s*years?/gi)].map(m => +m[1]).filter(n => n < 45));
+  const groups = Object.entries(GROUPS).filter(([, g]) => g.rx.test(text)).map(([k]) => k);
+  return { set, years, groups };
+}
+
+function scoreJob(j, p) {
+  let score = 0; const hits = [];
+  for (const t of new Set([...j._tt, ...j._ct])) {
+    if (!p.set.has(t) || DATA.generic.has(t)) continue;
+    const w = DATA.idf(t) * (j._tt.has(t) ? 3 : 1);
+    score += w; hits.push([t, w]);
+  }
+  hits.sort((a, b) => b[1] - a[1]);
+  const blob = j.title + " " + j.context;
+  const why = [];
+  for (const g of p.groups) if (GROUPS[g].rx.test(blob)) { score += 4; why.push(GROUPS[g].label); }
+  if (p.years >= 8 && SENIOR.test(blob)) { score += 3; why.push(`senior role (you have ${p.years}+ years)`); }
+  const asks = Math.max(0, ...[...blob.matchAll(/(\d{1,2})\s*\+?\s*years?/gi)].map(m => +m[1]).filter(n => n < 45));
+  const warn = asks && p.years && asks > p.years ? `asks ${asks} years, you have ${p.years}` : "";
+  return { score, why, words: hits.slice(0, 5).map(h => h[0]), warn };
+}
+
+const fmtDate = iso => new Date(iso + "T00:00:00").toLocaleDateString("en-IN", { day:"numeric", month:"short", year:"numeric" });
+const daysLeft = iso => Math.ceil((new Date(iso + "T00:00:00") - new Date().setHours(0,0,0,0)) / 864e5);
+const esc = s => s.replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+const safeUrl = u => /^https?:\/\//i.test(u) ? u : "#";
+
+function card(j, top) {
+  let closes = `<span>Closing date not listed, check the notice</span>`;
+  if (j.closing) {
+    const d = daysLeft(j.closing);
+    closes = d <= 7 ? `<span class="soon">Closes ${fmtDate(j.closing)} (${d <= 0 ? "today" : d + " day" + (d > 1 ? "s" : "") + " left"})</span>` : `<span>Closes ${fmtDate(j.closing)}</span>`;
+  }
+  let why = "";
+  if (j._m) {
+    const tags = [...j._m.why, ...j._m.words].slice(0, 6).map(t => `<span class="tag">${esc(t)}</span>`).join("");
+    const from = (SEMANTIC ? `<div><b>${strength(j._m.sem)}</b>` : "<div>") + (PROFILE.length > 1 ? ` · best fit: ${esc(j._m.from)}` : "") + `</div>` +
+      (SEMANTIC && j._m.snippet ? `<div class="meta">Closest part of your resume: “${esc(j._m.snippet)}…”</div>` : "");
+    why = `<div class="why">${from}${tags ? "Matches your resume: " + tags : ""}${j._m.warn ? `<div class="warn">Check eligibility: ${esc(j._m.warn)}</div>` : ""}</div>`;
+  }
+  const ai = j._ai ? `<div class="ai"><b class="v-${esc(j._ai.verdict)}">AI: ${esc(j._ai.verdict.toUpperCase())}</b> ${esc(j._ai.reason || "")}` +
+    ((j._ai.eligibility_issues || []).length ? `<div class="iss">Check: ${esc(j._ai.eligibility_issues.join("; "))}</div>` : "") +
+    ((j._ai.missing || []).length ? `<div class="meta">Gaps: ${esc(j._ai.missing.join("; "))}</div>` : "") + `</div>` : "";
+  return `<div class="card ${top ? "top" : ""}"><h3>${esc(j.title)}</h3>
+    <div class="meta">${esc(j.source)} · ${esc(CAT[j.category] || j.category)} · ${(j.regions || []).length ? "📍 " + esc(j.regions.join(", ")) : "Location not stated"} · ${closes}</div>${why}
+    ${ai}<a class="open" href="${esc(safeUrl(j.url))}" target="_blank" rel="noopener noreferrer">Open official notice ↗</a></div>`;
+}
+
+function useful(j) {
+  const m = j._m;
+  return m.score > 0 && (m.why.length > 0 || m.words.length >= 2);   // keyword fallback: a real signal, not one stray word
+}
+
+function regionOk(j) {
+  if (!pickedRegions.size) return true;
+  const r = j.regions || [];
+  return r.length ? r.some(x => pickedRegions.has(x)) : $("anywhere").checked;
+}
+
+function strength(sem) { return sem >= 0.72 ? "Strong match" : sem >= 0.64 ? "Good match" : "Possible match"; }
+
+function render() {
+  const q = $("q").value.trim().toLowerCase();
+  let pool;
+  if ($("showAll").checked || q) pool = DATA.jobs;      // searching or "show all": ignore the match cutoff
+  else if (SEMANTIC) {
+    const fits = DATA.jobs.filter(j => !j._m.hide);
+    const maxSem = Math.max(0.01, ...fits.map(j => j._m.sem));
+    const cut = Math.max(0.55, maxSem - 0.15);          // close to the best match, never weak
+    pool = fits.filter(j => j._m.sem >= cut || (useful(j) && j._m.sem >= 0.5));
+  } else pool = DATA.jobs.filter(useful);
+  const maxKw = Math.max(1, ...pool.map(j => j._m.score));
+  for (const j of pool) j._m.rank = SEMANTIC ? 0.7 * j._m.sem + 0.3 * (j._m.score / maxKw) : j._m.score;
+  let jobs = pool.filter(j => (catFilter === "all" || j.category === catFilter) && regionOk(j) &&
+    (!q || (j.title + " " + j.source).toLowerCase().includes(q)));
+  if ($("aiHideNo") && $("aiHideNo").checked) jobs = jobs.filter(j => !(j._ai && j._ai.verdict === "no"));
+  jobs.sort(sortMode === "match" ? (a, b) => ((VERDICT_ORDER[a._ai?.verdict] ?? 1.5) - (VERDICT_ORDER[b._ai?.verdict] ?? 1.5)) || (b._m.rank - a._m.rank)
+                                 : (a, b) => (a.closing || "9999").localeCompare(b.closing || "9999"));
+  SHOWN = jobs.slice(0, 40);
+  $("best").innerHTML = jobs.slice(0, 40).map(j => card(j, true)).join("") ||
+    `<div class="empty">No open notices fit this resume right now. New ones are checked every morning.</div>`;
+  $("bestCount").textContent = `(${jobs.length})`;
+  $("sortBtn").textContent = sortMode === "match" ? "Sort: best match" : "Sort: closing soonest";
+}
+
+async function showResults(resumes) {
+  if (!DATA) { $("status").textContent = "Job list is still loading, try again in a moment."; return; }
+  const ok = [], skipped = [];
+  for (const r of resumes) {
+    const profile = profileFrom(r.text);
+    profile.chunks = chunksOf(r.text);
+    profile.roles = [...roleTitles(r.text), ...$("wants").value.split(",").map(x => x.trim()).filter(Boolean)];
+    (profile.set.size < 15 ? skipped : ok).push({ name: r.name, profile, text: r.text });
+  }
+  if (!ok.length) { $("status").textContent = "That looks too short to be a resume. Try other files or paste the text."; return; }
+  PROFILE = ok;
+  buildIndex(DATA.jobs);
+
+  // semantic understanding: compare meaning of each notice with each part of each resume
+  try {
+    $("status").textContent = "Loading the AI model (about 25 MB, first time only)…";
+    await getEmbedder();
+    if (!DATA.jobs[0]._v) {
+      $("status").textContent = `Reading ${DATA.jobs.length} notices…`;
+      const vecs = await embed(DATA.jobs.map(j => `${j.title}. ${j.context}`.slice(0, 500)));
+      DATA.jobs.forEach((j, i) => j._v = vecs[i]);
+    }
+    if (!DATA.jobs[0]._tv) {
+      const tv = await embed(DATA.jobs.map(j => j.title.slice(0, 200)));
+      DATA.jobs.forEach((j, i) => j._tv = tv[i]);
+      DATA.otherVecs = await embed(OTHER_FIELDS);
+    }
+    $("status").textContent = "Comparing with your resume…";
+    for (const r of ok) { r.vecs = await embed(r.profile.chunks); r.roleVecs = r.profile.roles.length ? await embed(r.profile.roles) : []; }
+    SEMANTIC = true;
+  } catch (e) { console.error(e); SEMANTIC = false;
+    $("status").textContent = "Could not load the AI model (offline?). Using keyword matching only."; }
+
+  for (const j of DATA.jobs) {
+    let best = null;
+    for (const r of ok) {
+      const m = scoreJob(j, r.profile); m.from = r.name; m.sem = 0;
+      if (SEMANTIC) {
+        const sims = r.vecs.map(v => dot(j._v, v));
+        const top = Math.max(...sims);
+        const fit = r.roleVecs.length ? Math.max(...r.roleVecs.map(v => dot(j._tv, v))) : top;   // job title vs roles in the resume / wanted roles
+        const other = Math.max(...DATA.otherVecs.map(v => dot(j._tv, v)));                      // job title vs unrelated professions
+        m.sem = 0.5 * top + 0.5 * fit;
+        m.hide = other > fit + 0.03;                                                           // reads like another profession
+        m.snippet = r.profile.chunks[sims.indexOf(top)].slice(0, 110);
+      }
+      const better = !best || (SEMANTIC ? m.sem > best.sem : m.score > best.score);
+      if (better) best = m;
+    }
+    j._m = best;
+  }
+  $("profile").innerHTML = `<b>What I understood from your resume${ok.length > 1 ? "s" : ""}</b>` + ok.map(r => {
+    const g = r.profile.groups.map(k => GROUPS[k].label);
+    return `<div class="meta"><b>${esc(r.name)}</b>: ` + (r.profile.years ? `about ${r.profile.years} years experience. ` : "") +
+      (g.length ? `Strengths: ${esc(g.join(", "))}` : "No clear role area found, using general keywords.") + `</div>`;
+  }).join("");
+  const cats = ["all", ...new Set(DATA.jobs.map(j => j.category))];
+  $("cats").innerHTML = cats.map(c => `<span class="chip ${c === catFilter ? "on" : ""}" data-c="${c}">${c === "all" ? "All" : esc(CAT[c] || c)}</span>`).join("");
+  $("results").hidden = false;
+  $("status").textContent = (skipped.length ? `Skipped (too short): ${skipped.map(x => x.name).join(", ")}. ` : "") +
+    (SEMANTIC ? "Done, matched by meaning and keywords. " : "Done (keywords only). ") + "Your resumes stayed in this browser.";
+  render();
+}
+
+async function readOne(f) {
+  if (/\.pdf$/i.test(f.name)) {
+    const pdf = await pdfjs.getDocument({ data: await f.arrayBuffer() }).promise;
+    const parts = [];
+    for (let i = 1; i <= pdf.numPages; i++) parts.push((await (await pdf.getPage(i)).getTextContent()).items.map(x => x.str).join(" "));
+    return { name: f.name.replace(/\.[^.]+$/, ""), text: parts.join("\n") };
+  }
+  return { name: f.name.replace(/\.[^.]+$/, ""), text: await f.text() };
+}
+
+async function readFiles(files) {
+  $("status").textContent = `Reading ${files.length} resume${files.length > 1 ? "s" : ""}…`;
+  const out = [], failed = [];
+  for (const f of files) { try { out.push(await readOne(f)); } catch (e) { failed.push(f.name); console.error(e); } }
+  if (!out.length) { $("status").textContent = "Could not read those files. Try pasting the text instead."; return; }
+  showResults(out);
+  if (failed.length) $("status").textContent += ` Could not read: ${failed.join(", ")}.`;
+}
+
+$("drop").onclick = () => $("file").click();
+$("file").onchange = e => e.target.files.length && readFiles([...e.target.files]);
+$("drop").ondragover = e => { e.preventDefault(); $("drop").classList.add("over"); };
+$("drop").ondragleave = () => $("drop").classList.remove("over");
+$("drop").ondrop = e => { e.preventDefault(); $("drop").classList.remove("over"); e.dataTransfer.files.length && readFiles([...e.dataTransfer.files]); };
+$("usePaste").onclick = () => showResults([{ name: "Pasted resume", text: $("paste").value }]);
+$("regions").innerHTML = REGIONS.map(r => `<span class="chip" data-r="${r}">${r}</span>`).join("");
+$("regions").onclick = e => { const r = e.target.dataset.r; if (!r) return;
+  pickedRegions.has(r) ? pickedRegions.delete(r) : pickedRegions.add(r);
+  e.target.classList.toggle("on", pickedRegions.has(r)); PROFILE && render(); };
+$("showAll").onchange = () => PROFILE && render();
+$("anywhere").onchange = () => PROFILE && render();
+$("q").oninput = () => PROFILE && render();
+$("sortBtn").onclick = () => { sortMode = sortMode === "match" ? "closing" : "match"; render(); };
+$("cats").onclick = e => { const c = e.target.dataset.c; if (!c) return; catFilter = c;
+  document.querySelectorAll("#cats .chip").forEach(x => x.classList.toggle("on", x.dataset.c === c)); render(); };
+
+const stripPersonal = t => t.replace(/PERSONAL DETAILS[\s\S]*/i, "").split("\n").filter(l => !/\+91|@\w+\.\w+|Preferred Location|Languages Known|Category:/i.test(l)).join("\n");
+function briefFor(limit) {
+  const parts = PROFILE.map((r, i) => `--- RESUME ${i + 1} (${r.name}) ---\n` + stripPersonal(r.text).replace(/\s+/g, " ").slice(0, limit));
+  const years = Math.max(0, ...PROFILE.map(r => r.profile.years)), age = (PROFILE.map(r => r.text.match(/Age:\s*(\d{2})/)).find(Boolean) || [])[1];
+  const wants = $("wants").value.trim();
+  return parts.join("\n\n") + "\n\nFACTS: " + [years ? `Total experience: ${years}+ years` : "", age ? `Age: ${age}` : "", wants ? `Roles the candidate is open to (examples, not exclusive): ${wants}` : ""].filter(Boolean).join(" | ");
+}
+const noticeText = j => `TITLE: ${j.title}\nSOURCE: ${j.source}\nLOCATION: ${(j.regions || []).join(", ") || "not stated"}\nCLOSES: ${j.closing || "not stated"}\nTEXT: ${j.context.slice(0, 900)}`;
+const parseJson = txt => JSON.parse(txt.match(/\{[\s\S]*\}/)[0]);
+
+async function makeJudge(provider) {
+  if (provider === "chrome") {
+    if (!("LanguageModel" in self)) throw new Error("This Chrome has no built-in AI (needs desktop Chrome 148+ and enough disk/RAM). Try Ollama or OpenRouter.");
+    const av = await LanguageModel.availability();
+    if (av === "unavailable") throw new Error("Chrome says the built-in model is unavailable on this device.");
+    const base = await LanguageModel.create({ initialPrompts: [{ role: "system", content: AI_SYSTEM + "\n\nCANDIDATE\n" + briefFor(2600) }],
+      monitor(m) { m.addEventListener("downloadprogress", e => $("aiStatus").textContent = `Downloading Chrome's model… ${Math.round(e.loaded * 100)}%`); } });
+    return async j => { const s = await base.clone(); try { return parseJson(await s.prompt("JOB NOTICE\n" + noticeText(j), { responseConstraint: AI_SCHEMA })); } finally { s.destroy(); } };
+  }
+  const brief = briefFor(4800);
+  const messages = j => [{ role: "system", content: AI_SYSTEM }, { role: "user", content: `CANDIDATE\n${brief}\n\nJOB NOTICE\n${noticeText(j)}` }];
+  if (provider === "ollama") {
+    return async j => {
+      const r = await fetch("http://localhost:11434/api/chat", { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ model: $("ollamaModel").value.trim() || "qwen3:8b", messages: messages(j), stream: false, think: false, format: AI_SCHEMA, options: { temperature: 0, num_ctx: 8192 } }) });
+      if (!r.ok) throw new Error("Ollama answered " + r.status + ". Is the model pulled?");
+      return parseJson((await r.json()).message.content);
+    };
+  }
+  const key = $("orKey").value.trim() || localStorage.getItem("orKey") || "";
+  if (!key) throw new Error("Paste your OpenRouter API key first.");
+  if ($("orRemember").checked) localStorage.setItem("orKey", key);
+  return async j => {
+    const r = await fetch("https://openrouter.ai/api/v1/chat/completions", { method: "POST",
+      headers: { "Content-Type": "application/json", "Authorization": "Bearer " + key },
+      body: JSON.stringify({ model: $("orModel").value.trim(), messages: messages(j), temperature: 0, response_format: { type: "json_object" } }) });
+    if (!r.ok) throw new Error("OpenRouter answered " + r.status + (r.status === 429 ? " (free model rate limit, wait a minute)" : ""));
+    return parseJson((await r.json()).choices[0].message.content);
+  };
+}
+
+$("aiProvider").onchange = () => { const v = $("aiProvider").value; $("aiOllama").hidden = v !== "ollama"; $("aiOpenrouter").hidden = v !== "openrouter"; };
+if (localStorage.getItem("orKey")) { $("orKey").value = localStorage.getItem("orKey"); $("orRemember").checked = true; }
+$("aiHideNo").onchange = () => PROFILE && render();
+$("aiRun").onclick = async () => {
+  if (!PROFILE) { $("aiStatus").textContent = "Upload a resume first."; return; }
+  const n = Math.min(40, Math.max(3, +$("aiCount").value || 15)), targets = SHOWN.slice(0, n);
+  try {
+    $("aiStatus").textContent = "Starting the AI…";
+    const judge = await makeJudge($("aiProvider").value);
+    let done = 0;
+    for (const j of targets) {
+      try { j._ai = await judge(j); j._ai.verdict = String(j._ai.verdict || "partial").toLowerCase(); }
+      catch (e) { if (done === 0) throw e; j._ai = { verdict: "partial", reason: "(AI call failed: " + e.message + ")", eligibility_issues: [], missing: [] }; }
+      $("aiStatus").textContent = `AI checked ${++done} of ${targets.length}…`;
+      if (done % 3 === 0) render();
+    }
+    $("aiStatus").textContent = `Done. AI checked ${done} notices. It is a small model, so confirm details in the official notice.`;
+    render();
+  } catch (e) { $("aiStatus").textContent = "AI check failed: " + e.message; }
+};
+
+fetch("jobs.json", { cache: "no-store" }).then(r => r.json()).then(d => {
+  const today = new Date().setHours(0, 0, 0, 0);
+  d.jobs = d.jobs.filter(j => j.closing ? new Date(j.closing + "T00:00:00") >= today
+                                        : (today - new Date(j.first_seen + "T00:00:00")) / 864e5 <= 21);   // undated: only if recently seen
+  DATA = d;
+  $("srcCount").textContent = d.sources_total;
+  $("updated").textContent = `${d.jobs.length} open notices checked from ${d.sources_ok} of ${d.sources_total} pages. Last updated ${d.generated.replace("T", " ")} IST.`;
+  if (d.failed.length) { $("failBox").hidden = false; $("fails").innerHTML = d.failed.map(f => `<li>${esc(f.source)}: ${esc(f.reason)}</li>`).join(""); }
+}).catch(() => { $("status").textContent = "Could not load the job list. If you opened this file directly, serve it with a web server instead."; });
+</script></body></html>

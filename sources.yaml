@@ -1,0 +1,64 @@
+# category: teaching | tech | bank | state   (exam notices are detected by keyword in every source)
+# Entries marked TODO had no URL in the original list; fill in or delete.
+
+# ---- Central: tech / science ----
+- {name: UPSC advertisements, url: "https://www.upsc.gov.in/advertisements/", category: tech}
+- {name: UPSC ORA, url: "https://upsconline.nic.in", category: tech}
+- {name: UIDAI work with UIDAI, url: "https://uidai.gov.in/en/about-uidai/work-with-uidai", category: tech}
+- {name: NIC recruitment, url: "https://recruitment.nic.in", category: tech}
+- {name: C-DAC current jobs, url: "https://www.cdac.in/index.aspx?id=current_jobs", category: tech}
+- {name: STPI vacancies, url: "https://www.stpi.in/en/jobs", category: tech}
+- {name: NIELIT recruitment, url: "https://nielit.gov.in/recruitments", category: tech}
+- {name: NPCI careers, url: "https://careers.npci.org.in/jobs/Careers", category: tech}
+- {name: ReBIT join us, url: "https://rebit.org.in/join-us", category: tech}
+- {name: IDRBT careers, url: "https://www.idrbt.ac.in/careers/", category: tech, location: Hyderabad}
+- {name: CRIS, url: "https://cris.org.in", category: tech}
+- {name: ECIL job openings, url: "https://ecil.co.in/jobopenings", category: tech, location: Hyderabad}
+- {name: ECIL what's new, url: "https://www.ecil.co.in/whats_new", category: tech, location: Hyderabad}
+- {name: BEL careers, url: "https://bel-india.in/Careers.aspx", category: tech}
+- {name: MIDHANI career, url: "https://midhani-india.in/department_hrd/career-at-midhani/", category: tech}
+- {name: TIFR Hyderabad, url: "https://recruitment.tifrh.res.in/", category: tech, location: Hyderabad}
+- {name: NeGD careers, url: "https://negd.gov.in/careers", category: tech}
+- {name: Digital India Corp ORA, url: "https://ora.digitalindiacorporation.in/", category: tech}
+- {name: DRDO RAC, url: "https://rac.gov.in/index.php?lang=en&id=0", category: tech}
+- {name: RailTel careers, url: "https://www.railtelindia.com/careers.html", category: tech}   # TODO verify
+- {name: BDL careers, url: "https://bdl-india.in/careers", category: tech}                     # TODO verify
+- {name: Coal India careers, url: "https://www.coalindia.in/careers/", category: tech}         # TODO: /jobs is 404 too; need real URL
+- {name: SSC notices, url: "https://ssc.gov.in/", category: tech}                              # Selection Posts
+
+# ---- Telangana ----
+- {name: TGPSC direct recruitment, url: "https://websitenew.tgpsc.gov.in/directRecruitment", category: state, location: Hyderabad}
+- {name: Telangana ITE&C, url: "https://it.telangana.gov.in", category: state, location: Hyderabad}
+- {name: T-Hub careers, url: "https://t-hub.co/careers", category: state, location: Hyderabad}
+- {name: WE Hub, url: "https://wehub.telangana.gov.in", category: state, location: Hyderabad}
+- {name: TGSPDCL, url: "https://tgsouthernpower.org/", category: state, location: Hyderabad}
+
+# ---- Banks / financial institutions ----
+- {name: SBI careers, url: "https://sbi.co.in/web/careers/current-openings", category: bank}
+- {name: Bank of Baroda, url: "https://www.bankofbaroda.in/career/current-opportunities", category: bank}
+# TODO PNB: this URL is a general site page, not a job list. Add the real recruitment page.
+# - {name: PNB recruitments, url: "https://www.pnbindia.in/Recruitments.aspx", category: bank}
+- {name: Canara Bank, url: "https://www.canarabank.bank.in/", category: bank}      # homepage only; find careers path
+- {name: Union Bank, url: "https://www.unionbankofindia.bank.in/en/home", category: bank}   # homepage only; find recruitment path
+- {name: Bank of India, url: "https://bankofindia.co.in/career", category: bank}                       # TODO verify
+- {name: Indian Bank, url: "https://www.indianbank.in/career/", category: bank}
+- {name: IOB, url: "https://www.iob.bank.in/en/", category: bank}   # homepage only; find careers path
+- {name: UCO Bank, url: "https://www.ucobank.com/english/job-opportunities.aspx", category: bank}       # TODO verify
+- {name: Bank of Maharashtra, url: "https://bankofmaharashtra.in/current-openings", category: bank}   # TODO: .bank.in did not resolve from here
+- {name: Punjab & Sind Bank, url: "https://punjabandsindbank.co.in/content/recruitment", category: bank}   # TODO: .bank.in did not resolve from here
+- {name: IDBI, url: "https://www.idbibank.in/idbi-bank-careers-current-openings.asp", category: bank}
+- {name: RBI opportunities, url: "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx", category: bank}
+- {name: IBPS, url: "https://www.ibps.in/", category: bank}
+- {name: FSIB, url: "https://fsib.org.in/", category: bank}                                            # TODO verify
+
+# ---- Teaching: central & autonomous ----
+- {name: KVS employment, url: "https://kvsangathan.nic.in/employment-notice/", category: teaching}
+- {name: NVS recruitment, url: "https://navodaya.gov.in/nvs/en/Recruitment/Recruitment-Notifications/", category: teaching}   # TODO verify
+- {name: NESTS EMRS, url: "https://nests.tribal.gov.in/", category: teaching}
+- {name: TSEMRS, url: "https://tsemrs.telangana.gov.in/", category: teaching, location: Hyderabad}                          # TODO verify
+- {name: AEES, url: "https://www.aees.gov.in/", category: teaching}                                    # TODO verify
+- {name: KV Gachibowli, url: "https://gachibowli.kvs.ac.in/", category: teaching, location: Hyderabad}                      # TODO: did not resolve; need real URL
+- {name: KV BHEL Ramachandrapuram, url: "https://bhelramachandrapuram.kvs.ac.in/", category: teaching, location: Hyderabad}  # TODO verify
+- {name: AECS-2 ECIL, url: "https://aecs2hyderabad.kvs.ac.in/", category: teaching, location: Hyderabad}                    # TODO verify
+# ---- Teaching: Hyderabad CBSE schools (URLs not given; add when known) ----
+# Bhavan's BHEL, Bhavan's Jubilee Hills, DPS Nacharam/Khajaguda, CHIREC

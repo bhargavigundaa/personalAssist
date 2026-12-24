@@ -1,0 +1,27 @@
+# Edit freely, no code changes needed. Regexes are case-insensitive, except parts wrapped
+# in (?-i:...) which are case-SENSITIVE (used for short acronyms like IT, SO, AI).
+
+global_exclude: 'tender|quotation|auction|\bRFP\b|Group[ -]?D\b|peon|driver|\bMTS\b|Class[ -]?IV|sweeper|watchman|canteen|\bEOI\b|empanelment|NEET|\bJEE\b|topper|secures?\b|\bclears?\b|students? of\b|celebrat|inaugurat|achiev|medal|\bwinners?\b|felicitat|annual day|sports day|\bvisit(s|ed)?\b|workshop|webinar|\bfestival|provisionally selected|selected candidates|candidates selected|selection list|select list|final result|\bresults?\b|merit list|wait[ -]?list|answer key|cut[ -]?off|marks|scorecard|corrigendum|award|press release|newsletter|tender|annual report|shortlisted|proforma|format of|declaration|hand-?out|scribe|undertaking|further selection|status updation|update on|admit card|call letter|hall ticket|Electrical|Civil|Mechanical|Chemical|Fire Safety|Security Officer|Economist|Chartered Accountant|Company Secretary|Treasury|Risk Officer|\bLaw\b|Legal|Medical|Nurse|Pharmac|Horticulture|Agricultur|interview schedule|presentation made|book appointment|\bportal\b|navigation|instructions|निर्देश|\bFAQ|fintech initiatives|positive pay|banking assistant'
+
+# A row must match its source category's role regex (or any role regex for exam notices).
+role:
+  teaching: '(?-i:\bPGT\b|\bTGT\b|\bKVS\b|\bNVS\b|\bJNV\b|\bEMRS\b|\bAEES\b)|Post[ -]Graduate Teacher|Computer Science|Informatics Practices|Navodaya|Kendriya|Teacher'
+  tech: 'Scientific Officer|Executives?|Software|Developer|Engineer|Scientist|Programmer|Analyst|Architect|Project Manager|Information Technology|Computer (Science|Engineer|Programmer|Officer)|(?-i:\bIT\b)'
+  bank: 'Digital|Fintech|Specialist (Cadre )?Officer|(?-i:\bSO\b)|IT Officer|Manager.{0,30}(?-i:\bIT\b)|Digital Banking|Information Security|Cyber|Technology Officer|Chief (Technology|Information|Digital)'
+  state: 'Software|Developer|Engineer|Programmer|Analyst|Scientist|Lecturer|Teacher|(?-i:\bIT\b|\bPGT\b)'
+
+# Exam / process notices. Kept only together with a role match.
+exam: '(?-i:\bCBT\b)|Exam(ination)? (Date|Schedule|City)|Syllabus|Interview (Schedule|Date)|Document Verification'
+
+# +2 each: from 14+ years, Tech Lead / Engineering Manager
+seniority: 'Vice President|\bDVP\b|\bAVP\b|\bSVP\b|Dy\.? ?(Vice|Manager)|Deputy Manager|\bSenior\b|(?-i:\bSr\.?\b)|\bLead\b|\bHead\b|Chief|Principal|Architect|Manager|\bAGM\b|\bDGM\b|Scientist[ -]?(E|F|G)\b|Director|Consultant|SMGS|MMGS|JMGS|Scale[ -]?(III|IV|V)\b|Specialist (Cadre )?Officer|(?-i:\bSO\b)'
+
+# +1 each: fintech, edtech, platform, AI background
+domain: 'Digital|Fintech|\bPayments?\b|\bUPI\b|Banking Technology|Mobile Banking|Cyber|Information Security|Analytics|\bData (Science|Engineer|Analyst|Scientist|Architect|Management)|Cloud|DevOps|(?-i:\bAI\b)|Artificial Intelligence|Machine Learning|Full[ -]?Stack|Front[ -]?end|Web Developer|EdTech|E-?Learning'
+
+# Years of experience she has; rows asking more are flagged.
+my_years: 14
+
+# Teaching posts in other subjects are not useful for a Computer Science teacher.
+other_subjects: 'शारीरिक|हिंदी|संस्कृत|Geography|Biology|Economics|English|Hindi|Chemistry|Physics|Commerce|Mathematics|\\bMaths?\\b|Music|\\bArt\\b|Social (Science|Studies)|History|Sanskrit|Librarian|\\bPET\\b|Physical|Accountant|Regional Language|Urdu|Telugu|Agriculture|Home Science|Psychology|Political'
+my_subject: 'Computer|Informatics|\\bCS\\b|\\bIT\\b|Information Technology'

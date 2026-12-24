@@ -1,0 +1,3249 @@
+{
+ "generated": "2026-12-24T08:39+05:30",
+ "sources_ok": 28,
+ "sources_total": 50,
+ "failed": [
+  {
+   "source": "UPSC ORA",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "UIDAI work with UIDAI",
+   "reason": "SSLError: HTTPSConnectionPool(host='uidai.gov.in', port=443): Max retries exceeded with url: /en/about-uidai/work-with-uidai (Caus"
+  },
+  {
+   "source": "NIC recruitment",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "NIELIT recruitment",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "ReBIT join us",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "ECIL job openings",
+   "reason": "HTTPError: 403 Client Error: Forbidden for url: https://ecil.co.in/jobopenings"
+  },
+  {
+   "source": "BEL careers",
+   "reason": "HTTPError: 404 Client Error: Not Found for url: https://bel-india.in/Careers.aspx"
+  },
+  {
+   "source": "TIFR Hyderabad",
+   "reason": "fetched with ssl-unverified (works, but certificate is broken)"
+  },
+  {
+   "source": "RailTel careers",
+   "reason": "SSLError: HTTPSConnectionPool(host='www.railtelindia.com', port=443): Max retries exceeded with url: /careers.html (Caused by SSLE"
+  },
+  {
+   "source": "BDL careers",
+   "reason": "HTTPError: 404 Client Error: Not Found for url: https://bdl-india.in/careers"
+  },
+  {
+   "source": "Coal India careers",
+   "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.coalindia.in/careers/"
+  },
+  {
+   "source": "SSC notices",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "T-Hub careers",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "TGSPDCL",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "Bank of India",
+   "reason": "HTTPError: 403 Client Error: Forbidden for url: https://bankofindia.co.in/career"
+  },
+  {
+   "source": "Indian Bank",
+   "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.indianbank.in', port=443): Max retries exceeded with url: /career/ (Caused by ConnectTimeo"
+  },
+  {
+   "source": "UCO Bank",
+   "reason": "fetched with ssl-unverified (works, but certificate is broken)"
+  },
+  {
+   "source": "Bank of Maharashtra",
+   "reason": "ConnectTimeout: HTTPSConnectionPool(host='bankofmaharashtra.in', port=443): Max retries exceeded with url: /current-openings (Caused by "
+  },
+  {
+   "source": "Punjab & Sind Bank",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='punjabandsindbank.co.in', port=443): Max retries exceeded with url: /content/recruitment (Caus"
+  },
+  {
+   "source": "RBI opportunities",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "IBPS",
+   "reason": "fetched with ssl-unverified (works, but certificate is broken)"
+  },
+  {
+   "source": "NVS recruitment",
+   "reason": "0 links found (page may be JavaScript-rendered)"
+  },
+  {
+   "source": "KV Gachibowli",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='gachibowli.kvs.ac.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
+  },
+  {
+   "source": "KV BHEL Ramachandrapuram",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='bhelramachandrapuram.kvs.ac.in', port=443): Max retries exceeded with url: / (Caused by NameRe"
+  },
+  {
+   "source": "AECS-2 ECIL",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='aecs2hyderabad.kvs.ac.in', port=443): Max retries exceeded with url: / (Caused by NameResoluti"
+  }
+ ],
+ "jobs": [
+  {
+   "title": "Recruitment of Financial Literacy Counselor on contractual basis",
+   "context": "Recruitment of Financial Literacy Counselor on contractual basis |  | Jorhat | Last date 27/12/2026 | Experience As per Detailed Advertisement",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-financial-literacy-counselor-on-contractual-basis-27-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-27",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "RECRUITMENT OF PROFESSIONALS ON REGULAR BASIS IN VARIOUS DEPARTMENTS: BOB/HRM/REC/ADVT/2026/22",
+   "context": "RECRUITMENT OF PROFESSIONALS ON REGULAR BASIS IN VARIOUS DEPARTMENTS: BOB/HRM/REC/ADVT/2026/22 | BOB/HRM/REC/ADVT/2026/22 | Pan India | Last date 28/12/2026 | Experience As per Detailed Advertisement",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-regular-basis-in-various-departments-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Officer in Company Secretariat Department JMG/S-I New Vacancies",
+   "context": "Officer in Company Secretariat Department JMG/S-I New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON REGULAR BASIS IN VARIOUS DEPARTMENTS: BOB/HRM/REC/ADVT/2026/22 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-regular-basis-in-various-departments-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Manager in Company Secretariat Department MMG/S-II New Vacancies",
+   "context": "Manager in Company Secretariat Department MMG/S-II New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON REGULAR BASIS IN VARIOUS DEPARTMENTS: BOB/HRM/REC/ADVT/2026/22 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-regular-basis-in-various-departments-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21",
+   "context": "RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | BOB/HRM/REC/ADVT/2026/21 | Pan India | Last date 28/12/2026 | Experience As per Detailed Advertisement",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Assistant Vice President I \u2013 AI Engineer New Vacancies",
+   "context": "Assistant Vice President I \u2013 AI Engineer New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Assistant Vice President I \u2013 Acquisition & Relationship Manager Unfilled Vacancies^",
+   "context": "Assistant Vice President I \u2013 Acquisition & Relationship Manager Unfilled Vacancies^ | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 PeopleSoft Technical Developer \u2013 HRMS New Vacancies",
+   "context": "Dy. Manager \u2013 PeopleSoft Technical Developer \u2013 HRMS New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Assistant Vice President I \u2013 Threat Hunting Expert",
+   "context": "Assistant Vice President I \u2013 Threat Hunting Expert | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Vice President \u2013 Deputy SOC Head",
+   "context": "Dy. Vice President \u2013 Deputy SOC Head | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Debit Card Support",
+   "context": "Dy. Manager \u2013 Debit Card Support | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Sales",
+   "context": "Dy. Manager \u2013 Digital Sales | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Business Manager \u2014 Payment Aggregator",
+   "context": "Dy. Manager \u2013 Business Manager \u2014 Payment Aggregator | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Fraud prevention specialists",
+   "context": "Dy. Manager \u2013 Digital Fraud prevention specialists | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Marketing Specialist for Analytic Management Platforms",
+   "context": "Dy. Manager \u2013 Digital Marketing Specialist for Analytic Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Marketing Specialist for Personalization Management Platforms",
+   "context": "Dy. Manager \u2013 Digital Marketing Specialist for Personalization Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013Digital Marketing Specialist for Campaign Management Platforms",
+   "context": "Dy. Manager \u2013Digital Marketing Specialist for Campaign Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Vice President \u2013 Digital Partnership Lead \u2013 Fintechs",
+   "context": "Dy. Vice President \u2013 Digital Partnership Lead \u2013 Fintechs | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Payment - International",
+   "context": "Dy. Manager \u2013 Digital Payment - International | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Vice President \u2013 Head - Merchant Business Acquiring",
+   "context": "Dy. Vice President \u2013 Head - Merchant Business Acquiring | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Merchant Acquiring Ops Team",
+   "context": "Dy. Manager \u2013 Merchant Acquiring Ops Team | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 New Age Mobile Banking App Product Manager",
+   "context": "Dy. Manager \u2013 New Age Mobile Banking App Product Manager | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Project Manager",
+   "context": "Dy. Manager \u2013 Project Manager | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Start Up Business Lead \u2013 Late-Stage Startups/Fintech Engagements",
+   "context": "Dy. Manager \u2013 Start Up Business Lead \u2013 Late-Stage Startups/Fintech Engagements | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Testing Specialist",
+   "context": "Dy. Manager \u2013 Testing Specialist | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Testing Specialist for Digital Products",
+   "context": "Dy. Manager \u2013 Testing Specialist for Digital Products | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Deputy Manager: Product - ONDC (Open Network for Digital Commerce)",
+   "context": "Deputy Manager: Product - ONDC (Open Network for Digital Commerce) | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Deputy Manager: Digital Product - CBDC",
+   "context": "Deputy Manager: Digital Product - CBDC | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Deputy Manager: Product - Mobile Business Application",
+   "context": "Deputy Manager: Product - Mobile Business Application | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-28",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO:CRPD/SCO/2026-27/33 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTI",
+   "context": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO:CRPD/SCO/2026-27/33 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTISEMENT English (1024 KB) (NEW) APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW) (NEW) BIODATA (NEW) Apply Now",
+   "url": "https://sbi.co.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-31",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "RECRUITMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO: CRPD/SCO/2026-27/35 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVER",
+   "context": "RECRUITMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO: CRPD/SCO/2026-27/35 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTISEMENT English (1354 KB) (NEW) APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW) (NEW) BIODATA (NEW) CTC NEGOTIATION FORM (NEW) Apply Now",
+   "url": "https://sbi.co.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2026-12-31",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Work Assistant (Auxiliary) Administration",
+   "context": "3. Work Assistant (Auxiliary) Administration \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/13",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Work Assistant (Technical) - IT IT",
+   "context": "5. Work Assistant (Technical) - IT IT \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/15",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Project Scientific Officer (F) .",
+   "context": "6. Project Scientific Officer (F) . \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/16",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Project Scientific Officer (C) Material Science Group",
+   "context": "7. Project Scientific Officer (C) Material Science Group \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/17",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Project Scientific Officer (C) Microscopy facility",
+   "context": "8. Project Scientific Officer (C) Microscopy facility \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/18",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Project Scientific Officer (C) IT",
+   "context": "9. Project Scientific Officer (C) IT \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/19",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Project Engineer (C) HVAC",
+   "context": "10. Project Engineer (C) HVAC \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/20",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Project Scientific Officer (B) IT",
+   "context": "11. Project Scientific Officer (B) IT \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/21",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Project Scientific Assistant (B) .",
+   "context": "12. Project Scientific Assistant (B) . \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
+   "url": "https://recruitment.tifrh.res.in/apply-now/22",
+   "source": "TIFR Hyderabad",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-01",
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Recruitment of MD & CEO for Baroda Sun Technologies Ltd. (BSTL) a Wholly Owned Subsidiary of Bank of Baroda on Fixed Term Engagement (Contractual) Basis Advt. No. BOB/HRM/REC/ADVT/2026/23",
+   "context": "Recruitment of MD & CEO for Baroda Sun Technologies Ltd. (BSTL) a Wholly Owned Subsidiary of Bank of Baroda on Fixed Term Engagement (Contractual) Basis Advt. No. BOB/HRM/REC/ADVT/2026/23 |  |  | Last date 11/01/2027 | Experience As per Detailed Advertisement",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-md-ceo-for-baroda-sun-technologies-ltd-11-01",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-11",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (FTE) (Apply Online from 22.12.2026 TO 11.01.2027) ADVERTISEMENT NO: CRPD/SCO/2026-27/37 LAST DATE TO APPLY : 11-01-2027 DOWNLOAD",
+   "context": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (FTE) (Apply Online from 22.12.2026 TO 11.01.2027) ADVERTISEMENT NO: CRPD/SCO/2026-27/37 LAST DATE TO APPLY : 11-01-2027 DOWNLOAD ADVERTISEMENT English (1 MB) (NEW) APPLY ONLINE (22.12.2026 TO 11.01.2027) (NEW) BIODATA (NEW) CTC NEGOTIATION FORM (NEW) Apply Now",
+   "url": "https://sbi.co.in/documents/77530/57941334/22122026_DRAFT+ADVT+_SCO+_37.pdf/56b7f3dc-3371-9845-cd5b-1315ed4ba13b?t=1797933817281",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-11",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Web Information Manager",
+   "context": "Web Information Manager",
+   "url": "https://www.bankofbaroda.in/web-information-manager",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Recruitment of Professionals on Regular Basis for Retail Liabilities and Rural & Agri Banking Departments Advt No. BOB/HRM/REC/ADVT/2025/11",
+   "context": "Recruitment of Professionals on Regular Basis for Retail Liabilities and\u00a0Rural\u00a0& Agri Banking Departments Advt No. BOB/HRM/REC/ADVT/2025/11 | Advt. No. BOB/HRM/REC/ADVT/2025/11 |  | Last date  | Experience As per Detailed Advertisement",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/liabilities-and-rural-and-agri-banking-departments-advt-no-26-08",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Walk-In Interview for the positions of Project Manager, Senior Project Engineer, Project Engineer, Project Associate and Project Support Staff to be posted in Guwahati, Assam",
+   "context": "Walk-In Interview for the positions of Project Manager, Senior Project Engineer, Project Engineer, Project Associate and Project Support Staff to be posted in Guwahati, Assam",
+   "url": "https://www.cdac.in/index.aspx?id=pdf_hrd_sil&dynamicId=walkin-CINE-REC-2026-01.pdf",
+   "source": "C-DAC current jobs",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Recruitment for Project Staff on Various Contract positions @ Various locations for CDAC, Thiruvananthapuram through WALK IN/ONLINE interview",
+   "context": "Recruitment for Project Staff on Various Contract positions @ Various locations for CDAC, Thiruvananthapuram through WALK IN/ONLINE interview",
+   "url": "https://www.cdac.in/index.aspx?id=ca_TvmContractStaff130526",
+   "source": "C-DAC current jobs",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Applications are invited (online only) for C-DAC Adjunct Engineer (CAE) scheme from motivated and experienced researchers for doing research in C-DAC interest areas",
+   "context": "Applications are invited (online only) for C-DAC Adjunct Engineer (CAE) scheme from motivated and experienced researchers for doing research in C-DAC interest areas",
+   "url": "https://www.cdac.in/index.aspx?id=job_corp_CAE_2020",
+   "source": "C-DAC current jobs",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Applications are invited (online only) for Adjunct Scientist (ADS) scheme from motivated and experienced researchers for doing research in C-DAC",
+   "context": "Applications are invited (online only) for Adjunct Scientist (ADS) scheme from motivated and experienced researchers for doing research in C-DAC",
+   "url": "https://www.cdac.in/index.aspx?id=job_corp_ADS_2020",
+   "source": "C-DAC current jobs",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Executive Committee \u0915\u093e\u0930\u094d\u092f\u0915\u093e\u0930\u0940 \u0938\u092e\u093f\u0924\u093f",
+   "context": "Executive Committee \u0915\u093e\u0930\u094d\u092f\u0915\u093e\u0930\u0940 \u0938\u092e\u093f\u0924\u093f",
+   "url": "https://cris.org.in/swipe?t=1",
+   "source": "CRIS",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "SAG Officers's Training \u090f\u0938\u090f\u091c\u0940 \u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902 \u0915\u093e \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923",
+   "context": "SAG Officers's Training \u090f\u0938\u090f\u091c\u0940 \u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902 \u0915\u093e \u092a\u094d\u0930\u0936\u093f\u0915\u094d\u0937\u0923",
+   "url": "https://cris.org.in/swipe?t=7",
+   "source": "CRIS",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Canara Bank Investor/Analyst Interaction Calendar",
+   "context": "Canara Bank Investor/Analyst Interaction Calendar",
+   "url": "https://www.canarabank.bank.in/pages/canara-bank-investor/analyst-interaction-calendar",
+   "source": "Canara Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "REGULATORY DISCLOSURES",
+   "context": "RTI ACT REGULATIONS REGULATORY DISCLOSURES DISCLAIMER DESIGNATED OFFICERS FOR LEA MATTERS (.pdf - 85.31 KB)",
+   "url": "https://www.canarabank.bank.in/regulatory-disclosure",
+   "source": "Canara Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DESIGNATED OFFICERS FOR LEA MATTERS (.pdf - 85.31 KB)",
+   "context": "RTI ACT REGULATIONS REGULATORY DISCLOSURES DISCLAIMER DESIGNATED OFFICERS FOR LEA MATTERS (.pdf - 85.31 KB)",
+   "url": "https://www.canarabank.bank.in/documents/d/guest/designated-officers-1",
+   "source": "Canara Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Defence Research and Development Organisation Recruitment & Assessment Centre (RAC) Search",
+   "context": "Defence Research and Development Organisation Recruitment & Assessment Centre (RAC) Search",
+   "url": "https://india.gov.in",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Selection for PG",
+   "context": "Programmes Recruitment Assessment Selection for PG LDCE",
+   "url": "https://rac.gov.in/content.php?lang=en&id=41",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Programmes Recruitment Assessment Selection for PG LDCE",
+   "context": "Programmes Recruitment Assessment Selection for PG LDCE",
+   "url": "https://rac.gov.in/content.php?lang=en&id=17",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Career Opportunity",
+   "context": "Career Opportunity Direct Recruitment Lateral Entry",
+   "url": "Javascript:void(0);",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Direct Recruitment",
+   "context": "Career Opportunity Direct Recruitment Lateral Entry",
+   "url": "https://rac.gov.in/content.php?lang=en&id=62",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Lateral Entry",
+   "context": "Career Opportunity Direct Recruitment Lateral Entry",
+   "url": "https://rac.gov.in/content.php?lang=en&id=16",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Brief Advertisement",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157_brief.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Frequently Asked Questions - Administrative",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157_faq.pdf?ver=2",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Frequently Asked Questions - Technical",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/drdo/public/advt_157_faq_technical.pdf?ver=1",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Pay Equivalence Matrix",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157_payEquivalence_v1.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Tentative Schedule",
+   "context": "Check latest updates Brief Advertisement Advertisement Frequently Asked Questions - Administrative Frequently Asked Questions - Technical Pay Equivalence Matrix Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_157_calendar04.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Advertisement Tentative Schedule",
+   "context": "Advertisement Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_156_v3.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Advertisement Pay Equivalence Criteria Tentative Schedule",
+   "context": "Advertisement Pay Equivalence Criteria Tentative Schedule",
+   "url": "https://rac.gov.in/download/advt_154.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Pay Equivalence Criteria",
+   "context": "Advertisement Pay Equivalence Criteria Tentative Schedule",
+   "url": "https://rac.gov.in/download/payEquivalenceCriteria_advt154.pdf",
+   "source": "DRDO RAC",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Apprenticeship Opportunities",
+   "context": "Apprenticeship Opportunities",
+   "url": "https://www.ecil.co.in/apprenticeship",
+   "source": "ECIL what's new",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Online applications are invited for the Posts of General Managers at Headquarters in Hyderabad(Backlog Posts) Advertisement (pdf / 719.14 KiB)",
+   "context": "Online applications are invited for the Posts of General Managers at Headquarters in Hyderabad(Backlog Posts) Advertisement (pdf / 719.14 KiB)",
+   "url": "https://www.ecil.co.in/jobs/Advt_14_2026.pdf",
+   "source": "ECIL what's new",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Online applications are invited for Various Lateral Entry Posts at Headquarters in Hyderabad. Advertisement (pdf / 884.70 KiB)",
+   "context": "Online applications are invited for Various Lateral Entry Posts at Headquarters in Hyderabad. Advertisement (pdf / 884.70 KiB)",
+   "url": "https://www.ecil.co.in/jobs/Advt_13_2026.pdf",
+   "source": "ECIL what's new",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Engagement of Graduate Engineer Apprentice (GEA) / Technician (Diploma) Apprentices (TA) for 2026-27 Advertisement (pdf / 586.51 KiB)",
+   "context": "Engagement of Graduate Engineer Apprentice (GEA) / Technician (Diploma) Apprentices (TA) for 2026-27 Advertisement (pdf / 586.51 KiB)",
+   "url": "https://www.ecil.co.in/jobs/Advt_12_2026.pdf",
+   "source": "ECIL what's new",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Web Information Manager",
+   "context": "Web Information Manager",
+   "url": "https://www.ecil.co.in/wim",
+   "source": "ECIL what's new",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "VACANCIES & RECOMMENDATIONS",
+   "context": "VACANCIES & RECOMMENDATIONS",
+   "url": "https://fsib.org.in/vacancies-recommendations/",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dec 2026 Recommendation for the positions of Executive Director in non-life PSICs",
+   "context": "4 Dec 2026 Recommendation for the positions of Executive Director in non-life PSICs",
+   "url": "https://fsib.org.in/wp-content/uploads/2026/12/Result-for-ED-in-PSICs-04.12.2026-Website-1.pdf",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Nov 2026 Vacancy for the position of MD in LIC",
+   "context": "30 Nov 2026 Vacancy for the position of MD in LIC",
+   "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-for-MD-LIC-English-1.pdf",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Nov 2026 Vacancy for the position of MD in EXIM Bank of India",
+   "context": "23 Nov 2026 Vacancy for the position of MD in EXIM Bank of India",
+   "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-MD-EXIM-Bank-3.pdf",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Nov 2026 Vacancy for the position of DMD in SIDBI",
+   "context": "18 Nov 2026 Vacancy for the position of DMD in SIDBI",
+   "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-DMD-SIDBI-1.pdf",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Nov 2026 Vacancy for the position of CMD in AICIL",
+   "context": "17 Nov 2026 Vacancy for the position of CMD in AICIL",
+   "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-for-CMD-AICIL-1.pdf",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Nov 2026 Vacancy for the position of MD & CEO in Punjab & Sind Bank",
+   "context": "16 Nov 2026 Vacancy for the position of MD & CEO in Punjab & Sind Bank",
+   "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-1.pdf",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Public Sector Banks",
+   "context": "Services The Financial Services Institutions Bureau is mandated to recommend persons for appointment as whote-time Directors and non-executive Chairpersons on the Boards of financial services institutions and for advising on certain other matters relating to personnel management in these institutions. Public Sector Banks Insurance Companies Financial Institutions Leadership Development",
+   "url": "https://banksboardbureau.org.in/public-sector-banks",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Insurance Companies",
+   "context": "Services The Financial Services Institutions Bureau is mandated to recommend persons for appointment as whote-time Directors and non-executive Chairpersons on the Boards of financial services institutions and for advising on certain other matters relating to personnel management in these institutions. Public Sector Banks Insurance Companies Financial Institutions Leadership Development",
+   "url": "https://banksboardbureau.org.in/insurance-companies",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Financial Institutions",
+   "context": "Services The Financial Services Institutions Bureau is mandated to recommend persons for appointment as whote-time Directors and non-executive Chairpersons on the Boards of financial services institutions and for advising on certain other matters relating to personnel management in these institutions. Public Sector Banks Insurance Companies Financial Institutions Leadership Development",
+   "url": "https://banksboardbureau.org.in/financial-institutions",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Leadership Development",
+   "context": "Services The Financial Services Institutions Bureau is mandated to recommend persons for appointment as whote-time Directors and non-executive Chairpersons on the Boards of financial services institutions and for advising on certain other matters relating to personnel management in these institutions. Public Sector Banks Insurance Companies Financial Institutions Leadership Development",
+   "url": "https://banksboardbureau.org.in/leadership-development",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Vacancies And Recommendations Current Vacancies The positions that are vacant in mandated institutions can be viewed here. The process of appointing suitable persons for these vacancies is at various",
+   "context": "Vacancies And Recommendations Current Vacancies The positions that are vacant in mandated institutions can be viewed here. The process of appointing suitable persons for these vacancies is at various stages. View All Upcoming Vacancies The positions that may fall vacant in the next six months can be viewed here. The process of reviewing the tenure of existing appointees and/or selection of suitabl",
+   "url": "https://fsib.org.in/composition-of-boards/?selectCate=&mystatus=vacant",
+   "source": "FSIB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+   "context": "CRP-CSA-XVI Posted on 23 Dec, 2026 Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Other Ongoing Recruitments View All",
+   "context": "Other Ongoing Recruitments View All",
+   "url": "https://www.ibps.in/index.php/recruitment",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+   "context": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+   "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+   "context": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+   "url": "https://ibpsreg.ibps.in/ippblmay26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+   "context": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+   "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+   "context": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+   "url": "https://ibpsreg.ibps.in/bomgeooct26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+   "context": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+   "context": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nseclnove26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+   "context": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+   "context": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+   "context": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+   "context": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+   "context": "SERVICES Personnel Selection Services for Recruitment, Promotion and Placement Assessment Centres Capacity Building Training for Interviewing Skills, Conduct of Group Discussions Nominating Experts",
+   "url": "https://www.ibps.in/index.php/services",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Assessment Centres",
+   "context": "SERVICES Personnel Selection Services for Recruitment, Promotion and Placement Assessment Centres Capacity Building Training for Interviewing Skills, Conduct of Group Discussions Nominating Experts",
+   "url": "https://www.ibps.in/index.php/services",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Capacity Building Training for Interviewing Skills, Conduct of Group Discussions",
+   "context": "SERVICES Personnel Selection Services for Recruitment, Promotion and Placement Assessment Centres Capacity Building Training for Interviewing Skills, Conduct of Group Discussions Nominating Experts",
+   "url": "https://www.ibps.in/index.php/services",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Nominating Experts",
+   "context": "SERVICES Personnel Selection Services for Recruitment, Promotion and Placement Assessment Centres Capacity Building Training for Interviewing Skills, Conduct of Group Discussions Nominating Experts",
+   "url": "https://www.ibps.in/index.php/services",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "CRP Clerical cadre",
+   "context": "CRP Clerical cadre CRP PO/MT CRP RRB CRP Specialist Officer",
+   "url": "https://www.ibps.in/index.php/clerical-cadre",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "CRP Specialist Officer",
+   "context": "CRP Clerical cadre CRP PO/MT CRP RRB CRP Specialist Officer",
+   "url": "https://www.ibps.in/index.php/specialist-officers",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Disclaimer Notice- Appointment of Concurrent Auditors for IDBI Bank Ltd.",
+   "context": "Disclaimer Notice- Appointment of Concurrent Auditors for IDBI Bank Ltd.",
+   "url": "https://www.idbibank.in/pdf/Notice-Appointment-of-CA-Firms-as-Concurrent-Auditors.pdf",
+   "source": "IDBI",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Revision of Threshold Limits and Appointment of New IEMs in IDBI Bank",
+   "context": "Revision of Threshold Limits and Appointment of New IEMs in IDBI Bank",
+   "url": "https://www.idbibank.in/pdf/New-IEMs-in-IDBI-Bank.pdf",
+   "source": "IDBI",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Nodal Officers for DRTs",
+   "context": "Nodal Officers for DRTs",
+   "url": "https://www.idbibank.in/pdf/NodalOfficersDRT.pdf",
+   "source": "IDBI",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Nodal Officers for Pension",
+   "context": "Nodal Officers for Pension",
+   "url": "https://www.idbibank.in/pdf/pension-nodal-officer-list.pdf",
+   "source": "IDBI",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Professors of Practice",
+   "context": "Team Director Faculty Professors of Practice Other Functionaries",
+   "url": "https://www.idrbt.ac.in/professors-of-practice/",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Other Functionaries",
+   "context": "Team Director Faculty Professors of Practice Other Functionaries",
+   "url": "https://www.idrbt.ac.in/other-functionaries/",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Registration (Click Here) Certification Programmes Executive Development Programmes Customised Programmes International Programmes",
+   "context": "Registration (Click Here) Certification Programmes Executive Development Programmes Customised Programmes International Programmes",
+   "url": "https://hunar.idrbt.ac.in/dashboard",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Rolling Advertisement for IT Infrastructure, Database & Cybersecurity Positions",
+   "context": "01 Rolling Advertisement for IT Infrastructure, Database & Cybersecurity Positions Apply Here >>",
+   "url": "https://www.idrbt.ac.in/wp-content/uploads/2026/12/Advt_09_2026-27_ITinfra_CyberSecurity_DB.pdf",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Recruitment for the Research Trainee",
+   "context": "02 Recruitment for the Research Trainee Apply Here >>",
+   "url": "https://www.idrbt.ac.in/wp-content/uploads/2026/09/RT-Advt-Sept-01-2026.pdf",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Recruitment for the Senior and Operation level Executives",
+   "context": "03 Recruitment for the Senior and Operation level Executives Apply Here >>",
+   "url": "https://www.idrbt.ac.in/wp-content/uploads/2026/07/CTO-and-Senior-Level-Executives_Jul_2026.pdf",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Recruitment for the Nutanix Administrator & Nutanix Associate Administrator",
+   "context": "04 Recruitment for the Nutanix Administrator & Nutanix Associate Administrator | Apply Here >>",
+   "url": "https://www.idrbt.ac.in/nutanix-administrator/",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Recruitment for the Senior, Associate & Lead Executives",
+   "context": "05 Recruitment for the Senior, Associate & Lead Executives | Apply Here >>",
+   "url": "https://www.idrbt.ac.in/wp-content/uploads/2026/05/Hiring-of-LeadSenior-AssociatesAssociatesSystem-Engineers-May2026.pdf",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Engagement of Professionals as Professors of Practice",
+   "context": "06 Engagement of Professionals as Professors of Practice | Apply Here >>",
+   "url": "https://www.idrbt.ac.in/wp-content/uploads/2024/09/Engagement-of-Professionals-as-Professors-of-Practice-Sept-2024.pdf",
+   "source": "IDRBT careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "SME-CONTRACTOR",
+   "context": "SME-CONTRACTOR",
+   "url": "https://www.iob.bank.in/en/sme-contractor",
+   "source": "IOB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Door-Step-Banking",
+   "context": "Various Government Schemes Door-Step-Banking Compliance-Officer-for-NPS",
+   "url": "https://www.iob.bank.in/en/door-step-banking",
+   "source": "IOB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Compliance-Officer-for-NPS",
+   "context": "Various Government Schemes Door-Step-Banking Compliance-Officer-for-NPS",
+   "url": "https://www.iob.bank.in/en/compliance-officer-for-nps",
+   "source": "IOB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Chief Vigilance Officer",
+   "context": "Chief Vigilance Officer",
+   "url": "https://www.iob.bank.in/en/Chief-Vigilance-Officer",
+   "source": "IOB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Web Information Manager",
+   "context": "Contact Us | Toll Free: 1800 890 4445 | 1800 425 4445 Web Information Manager WebSite Last Updated (date): 14-12-2026",
+   "url": "https://www.iob.bank.in/web-information-manager",
+   "source": "IOB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Policy on Selection and Appointment of SCAs and SBAs",
+   "context": "Policy on Selection and Appointment of SCAs and SBAs",
+   "url": "https://www.iob.bank.in/documents/d/guest/policy_selection_appointment_statutory_central_auditors_statutory_branch_auditors-1",
+   "source": "IOB",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "\u092d\u0930\u094d\u0924\u0940 \u0905\u0927\u093f\u0938\u0942\u091a\u0928\u093e \u0938\u0902\u0916\u094d\u092f\u093e 01/2025 \u0915\u0947 \u0905\u0902\u0924\u0930\u094d\u0917\u0924 KVS \u092e\u0947\u0902 TGT (\u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u090f\u0935\u0902 \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u0936\u093f\u0915\u094d\u0937\u093e) \u0924\u0925\u093e NVS \u092e\u0947\u0902 TGT (\u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u0936\u093f\u0915\u094d\u0937\u093e \u2013 \u092e\u0939\u093f\u0932\u093e \u090f\u0935\u0902 \u092a\u0941\u0930\u0941\u0937) \u092a\u0926\u094b\u0902 \u0939\u0947\u0924\u0941 \u091a\u092f\u0928 \u092a\u0948\u0928\u0932\u0964 \u0928\u0908",
+   "context": "\u092d\u0930\u094d\u0924\u0940 \u0905\u0927\u093f\u0938\u0942\u091a\u0928\u093e \u0938\u0902\u0916\u094d\u092f\u093e 01/2025 \u0915\u0947 \u0905\u0902\u0924\u0930\u094d\u0917\u0924 KVS \u092e\u0947\u0902 TGT (\u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u090f\u0935\u0902 \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u0936\u093f\u0915\u094d\u0937\u093e) \u0924\u0925\u093e NVS \u092e\u0947\u0902 TGT (\u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u0936\u093f\u0915\u094d\u0937\u093e \u2013 \u092e\u0939\u093f\u0932\u093e \u090f\u0935\u0902 \u092a\u0941\u0930\u0941\u0937) \u092a\u0926\u094b\u0902 \u0939\u0947\u0924\u0941 \u091a\u092f\u0928 \u092a\u0948\u0928\u0932\u0964 \u0928\u0908 22 Dec, 2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf",
+   "source": "KVS employment",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Contract Details",
+   "context": "Contract Details Over 5 Lakhs",
+   "url": "http://j",
+   "source": "MIDHANI career",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Over 5 Lakhs",
+   "context": "Contract Details Over 5 Lakhs",
+   "url": "https://midhani-india.in/department_purchase/midhani-contracts-details-over-5-lakhs/",
+   "source": "MIDHANI career",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Click here for E-recruitment",
+   "context": "Click here for E-recruitment",
+   "url": "http://erecruit.ap.nic.in/",
+   "source": "MIDHANI career",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "MDN/HR/E/NE/2/26",
+   "context": "1 Special Recruitment Drive for filling up of backlog vacancies in SC/ST/OBC categories 08-01-2027 MDN/HR/E/NE/2/26",
+   "url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
+   "source": "MIDHANI career",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Apprentices-Application-Format-for-GAT-TAT-ITI",
+   "context": "Apprentices-Application-Format-for-GAT-TAT-ITI",
+   "url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Apprentices-Application-Format-for-GAT-TAT-ITI-1.pdf",
+   "source": "MIDHANI career",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Non- Executive Pension Scheme",
+   "context": "Non- Executive Pension Scheme",
+   "url": "https://midhani-india.in/non-executive-pension-scheme/",
+   "source": "MIDHANI career",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Executive Committee",
+   "context": "Executive Committee",
+   "url": "https://nests.tribal.gov.in/show_content.php?lang=1&level=1&ls_id=132&lid=79",
+   "source": "NESTS EMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Vacancies- NESTS",
+   "context": "Career Vacancies- NESTS",
+   "url": "https://nests.tribal.gov.in/show_content.php?lang=1&level=1&ls_id=992&lid=148",
+   "source": "NESTS EMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Senior Associate Product Management Acceptance",
+   "context": "Senior Associate Product Management Acceptance | Mumbai | Role Overview : Be the driving force behind Credit on UPI & Credit Card acceptance growth story across India and beyond! Lead initiatives to make Credit Card & Credit Card on UPI the preferred choice for merchants both in domestic & international markets. Own the product roadmap, innovate & build Cr",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Associate NPCI Partners",
+   "context": "Associate NPCI Partners | Mumbai | Role Overview : \u00b7 Profile: Associate - NPCI Partner \u00b7 Place of posting: Mumbai \u00b7 Experience: 2 to 5 Years \u00b7 Educational Qualification: \u00b7 Essential: UG: - B. Tech/BE - Any Specialization \u00b7 PG: - M. Tech/MBA/PGDM - Any Specialization \u00b7 Preferred Industry Exp: Fintech / Payment Role Objective: Primary ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Customer Connect Unit",
+   "context": "Senior Associate Customer Connect Unit | Mumbai | The opportunity To join our Customer Connect Unit in Mumbai. As a Relationship Manager, you will be responsible for managing a portfolio of co-operative banks and Regional Rural Banks (RRBs), driving business growth, and ensuring exceptional customer experience. Job details Job Title: Senior Associa",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Fintech Solutions",
+   "context": "Senior Associate Fintech Solutions | Mumbai | \\u2022 Relationship Management : Actively manage relationships with Large Corporates, Fintech entities including TPAPs, Cobrand Partners, Merchants (NBFC, Retail) and aligning them with NPCI\\u2019s strategic objectives. \\u2022 Ecosystem Enablement: Support the Onboarding, enablement, and scaling of ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "EA to Executive Director -Growth",
+   "context": "EA to Executive Director -Growth | Mumbai | Executive Assistant (EA) - Job Description Job Title Executive Assistant (EA) Reporting To Managing Director & CEO / Executive Director / Senior Leadership Executive Role Purpose The Executive Assistant provides high-level administrative, operational and coordination support to the MD/CEO or assigne",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Associate FinTech Solutions",
+   "context": "Associate FinTech Solutions | Mumbai | The opportunity The Associate will support strategic relationships across the digital payments ecosystem, including FinTechs, TPAPs, Issuer Banks, Acquirer Banks, Co-brand Partners, and Merchants. The role involves partner engagement, onboarding, product adoption, business analytics, and cross-funct",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Business Operations",
+   "context": "Senior Associate Business Operations | Mumbai | Job Description and Duties Senior Associate \\u2013 Business Operations , NIPL Reports to: Incharge, Business Operations, NIPL Job Responsibilities: \\u2022 We are seeking a highly skilled and experienced Senior Associate who will play a critical role in managing and optimizing UPI (Unified Payment In",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Relationship Management (BIU)",
+   "context": "Senior Associate Relationship Management (BIU) | Mumbai | About the Role We are looking for a proactive and detail-oriented individual to support strategic initiatives across the digital payments ecosystem. The role involves working closely with banks, internal product teams, business stakeholders, and ecosystem partners to track project progress, drive pa",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Lead Financial Services",
+   "context": "Lead Financial Services | Mumbai | Role Name \\u2013 Financial Services Division: Relationship Management & Key Initiatives Place of Posting: Mumbai Experience: 5 to10 years of relevant work experience Qualification: BE/B.Tech (Preferred) / Post Graduation (MBA preferred) Role Summary NPCI is seeking a Lead \\u2013 Financial Services t",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Tech Relationship Management",
+   "context": "Senior Associate Tech Relationship Management | Mumbai | Role Overview The Tech Relationship Manager (TRM) is responsible for end\\u2011to\\u2011end technical delivery, production stability, and performance management of NPCI payment products across assigned banking partners. The role blends technology, operations, business analysis, project management, and",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Associate Product Design",
+   "context": "Associate Product Design | Mumbai | 1. Product Designing & Solutioning, running and tracking of tasks related to delivery of payment product initiatives of UPI Cross Border 2. Managing Technology from product perspective around core payments products of UPI, 3. Co-ordination with Internal tech and project delivery teams 4. Regular int",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Lead - Acceptance Product Manager",
+   "context": "Lead - Acceptance Product Manager | Mumbai | Job role : Play a key role in strengthening Credit Card acceptance, usage, and portfolio performance across the RuPay ecosystem. This role will focus ondriving credit card offers and promotions, backed by strong portfolio analytics and partner collaboration, to enhance activation, usage, and merchan",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Lead RuPay Core",
+   "context": "Lead RuPay Core | Mumbai | Job Title: RuPay Core (Cards) \\u2013 Platform and solution owner Department: RuPay Product Location: Mumbai Qualifications & Experience Bachelor\\u2019s degree in engineering / computer science / information technology / Electronics, or related technical fields. Candidates with postgraduate programs ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate - RuPay Core",
+   "context": "Senior Associate - RuPay Core | Mumbai | Job Title: RuPay Core (Cards) \\u2013 Platform and solution owner Department: RuPay Product Location: Mumbai Qualifications & Experience Bachelor\\u2019s degree in engineering / computer science / information technology / Electronics, or related technical fields. Candidates with postgraduate programs ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Deputy Incharge IT Procurement",
+   "context": "Deputy Incharge IT Procurement | Mumbai | Strategizing IT Procurement Operations (30%) Formulate and institutionalize a partner engagement framework in compliance with the IT Procurement Policy. Design and implement the annual procurement plan aligned with the approved business plan. Develop and manage the annual procurement calendar, ensur",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Business Development",
+   "context": "Senior Associate Business Development | Mumbai | About NBBL- NPCI Bharat BillPay Limited (NBBL) is a wholly owned subsidiary of the National Payments Corporation of India (NPCI), established to operate and manage the Bharat BillPay ecosystem. NBBL plays a pivotal role in India\\u2019s digital payments landscape by offering a unified, interoperable ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Devops & Cloud Infrastructure Engineer",
+   "context": "Devops & Cloud Infrastructure Engineer | Mumbai | ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Lead Customer Success (NACH)",
+   "context": "Lead Customer Success (NACH) | Hyderabad | The Lead \\u2013 Customer Success will be responsible for driving customer success, business growth, product adoption, and operational excellence across CTS, NACH, e-Mandate, BASE, NAS, APBS, and related payment products. The role requires strong engagement with banks, government departments, corpora",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate IMPS, AEPS and NETC Design and Development",
+   "context": "Senior Associate IMPS, AEPS and NETC Design and Development | Chennai | The Opportunity We\\u2019re looking for a skilled Java Full Stack Developer to join our team and take ownership of building scalable, high-performance applications. You\\u2019ll work across the stack\\u2014from designing robust REST APIs to crafting responsive front-end interfaces. This is a critical r",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Lead Application Development, NBBL",
+   "context": "Senior Lead Application Development, NBBL | Hyderabad | The Opportunity: We are looking for a Senior / Lead Java developer responsible for building Java applications. This includes anything between complex groups of back-end services and development of front end websites. Your primary responsibility will be to design and develop these applications, and t",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Lead Proposition Management, Transit",
+   "context": "Lead Proposition Management, Transit | Mumbai | Job Description: Product Manager \\u2013 Transit Role: Product Manager \\u2013 Transit Location: Mumbai (Goregaon) Experience: 5\\u20138 Years of experience in Product Management, Payments, FinTech, Mobility, Transit, or Consulting Qualification: MBA / BE / B.Tech or equivalent Role Contour \\u2022 Own ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Marketing",
+   "context": "Senior Associate Marketing | Mumbai | A. The opportunity - NBBL is looking for a creative and execution-oriented social media professional to own the end-to-end management of NBBL\\u2019s social media presence. The role requires driving content strategy, agency management, community engagement, innovation and platform growth while delive",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Onboarding",
+   "context": "Senior Associate Onboarding | Chennai | Position /Job Title - Senior Associate \\u2013 Onboarding Place of posting - Chennai Year of exp - 2+ years Education - BE/BTech Job Purpose: To deliver a seamless and compliant onboarding experience by coordinating technical and compliance documentation, and readiness activities in line with Quality",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Control & Monitoring",
+   "context": "Senior Associate Control & Monitoring | Mumbai | \\u2022 Job Title: Senior Associate \\u2013 Control & Monitoring, Customer Excellence \\u2022 Division: Customer Excellence \\u2022 Years of Experience : 2-4 years \\u2022 Education : Full time Engineering Graduate / Postgraduate/ in any stream from a Tier-1 College/ University in India. \\u2022 Location ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Application Development, NBBL",
+   "context": "Senior Associate Application Development, NBBL | Chennai | Software Engineer (Java 21, Spring Boot, Kafka, PostgreSQL) Experience: 3-5 Years Employment Type: Full-Time Role Overview We are seeking a highly motivated and talented Software Engineer with 3-5 years of experience in backend application development using Java and modern enterprise technologies. T",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate NFS",
+   "context": "Senior Associate NFS | Mumbai | \\u2022 Manage NFS product requirements from planning, approval and solution design through testing and rollout. \\u2022 Prepare business requirements, process notes, product documents, implementation plans and management updates. \\u2022 Coordinate onboarding, certification, user acceptance testing an",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Relationship Management",
+   "context": "Relationship Management | Mumbai | Role Overview The Relationship Manager will be responsible for managing and growing strategic partnerships with issuing and acquiring banks to drive adoption and growth of NPCI\\u2019s Digital payment products UPI, IMPS, AEPS, NFS, Card Acquiring, Debit card & RuPay Credit Card. The role requires str",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Data Engineer (Real-time Streaming)",
+   "context": "Data Engineer (Real-time Streaming) | Hyderabad | The Opportunity To design and implement real-time data streaming pipelines ensuring 24\u00d77 availability of high-volume transactional data. Your role includes building fault-tolerant, scalable systems using modern big data technologies, integrating data from multiple sources into data lakes/lakehouses,",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Business Analytics",
+   "context": "Senior Associate Business Analytics | Mumbai | The Manager/Senior Manager \\u2013 Product Analytics role is responsible for providing data-driven insights and decision support to the Product, Growth, and Commercial teams managing NPCI\\u2019s flagship payment products, including RuPay, UPI, Acceptance, and NETC. The position focuses on transformin",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Market Research",
+   "context": "Market Research | Mumbai | Role Overview: The opening is for the role of Senior Associate- Market Research in the marketing department will require you to lead day-to-day marketing research operations and generation of insights for discovering market trends and tapping unexplored markets focused towards increasing the revenue",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Data Scientist",
+   "context": "Senior Data Scientist | Hyderabad | The Opportunity You will be part of NPCI's Market Innovation & AI Engineering team, driving the development of next-generation Machine Learning and Deep Learning systems powering India's largest digital payments ecosystem. This role focuses on solving large-scale real-world problems using advanced M",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Acquiring",
+   "context": "Senior Associate Acquiring | Mumbai | Key Responsibilities Drive end-to-end rollout of NPCI products, features and ecosystem initiatives across banks, Payment Aggregators (PAs), TPAPs, issuers, acquirers and other relevant ecosystem partners. Work closely with Product teams and ecosystem partners to understand product requirements and t",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Associate FRM Operations",
+   "context": "Associate FRM Operations | Mumbai | Prepare and maintain daily, weekly, and monthly fraud monitoring dashboards and reports. Support assessment of financial and non-financial datasets related to fraud incidents and reported modus operandi. Create visualizations and analytical reports to present fraud findings to internal stakeholders.",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate State Government Relationship - North",
+   "context": "Senior Associate State Government Relationship - North | Delhi | Job details \u00b7 Job Role: Senior Associate State Government Relationship - North \u00b7 Division: Government Relationships \u00b7 Years of Experience : 2-5 years of experience in Business Development, Relationship Management, Government Business, Banking, BFSI, Fintech, Payments, or Credit Operations. \u00b7 Educati",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "Lead Application Development",
+   "context": "Lead Application Development | Mumbai | Job Description \\u2013 Software Engineer / Senior Software Engineer (Java, Product Engineering & Production Support) We are seeking a highly motivated and technically proficient Software Engineer/Senior Software Engineer to join our Product Engineering team. The ideal candidate will have strong hand",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Software Development Engineer",
+   "context": "Senior Associate Software Development Engineer | Mumbai | BACKEND ENGINEER Application Development and Testing Platform Features for the BHIM (Bharat Interface for Money) product at NPCI, this role will play a crucial role in the development and testing of the platform features. This role will be responsible for overseeing the design, development, implemen",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Lead Relationship Management",
+   "context": "Lead Relationship Management | Bangalore | Role Overview The Relationship Manager will be responsible for managing and growing strategic partnerships with issuing and acquiring banks to drive adoption and growth of NPCI\\u2019s Digital payment products and RuPay Credit Card. The role requires strong stakeholder management, deep domain experti",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Bangalore"
+   ]
+  },
+  {
+   "title": "Senior Associate Application Development",
+   "context": "Senior Associate Application Development | Hyderabad | Experience in enterprise software environment using java & J2EE technologies \uf0b7 Having sufficient design experience in a complex enterprise software environment. \uf0b7 Strong foundation in computer science fundamentals: data structures, algorithms, and coding \uf0b7 Hands on experience in developing code usin",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Monitoring & Control (Onboarding)",
+   "context": "Senior Associate Monitoring & Control (Onboarding) | Hyderabad | Position / Job Title - Senior Associate \\u2013 Certification Run tech Place of Posting - Hyderabad (Preferred) Educational Qualification -B.E /B.Tech / M.Tech Experience - 2- 5 Years Job Purpose Manage and support Certification Systems to ensure high availability, stability, and operational readines",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Relationship Management",
+   "context": "Senior Associate Relationship Management | Delhi | The Relationship Manager will be responsible for managing and growing strategic partnerships with issuing and acquiring banks to drive adoption and growth of NPCI\\u2019s Digital payment products and RuPay Credit Card. The role requires strong stakeholder management, deep domain expertise in credit c",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "Senior Associate Customer Success",
+   "context": "Senior Associate Customer Success | Mumbai | Key Responsibilities A) Operational Excellence & Bank Engagement Monitor and address day-to-day operational issues between internal teams and member banks; act as the SPOC for operational queries and escalations. Drive performance improvement initiatives for major banks through Root Cause Analysis (",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Solutions",
+   "context": "Senior Associate Solutions | Mumbai | Job Title: Senior Associate \\u2013 Solutions (Interoperability) Division: Project Delivery Years of Experience : 2 to 6 years Education : B.E/B.Tech with Professional degrees like MBA, MCA or equivalent Location : Goregaon East, Mumbai Fulltime Permanent Role Job Responsibilities Engagement begins w",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Lead Application Developer",
+   "context": "Senior Lead Application Developer | Hyderabad | Key Responsibilities 1) SDK Architecture, Design, and Development \\u2022 Lead the end-to-end design and development of Android SDKs, reusable libraries, APIs, and framework components for payment, authentication, device interaction, and mobile service enablement. \\u2022 Define clean, modular, scalab",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Associate SRM Operations",
+   "context": "Associate SRM Operations | Mumbai | Job Description: Settlement Risk Management Position: Associate level Number of Positions: 01 Location: Mumbai Qualification: Graduate or MBA, preferably in Finance, Risk Management, Banking, Economics, or Data Analytics Experience: 3 to 6 years Role Summary The role is responsible for identifying, ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Agentic AI Data Scientist",
+   "context": "Agentic AI Data Scientist | Mumbai | Role Overview You will be part of NPCI\\u2019s Market Innovation team, working at the intersection of advanced machine learning, deep learning, graph AI, and Generative AI to build next-generation intelligent systems for India\\u2019s digital payments ecosystem. This role focuses on solving India-scal",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Client Implementation & Readiness",
+   "context": "Senior Associate Client Implementation & Readiness | Mumbai | 1. Be able to independently handle technical assignments, especially around UPI/Cards design and implementation. 2. Have a solid understanding of various infrastructure setups (on prem, cloud based hosting, hybrid models, etc.). 3. Possess strong knowledge of application and infrastructure security ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Onboarding (Cards)",
+   "context": "Senior Associate Onboarding (Cards) | Chennai | Senior Associate in the Certification Team (Cards) at NPCI will be responsible for ensuring the compliance, testing, and certification of RuPay cards, 3DS and tokenisation solutions as per NPCI standards. Expected to work closely with issuers, acquirers, and application service providers to troubles",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Product Design (NIPL)",
+   "context": "Senior Associate Product Design (NIPL) | Mumbai | ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Tech & Project Relationship Management",
+   "context": "Senior Associate Tech & Project Relationship Management | Mumbai | Role Overview The Tech Relationship Manager (TRM) is responsible for end\\u2011to\\u2011end technical delivery, production stability, and performance management of NPCI payment products across assigned banking partners. The role blends technology, operations, business analysis, project management, and",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate",
+   "context": "Senior Associate | Chennai | The opportunity Senior Associate in the Certification Team (Non-Cards) at NPCI will be responsible for ensuring the compliance, app-testing, and certification of UPI, IMPS, AePS, IMPS, NeTC products as per NPCI standards. Expected to work closely with Payers, Payee, TPAP and third-party vendors to t",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Data Science",
+   "context": "Senior Associate Data Science | Hyderabad | Role Overview You will be part of NPCI\\u2019s Market Innovation team, working at the intersection of advanced machine learning, deep learning, graph AI, and Generative AI to build next-generation intelligent systems for India\\u2019s digital payments ecosystem. This role focuses on solving India-scal",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Control & Monitoring, Customer Excellence",
+   "context": "Senior Associate Control & Monitoring, Customer Excellence | Mumbai | Job details \\u2022 Job Title: Senior Associate \\u2013 Control & Monitoring, Customer Excellence \\u2022 Division: Customer Excellence \\u2022 Years of Experience : 2-4 years \\u2022 Education : Full time Engineering Graduate / Postgraduate/ in any stream from a Tier-1 College/ University in India. \\u20",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Associate NBBL Operations",
+   "context": "Associate NBBL Operations | Chennai | A. The opportunity - The incumbent will be responsible for driving critical operational processes within the Bharat Bill Payment System (BBPS) ecosystem, ensuring efficient settlement management, participant onboarding, customer grievance resolution, regulatory compliance, and stakeholder engagement",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Infra & Networking",
+   "context": "Senior Associate Infra & Networking | Chennai | We are looking for an experienced L2 Infrastructure Support Engineer to support and maintain enterprise IT infrastructure across server, virtualization, storage, cloud, and networking environments. The role involves incident resolution, system administration, infrastructure monitoring, troubleshooti",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Associate Data Science",
+   "context": "Associate Data Science | Hyderabad | Role Overview You will be part of NPCI\\u2019s Market Innovation team, working at the intersection of advanced machine learning, deep learning, graph AI, and Generative AI to build next-generation intelligent systems for India\\u2019s digital payments ecosystem. This role focuses on solving India-scal",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Application Development - CTS Production Engineering",
+   "context": "Application Development - CTS Production Engineering | Mumbai | About the Role : We are seeking a seasoned technology person to spearhead the design, delivery, and continuous enhancement of IMPS/AEPS/NETC/CTS payment system applications at NPCI. This role is responsible for driving mission\\u2011critical, real\\u2011time payment platforms that demand exceptional l",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "EFRM Implementation",
+   "context": "EFRM Implementation | Mumbai | The Opportunity In this role, you will lead the design and development of enterprise-scale applications within the eFRM ecosystem, driving architecture, scalability, and performance. You will work closely with stakeholders and engineering teams to deliver robust, distributed, and event-driven system",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate DBA",
+   "context": "Senior Associate DBA | Chennai | Key responsibilities: 1. Database Administration \\u2014 Install, configure, and maintain database systems (PostgreSQL / Cassandra / ClickHouse) ensuring high performance, scalability, and security. 2. Data Modeling & Design \\u2014 Design efficient schemas, indexing, and partitioning strategies for h",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Database",
+   "context": "Senior Associate Database | Hyderabad | Key responsibilities: 1. Database Administration \\u2014 Install, configure, and maintain database systems (PostgreSQL / Cassandra / ClickHouse) ensuring high performance, scalability, and security. 2. Data Modeling & Design \\u2014 Design efficient schemas, indexing, and partitioning strategies for h",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Office IT Infra (Tech) Engineering Delivery",
+   "context": "Office IT Infra (Tech) Engineering Delivery | Hyderabad | This role empowers and supports the entire Organization being at the center of Office IT infra, providing world class IT infra including Wi-Fi, Laptops, conference facility, AD management of entire Organization, managing Ubuntu, Mac and Windows OS including security compliance of National Critical I",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate ART Engineer",
+   "context": "Senior Associate ART Engineer | Hyderabad | The opportunity NPCI is looking for a highly skilled DevOps Engineer specializing in automation, Kubernetes, and system reliability engineering, with a strong focus on AI-driven testing and resilience engineering. In this role, you will architect and execute automated reliability testing frameworks,",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate IT Procurement",
+   "context": "Senior Associate IT Procurement | Mumbai | The Opportunity: Position Title: Senior Associate IT Procurement Year of experience: 2 to 6 years Job Location: Mumbai Qualifications: BE/BTech/BSc IT/MCA or MBA Functional Skills Strong sourcing and procurement expertise Sound knowledge of GST Market intelligence (vendors, pricing, industry trends)",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Business Analyst, Distributed Systems",
+   "context": "Senior Associate Business Analyst, Distributed Systems | Chennai | Key Responsibilities Requirements Gathering: Translating business requirements into detailed functional specs for smart contracts and blockchain applications. Use Case Identification: Evaluating, identifying, and proposing blockchain use cases, such as in DeFi, NFTs, or L2/ZK rollups. Documentation:",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Global Engagements",
+   "context": "About Us About NeGD Who\u2019s Who Global Engagements",
+   "url": "https://negd.gov.in/global-engagements/",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Vyay-Niyam Sahayak: DOE AI Assistant",
+   "context": "Vyay-Niyam Sahayak: DOE AI Assistant",
+   "url": "https://negd.gov.in/our_projects/vyay-niyam-sahayak-doe-ai-assistant/",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Past Vacancy",
+   "context": "Current Openings CV Format Past Vacancy",
+   "url": "https://negd.gov.in/past-vacancy",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "30/12/2026 Cloud cum DevOps Engineer Delhi-NCR",
+   "context": "30/12/2026 Cloud cum DevOps Engineer Delhi-NCR",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advertisement-Vande-Mataram-DevOps.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "31/12/2026 Sr. Cyber Security Manager Delhi, Noida",
+   "context": "31/12/2026 Sr. Cyber Security Manager Delhi, Noida",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advertisement-MY-Bharat-Sr.-Cyber-Security-Manager.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "28/12/2026 Sr. Associate \u2013 Project Noida",
+   "context": "28/12/2026 Sr. Associate \u2013 Project Noida",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/JD-Sr.-Associate-Projects.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "06/01/2027 Assistant Manager/ Deputy Manager/ Manager, Technical Solutions \u2013 Data Engineer Delhi, Noida",
+   "context": "06/01/2027 Assistant Manager/ Deputy Manager/ Manager, Technical Solutions \u2013 Data Engineer Delhi, Noida",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Technical-Solution-Managers-Data-Engineer-December.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "31/12/2026 Application Security/ VAPT Engineer Delhi",
+   "context": "31/12/2026 Application Security/ VAPT Engineer Delhi",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advt_Application-Security-VAPT-Engineer_NeGD.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "27/12/2026 Senior Full Stack Developer \u2013 React, Python & Node.js Delhi-NCR",
+   "context": "27/12/2026 Senior Full Stack Developer \u2013 React, Python & Node.js Delhi-NCR",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/FSD-Common-pool-Adv-1.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "27/12/2026 Full Stack Developer \u2013 React, Python & Node.js Delhi-NCR",
+   "context": "27/12/2026 Full Stack Developer \u2013 React, Python & Node.js Delhi-NCR",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/FSD-Common-pool-Adv.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "25/12/2026 Developer Java Delhi-NCR",
+   "context": "25/12/2026 Developer Java Delhi-NCR",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/NHA-Open-market-Positions13-Advertisement-1.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "25/12/2026 AI QA Engineer Delhi-NCR",
+   "context": "25/12/2026 AI QA Engineer Delhi-NCR",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/NHA-Open-market-Positions13-Advertisement-1.pdf",
+   "source": "NeGD careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT Hindi / English (986 KB)",
+   "context": "DOWNLOAD ADVERTISEMENT Hindi / English (986 KB)",
+   "url": "https://sbi.co.in/documents/77530/57941334/SBI+-+CRPD-SCO-2026-27_24+-+Hindi.pdf/f7e425fd-051c-e9ad-9e4b-d4b258af9636?t=1792068580332",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT( HINDI (645 KB) / English) (959 KB)",
+   "context": "DOWNLOAD ADVERTISEMENT( HINDI (645 KB) / English) (959 KB) (NEW)",
+   "url": "https://sbi.co.in/documents/77530/57941334/21082026_JA+2026+-+Detailed+Ad+-+Hindi.pdf/935be45b-8796-77d0-0701-eecc6ba02abe?t=1787300674572",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT( Hindi/ (532 KB) English (553 KB) )",
+   "context": "DOWNLOAD ADVERTISEMENT( Hindi/ (532 KB) English (553 KB) ) (NEW)",
+   "url": "https://sbi.co.in/documents/77530/57941334/17082026_SBI+-+CRPD-SCO-2026-27_11+-+Hindi.pdf/9ff22252-f46a-2a64-11a0-a8be1c2c5a9c?t=1786958881441",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT (Hindi (577 KB) / English (1022 KB) )",
+   "context": "DOWNLOAD ADVERTISEMENT (Hindi (577 KB) / English (1022 KB) )",
+   "url": "https://sbi.co.in/documents/77530/57941334/24062026_ADV_BMO_SC0_2026-27_03.pdf/a9b3e0ca-0f8e-c2ae-756c-aea6c3290a40?t=1782282366406",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT ( Hindi (513 KB) / English (5 MB) )",
+   "context": "DOWNLOAD ADVERTISEMENT ( Hindi (513 KB) / English (5 MB) ) (NEW)",
+   "url": "https://sbi.co.in/documents/77530/57941334/23062026_SBI+_+Detailed+Advt.+PO+26-27_09+-+Hindi.pdf/0f0ff4e1-2ef6-1e3f-719f-bb95ec1a2e13?t=1782216346313",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT( Hindi/ (421 KB) English (946 KB) )",
+   "context": "DOWNLOAD ADVERTISEMENT( Hindi/ (421 KB) English (946 KB) )",
+   "url": "https://sbi.co.in/documents/77530/52947104/12032026_SBI+-+CRPD-SCO-2025-26_27_HINDI.pdf/741dc80c-7966-d15b-1a28-d199b1f22b99?t=1773313432380",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT( Hindi/ (490 KB) English (930 KB) )",
+   "context": "DOWNLOAD ADVERTISEMENT( Hindi/ (490 KB) English (930 KB) ) (NEW)",
+   "url": "https://sbi.co.in/documents/77530/52947104/22012026_SBI+-+CRPD-SCO-2025-26_22+-+Hindi.pdf/90e0c06b-74c0-5b65-6967-bcb05e6e27a4?t=1769074511491",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT( Hindi (499 KB) / English (987 KB) )",
+   "context": "DOWNLOAD ADVERTISEMENT( Hindi (499 KB) / English (987 KB) ) (NEW)",
+   "url": "https://sbi.co.in/documents/77530/52947104/SBI+-+CRPD-SCO-2025-26_17+-+Hindi.pdf/07b9fac9-410a-d661-8da7-f6f24e99d165?t=1766988333978",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT( Hindi / English )",
+   "context": "DOWNLOAD ADVERTISEMENT( Hindi / English )",
+   "url": "https://sbi.co.in/documents/77530/52947104/SBI+-+CRPD-SCO-2025-26_15+-+Hindi.pdf/8a8910df-60ae-70fd-d34e-e6577804fd85?t=1762840134808",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD ADVERTISEMENT( English / Hindi )",
+   "context": "DOWNLOAD ADVERTISEMENT( English / Hindi )",
+   "url": "https://sbi.co.in/documents/77530/52947104/JA+2025+-Detailed+Advt.pdf/8f7ff18f-1972-21c8-9212-5a8cf85a7099?t=1754398573326",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD REVISED ADVERTISEMENT( Hindi / English )",
+   "context": "DOWNLOAD REVISED ADVERTISEMENT( Hindi / English )",
+   "url": "https://sbi.co.in/documents/77530/52947104/SBI+-+CRPD-SCO-2025-26_05_REVISED+-+Hindi.pdf/8ce0e151-2be4-e7e3-ee21-b34967d5f209?t=1758542421880",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "DOWNLOAD OLD ADVERTISEMENT( English / Hindi )",
+   "context": "DOWNLOAD OLD ADVERTISEMENT( English / Hindi )",
+   "url": "https://sbi.co.in/documents/77530/52947104/FINAL+ADVERTISEMENT_CRPD_SCO_2025-26_05_IAD.pdf/2b0e8958-29e3-4a98-69f4-605511cf76ab?t=1752210053818",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Post Your Query",
+   "context": "Contact Us Post Your Query",
+   "url": "https://sbi.co.in/web/careers/post-your-query",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "GST Nodal Officers",
+   "context": "GST Nodal Officers",
+   "url": "https://www.stpi.in/en/gst-nodal-officers",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Public and Staff Grievance Officers",
+   "context": "Public and Staff Grievance Officers",
+   "url": "https://www.stpi.in/en/public-and-staff-grievance-officers",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Know your ministers",
+   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
+   "url": "https://www.stpi.in/en/main-know-your-minister",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Governing Council",
+   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
+   "url": "https://www.stpi.in/en/governing-council",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Director General - STPI",
+   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
+   "url": "https://www.stpi.in/en/director-general-stpi",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Chief Vigilance Officer (CVO)",
+   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
+   "url": "https://www.stpi.in/en/cvo",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Management Structure",
+   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
+   "url": "https://www.stpi.in/en/stpi-management-structure",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "STPI Jurisdictional Directors",
+   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
+   "url": "https://www.stpi.in/en/stpi-jurisdictional-directors",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Web Information Manager",
+   "context": "Note: Content on this website is published and managed by Software Technology Park of India, Ministry of Electronics & Information Technology, Government of India. For any query regarding this website, please contact the Web Information Manager Email ID: webinfomgr[at]stpi[dot]in , Contact No.: +91-11-24628081.",
+   "url": "https://www.stpi.in/wim",
+   "source": "STPI vacancies",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
+   "context": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS Start Date: 23/12/2026 End Date 20/01/2027 05:00 PM Exam Date",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
+   "context": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS Start Date: 30/10/2026 End Date 27/11/2026 05:00 PM Exam Date",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "06/G/TP/2026 - GENERAL RECRUITMENT TO THE POST OF TOWN PLANNING ASSISTANT IN TOWN AND COUNTRY PLANNING DEPARTMENT",
+   "context": "06/G/TP/2026 - GENERAL RECRUITMENT TO THE POST OF TOWN PLANNING ASSISTANT IN TOWN AND COUNTRY PLANNING DEPARTMENT Start Date: 15/07/2026 End Date 22/08/2026 05:00 PM Exam Date 28/12/2026",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGSUNBVElPTi1UT1dOLVBMQU5OSU5HLUFTU1QyMDI2MDcxMDE2NTcxNC5wZGY=r95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "05/G/TP/2026 - DIRECT RECRUITMENT FOR THE POST OF ASSISTANT DIRECTOR OF TOWN PLANNING IN TOWN AND COUNTRY PLANNING DEPARTMENT",
+   "context": "05/G/TP/2026 - DIRECT RECRUITMENT FOR THE POST OF ASSISTANT DIRECTOR OF TOWN PLANNING IN TOWN AND COUNTRY PLANNING DEPARTMENT Start Date: 10/07/2026 End Date 17/08/2026 05:00 PM Exam Date 29/12/2026",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA1LUctTk9USUZJQ0FUSU9OLUFTU1QtRElSLVRPV04tUExBTklORzIwMjYwNzE2MTYwODI5LnBkZg==r95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "03/OG/SD/2026 - GENERAL RECRUITMENT FOR THE POST OF SEED CERTIFICATION OFFICER IN TELANGANA SEED & ORGANIC CERTIFICATION AUTHORITY",
+   "context": "03/OG/SD/2026 - GENERAL RECRUITMENT FOR THE POST OF SEED CERTIFICATION OFFICER IN TELANGANA SEED & ORGANIC CERTIFICATION AUTHORITY Start Date: 07/07/2026 End Date 12/08/2026 05:00 PM Exam Date 30/12/2026",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGSUNBVElPTi1TRUVELUNFUlRJLU9GRklDRVIgKDEpMjAyNjA3MDIxNzIzMzIucGRmr95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "03/G/SE/2026 - GENERAL RECRUITMENT FOR THE POST OF DEPUTY EDUCATIONAL OFFICERS / GAZETTED HEAD MASTER GRADE-I IN SCHOOL EDUCATION DEPARTMENT",
+   "context": "03/G/SE/2026 - GENERAL RECRUITMENT FOR THE POST OF DEPUTY EDUCATIONAL OFFICERS / GAZETTED HEAD MASTER GRADE-I IN SCHOOL EDUCATION DEPARTMENT Start Date: 12/06/2026 End Date 19/07/2026 05:00 PM Exam Date 12/11/2026 & 13/11/2026",
+   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL0RZLUUtTy1OT1RJRk4yMDI2MjAyNjA2MDUxODQ1NTkucGRmr95v17a0y2d8i13v",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": true,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Notifications for All Recruitments",
+   "context": "Notifications for All Recruitments",
+   "url": "https://websitenew.tgpsc.gov.in/directRecruitment",
+   "source": "TGPSC direct recruitment",
+   "category": "state",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Hon'ble Minister",
+   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
+   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=1&T=Honourable Minister",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "State Officers",
+   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
+   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=2&T=State Officers",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Regional Officers",
+   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
+   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=3&T=Regional Officers",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "School Principals",
+   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
+   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=4&T=District Officers",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Admisison into VIth Class and Backlog Vacancies in TGEMRS Institutions Apply Online",
+   "context": "Announcements Admisison into VIth Class and Backlog Vacancies in TGEMRS Institutions Apply Online",
+   "url": "https://tgemrs.aptonline.in/tgemrs/",
+   "source": "TSEMRS",
+   "category": "teaching",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Engagement of AI/ML Advisor and Cyber Security Advisor on Contractual Basis>Advertisement No. HO/HRM/RECR/2026-27/COM-04",
+   "context": "Engagement of AI/ML Advisor and Cyber Security Advisor on Contractual Basis>Advertisement No. HO/HRM/RECR/2026-27/COM-04",
+   "url": "https://www.ucobank.com/documents/20120/1243995/Advertisement+AI-ML+%26+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "RECRUITMENT OF IT SPECIALIST OFFICERS IN MMGS-II ON REGULAR BASIS 2026-27>Advertisement No. HO/HRM/RECR/2026-27/COM-01",
+   "context": "RECRUITMENT OF IT SPECIALIST OFFICERS IN MMGS-II ON REGULAR BASIS 2026-27>Advertisement No. HO/HRM/RECR/2026-27/COM-01",
+   "url": "https://www.ucobank.com/documents/20120/388920/Recruitment+Advertisement.zip/e23108a4-6c1e-a214-730d-d7d87744ae31?t=1787941726066",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Selection for the Post of Information Technology Advisor (IT Advisor) on Contractual basis",
+   "context": "Selection for the Post of Information Technology Advisor (IT Advisor) on Contractual basis",
+   "url": "https://www.ucobank.com/documents/20120/458985/Website+Upload+IT+Advisor+20.05.2026.pdf/08658414-d5f4-baf5-617b-87db5ad15360?t=1779293412243",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Engagement of Information Technology Advisor (IT Advisor) on Contractual Basis Advertisement No. HO/HRM/RECR/2025-26/COM-05 CLICK HERE TO APPLY ONLINE",
+   "context": "Engagement of Information Technology Advisor (IT Advisor) on Contractual Basis Advertisement No. HO/HRM/RECR/2025-26/COM-05 CLICK HERE TO APPLY ONLINE",
+   "url": "https://www.ucobank.com/english/job-opportunities.aspx",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "RECRUITMENT OF GENERALIST AND SPECIALIST OFFICERS ON REGULAR BASIS 2026-27",
+   "context": "RECRUITMENT OF GENERALIST AND SPECIALIST OFFICERS ON REGULAR BASIS 2026-27",
+   "url": "https://www.ucobank.com/documents/d/guest/advertisement-generalist-specialist-13-01-2026",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "You are here",
+   "context": "You are here Breadcrumb Home Careers Recruitment Opportunities",
+   "url": "https://www.ucobank.com/english/job-opportunities.aspx",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "CLICK HERE TO APPLY ONLINE FOR LOCAL BANK OFFICER (LBO) 2025-26",
+   "context": "CLICK HERE TO APPLY ONLINE FOR LOCAL BANK OFFICER (LBO) 2025-26",
+   "url": "https://ibpsonline.ibps.in/ucolbodec24/",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "CLICK HERE TO APPLY ONLINE FOR REGISTRATION FOR EXAMINATION FOR RECRUITMENT OF SPECIALIST OFFICERS ON REGULAR BASIS 2025-26",
+   "context": "CLICK HERE TO APPLY ONLINE FOR REGISTRATION FOR EXAMINATION FOR RECRUITMENT OF SPECIALIST OFFICERS ON REGULAR BASIS 2025-26",
+   "url": "https://ibpsonline.ibps.in/ucojun25/",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Notice Examination for Recruitment of Specilaist Officer on Regular Basis 2025-26",
+   "context": "Notice Examination for Recruitment of Specilaist Officer on Regular Basis 2025-26",
+   "url": "https://www.ucobank.com/documents/d/guest/notice-intimation-for-exam-recruitment-of-specialists-officers-2025-26-1",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Shortlisting of Candidates for Interview for the Position of Manager- Data Analyst",
+   "context": "Shortlisting of Candidates for Interview for the Position of Manager- Data Analyst",
+   "url": "https://www.ucobank.com/documents/d/guest/shortlisting-of-candidates-for-the-position-of-manager-data-analyst",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Shortlisting of Candidates for Interview for the Position of Chief Manager- Data Analyst",
+   "context": "Shortlisting of Candidates for Interview for the Position of Chief Manager- Data Analyst",
+   "url": "https://www.ucobank.com/documents/d/guest/shortlisted-candidates-for-interview-cm-da",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Shortlisting of Candidates for Interview for the Position of Data Protection Officer",
+   "context": "Shortlisting of Candidates for Interview for the Position of Data Protection Officer",
+   "url": "https://www.ucobank.com/documents/d/guest/shortlisted-candidate-result-upload-dpo-1",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Shortlisting of Candidates for Interview for the Position of Manager Data Analyst on Contractual Basis",
+   "context": "Shortlisting of Candidates for Interview for the Position of Manager Data Analyst on Contractual Basis",
+   "url": "https://www.ucobank.com/documents/d/guest/final-result-manager-data-analyst-1",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147654407 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+   "context": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 147654407 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+   "url": "https://www.planetecomsolutions.com/",
+   "source": "UCO Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Advertisements",
+   "context": "Advertisements",
+   "url": "https://www.upsc.gov.in/advertisements/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Online Recruitment Application (ORA) open_in_new",
+   "context": "Online Recruitment Application (ORA) open_in_new",
+   "url": "https://upsconline.nic.in/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Recruitment Cases kept on hold on account of Pending Litigations",
+   "context": "Recruitment Cases kept on hold on account of Pending Litigations",
+   "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Schedule for Recruitment Tests and Interviews",
+   "context": "Schedule for Recruitment Tests and Interviews",
+   "url": "https://www.upsc.gov.in/recruitment-tests/schedule-for-recruitment-tests-and-interviews/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Recruitment Representation on Question Papers open_in_new",
+   "context": "Recruitment Representation on Question Papers open_in_new",
+   "url": "https://upsconline.nic.in/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Recruitment Representation on Question Papers",
+   "context": "Recruitment Advertisements Forms for Certificates Recruitment Representation on Question Papers",
+   "url": "https://www.upsc.gov.in/recruitment-representation-on-question-papers/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Web Information Manager",
+   "context": "Web Information Manager",
+   "url": "https://www.upsc.gov.in/web-information-manager/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Apply Now open_in_new",
+   "context": "Advertisements Access currently active advertisements. search Advertisement Number Date of Upload Size Apply Online Document(s) Advertisement No. - 15 - 2026 11/12/2026 773.57 KB Apply Now open_in_new View visibility Archives arrow_right_alt",
+   "url": "https://upsconline.nic.in/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Archives arrow_right_alt",
+   "context": "Advertisements Access currently active advertisements. search Advertisement Number Date of Upload Size Apply Online Document(s) Advertisement No. - 15 - 2026 11/12/2026 773.57 KB Apply Now open_in_new View visibility Archives arrow_right_alt",
+   "url": "https://www.upsc.gov.in/archived-advertisements/",
+   "source": "UPSC advertisements",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Careers/Recruitment",
+   "context": "Careers/Recruitment",
+   "url": "https://www.unionbankofindia.bank.in/en/common/recruitment",
+   "source": "Union Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Key Managerial Personnel",
+   "context": "Key Managerial Personnel",
+   "url": "https://www.unionbankofindia.bank.in/en/common/authorised-key-managerial-personnel",
+   "source": "Union Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Analyst Coverage",
+   "context": "Analyst Coverage",
+   "url": "https://www.unionbankofindia.bank.in/en/common/analyst-coverage",
+   "source": "Union Bank",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  }
+ ]
+}
