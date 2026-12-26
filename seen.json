@@ -169,6 +169,18 @@
   "tier": "main",
   "url": "https://www.ucobank.com/documents/d/guest/advertisement-generalist-specialist-13-01-2026"
  },
+ "081f52587a076bb3c0693a6af0abb9708bfda7e5": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2026-12-26",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026",
+  "tier": "listed",
+  "url": "https://ibpsreg.ibps.in/rcffodec26/"
+ },
  "08716f47b4eb43775af57c7657a522d16eab22fc": {
   "baseline": true,
   "category": "bank",
@@ -1061,6 +1073,18 @@
   "text": "DOWNLOAD ADVERTISEMENT Hindi / English (986 KB) (NEW)",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/SBI+-+CRPD-SCO-2026-27_23+-+Hindi_23092026.pdf/9176d35c-772d-484d-1776-a0479537d3a6?t=1790171378048"
+ },
+ "2f6446010e6df0f0c6ba435759b8fede71bbc4c6": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-26",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IDRBT careers",
+  "text": "Rolling Advertisement for Post-Doctoral & Post M.Tech. Positions",
+  "tier": "listed",
+  "url": "https://www.idrbt.ac.in/wp-content/uploads/2026/12/PostDocMTech-Dec2026.pdf"
  },
  "301ea9de46bd6b11b6e2616717450f087cb3fbf5": {
   "baseline": false,
@@ -3048,6 +3072,18 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/08102026_SBI+-+CRPD-SCO-2026-27_20+-+Hindi.pdf/6e599e5d-2ac6-c1ef-a9b6-bfefa8f2b914?t=1791461918486"
  },
+ "7ba4dcd58d5a31813aa30cc267e861fd836486a6": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-26",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IDRBT careers",
+  "text": "Call for Applications for Chief Technology Officer",
+  "tier": "listed",
+  "url": "https://www.idrbt.ac.in/wp-content/uploads/2026/12/CTO-Dec2026.pdf"
+ },
  "7c5f4a5c25d9ae0ee9eacbb19dc7fb64cc7abbf3": {
   "baseline": false,
   "category": "tech",
@@ -3653,6 +3689,18 @@
   "tier": "main",
   "url": "https://careers.npci.org.in/jobs/Careers"
  },
+ "978760bb7597aeaa8d7b609a2b5cf7f1f7524a2e": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2026-12-26",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "Bank of Baroda",
+  "text": "RECRUITMENT OF EXPERIENCED PROFESSIONALS ON FIXED TERM ENGAGEMENT (CONTRACTUAL) BASIS IN BANK OF BARODA BOB/HRM/REC/ADVT/2026/24",
+  "tier": "listed",
+  "url": "https://bankofbaroda.bank.in/career/current-opportunities/professionals-on-fixed-term-engagement-contractual-basis-in-bank-of-baroda-14-01"
+ },
  "97a319eb975a37821d23e4349ded4736607f0122": {
   "baseline": false,
   "category": "bank",
@@ -4126,6 +4174,18 @@
   "tier": "main",
   "url": "https://www.ucobank.com/documents/20120/388920/Recruitment+Advertisement.zip/e23108a4-6c1e-a214-730d-d7d87744ae31?t=1787941726066"
  },
+ "a87edab2692d7c0e9da7e84bcfed7aec7dae7a63": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-26",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "C-DAC current jobs",
+  "text": "Recruitment of various Group A S&T and Non S&T posts in C-DAC",
+  "tier": "listed",
+  "url": "https://careers.cdac.in"
+ },
  "a8fb573e2bbd028b51fff6b529934dd6c2eb0d9c": {
   "baseline": true,
   "category": "bank",
@@ -4492,6 +4552,25 @@
   "text": "Know your ministers",
   "tier": "listed",
   "url": "https://www.stpi.in/en/main-know-your-minister"
+ },
+ "b71adcdcb7ab550ffaaa5e4a7ecfada5bbeff615": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-26",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "Chief",
+   "Digital"
+  ],
+  "score": 3,
+  "source": "IBPS",
+  "text": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
+  "tier": "main",
+  "url": "https://ibpsreg.ibps.in/cabocdonov26/"
  },
  "b75291c0756e2d358478d45269ffdd6b1d82ad71": {
   "baseline": false,
@@ -5393,6 +5472,25 @@
   "text": "Hindi (519 KB)",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/30042026_HINDI_ADV_SCO-2026-27_04.pdf/5d9ad588-1350-52f2-1f5f-1b43d92bfbd3?t=1777547795304"
+ },
+ "dae0ffb12b733f83f3a7ad22046e2ccec2ded6c2": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-26",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 148304509 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
  },
  "db03a62d707cc15c6352becba0278073111b00a1": {
   "baseline": false,
