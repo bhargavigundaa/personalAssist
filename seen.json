@@ -331,10 +331,10 @@
  "0ee5e2240e127e59bf10604fd23980fcd37d40c3": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -593,10 +593,10 @@
  "180d1996755ebe29968d6ed896e2200c61d50b4a": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -708,10 +708,10 @@
  "1d0b6b79c5b30c2f1a981973447cae40fc1d75cb": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -1272,13 +1272,32 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/FINAL++ADVT++CRPD_SCO_2026-27_13.pdf/64d9efd8-2a64-ad88-d4a1-0ae1a5e2fb4b?t=1786026587436"
  },
+ "382c35dd42ef2fcab3de250729fcc88f6d441758": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-29",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Cloud",
+   "DevOps",
+   "Engineer"
+  ],
+  "score": 2,
+  "source": "NeGD careers",
+  "text": "30/12/2026 Cloud cum DevOps Engineer Delhi, Noida",
+  "tier": "main",
+  "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advertisement-Vande-Mataram-DevOps-2.pdf"
+ },
  "390c4f8111d9b00e43e8630feed8bed7d3f8fdff": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -1291,6 +1310,25 @@
   "text": "Dy. Manager \u2013 Digital Payment - International",
   "tier": "main",
   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12"
+ },
+ "3914358108ef54ab39ecb37e5f6e854c7a399115": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-29",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Developer",
+   "Full Stack",
+   "front-end"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Associate IMPS, AEPS and NETC Design and Development",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers"
  },
  "39333644d16dd5a0a6d40b929b91f30a24ddde10": {
   "baseline": true,
@@ -2043,10 +2081,10 @@
  "55e991476ba8cba77f78104cbba9b090326d0408": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -2336,10 +2374,10 @@
  "6088f5dbdc9a5c9bd39ce1c08face0f2e8206fc7": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -2700,10 +2738,10 @@
  "6e40aa9b99fc8d17734c483e031593b554378a4e": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -2934,10 +2972,10 @@
  "76c3215eaf0838b96d7a5a5fde627821da1abf17": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -3965,10 +4003,10 @@
  "9ef3d52884687fce9a560e62167c8763752c6eca": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -5218,6 +5256,25 @@
   "tier": "listed",
   "url": "https://rac.gov.in/content.php?lang=en&id=62"
  },
+ "d2784b194ed0c21eef6fa7dee69b046424456498": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-29",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 149300335 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
+ },
  "d2dfe29aea7251f4fae130297bb2260198a8a344": {
   "baseline": false,
   "category": "bank",
@@ -5634,10 +5691,10 @@
  "e2fb82dfd637c0bfef040027b96088d6f9bcead9": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",
@@ -5709,10 +5766,10 @@
  "e697595d93294c5fc92a96a7d3e6d0f8c0f7c174": {
   "baseline": false,
   "category": "bank",
-  "closing": "2026-12-28",
+  "closing": "2027-01-14",
   "first_seen": "2026-12-24",
   "flags": [
-   "closes 28 Dec 2026"
+   "closes 14 Jan 2027"
   ],
   "matched": [
    "",

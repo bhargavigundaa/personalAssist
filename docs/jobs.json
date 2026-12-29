@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:43+05:30",
+ "generated": "2026-12-29T10:17+05:30",
  "sources_ok": 22,
  "sources_total": 50,
  "failed": [
@@ -13,7 +13,7 @@
   },
   {
    "source": "NIC recruitment",
-   "reason": "0 links found (page may be JavaScript-rendered)"
+   "reason": "ConnectTimeout: HTTPSConnectionPool(host='recruitment.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
   },
   {
    "source": "NIELIT recruitment",
@@ -104,10 +104,6 @@
    "reason": "0 links found (page may be JavaScript-rendered)"
   },
   {
-   "source": "IBPS",
-   "reason": "fetched with ssl-unverified (works, but certificate is broken)"
-  },
-  {
    "source": "NVS recruitment",
    "reason": "ConnectionError: HTTPSConnectionPool(host='navodaya.gov.in', port=443): Max retries exceeded with url: /nvs/en/Recruitment/Recruitment-No"
   },
@@ -129,325 +125,6 @@
   }
  ],
  "jobs": [
-  {
-   "title": "Recruitment of Financial Literacy Counselor on contractual basis",
-   "context": "Recruitment of Financial Literacy Counselor on contractual basis |  | Jorhat | Last date 27/12/2026 | Experience As per Detailed Advertisement",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-financial-literacy-counselor-on-contractual-basis-27-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-27",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "RECRUITMENT OF PROFESSIONALS ON REGULAR BASIS IN VARIOUS DEPARTMENTS: BOB/HRM/REC/ADVT/2026/22",
-   "context": "RECRUITMENT OF PROFESSIONALS ON REGULAR BASIS IN VARIOUS DEPARTMENTS: BOB/HRM/REC/ADVT/2026/22 | BOB/HRM/REC/ADVT/2026/22 | Pan India | Last date 28/12/2026 | Experience As per Detailed Advertisement",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-regular-basis-in-various-departments-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Officer in Company Secretariat Department JMG/S-I New Vacancies",
-   "context": "Officer in Company Secretariat Department JMG/S-I New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON REGULAR BASIS IN VARIOUS DEPARTMENTS: BOB/HRM/REC/ADVT/2026/22 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-regular-basis-in-various-departments-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Manager in Company Secretariat Department MMG/S-II New Vacancies",
-   "context": "Manager in Company Secretariat Department MMG/S-II New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON REGULAR BASIS IN VARIOUS DEPARTMENTS: BOB/HRM/REC/ADVT/2026/22 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-regular-basis-in-various-departments-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21",
-   "context": "RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | BOB/HRM/REC/ADVT/2026/21 | Pan India | Last date 28/12/2026 | Experience As per Detailed Advertisement",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Assistant Vice President I \u2013 AI Engineer New Vacancies",
-   "context": "Assistant Vice President I \u2013 AI Engineer New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Assistant Vice President I \u2013 Acquisition & Relationship Manager Unfilled Vacancies^",
-   "context": "Assistant Vice President I \u2013 Acquisition & Relationship Manager Unfilled Vacancies^ | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 PeopleSoft Technical Developer \u2013 HRMS New Vacancies",
-   "context": "Dy. Manager \u2013 PeopleSoft Technical Developer \u2013 HRMS New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Assistant Vice President I \u2013 Threat Hunting Expert",
-   "context": "Assistant Vice President I \u2013 Threat Hunting Expert | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Vice President \u2013 Deputy SOC Head",
-   "context": "Dy. Vice President \u2013 Deputy SOC Head | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Debit Card Support",
-   "context": "Dy. Manager \u2013 Debit Card Support | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Digital Sales",
-   "context": "Dy. Manager \u2013 Digital Sales | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Business Manager \u2014 Payment Aggregator",
-   "context": "Dy. Manager \u2013 Business Manager \u2014 Payment Aggregator | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Digital Fraud prevention specialists",
-   "context": "Dy. Manager \u2013 Digital Fraud prevention specialists | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Digital Marketing Specialist for Analytic Management Platforms",
-   "context": "Dy. Manager \u2013 Digital Marketing Specialist for Analytic Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Digital Marketing Specialist for Personalization Management Platforms",
-   "context": "Dy. Manager \u2013 Digital Marketing Specialist for Personalization Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013Digital Marketing Specialist for Campaign Management Platforms",
-   "context": "Dy. Manager \u2013Digital Marketing Specialist for Campaign Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Vice President \u2013 Digital Partnership Lead \u2013 Fintechs",
-   "context": "Dy. Vice President \u2013 Digital Partnership Lead \u2013 Fintechs | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Digital Payment - International",
-   "context": "Dy. Manager \u2013 Digital Payment - International | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Vice President \u2013 Head - Merchant Business Acquiring",
-   "context": "Dy. Vice President \u2013 Head - Merchant Business Acquiring | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Merchant Acquiring Ops Team",
-   "context": "Dy. Manager \u2013 Merchant Acquiring Ops Team | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 New Age Mobile Banking App Product Manager",
-   "context": "Dy. Manager \u2013 New Age Mobile Banking App Product Manager | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Project Manager",
-   "context": "Dy. Manager \u2013 Project Manager | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Start Up Business Lead \u2013 Late-Stage Startups/Fintech Engagements",
-   "context": "Dy. Manager \u2013 Start Up Business Lead \u2013 Late-Stage Startups/Fintech Engagements | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Testing Specialist",
-   "context": "Dy. Manager \u2013 Testing Specialist | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Dy. Manager \u2013 Testing Specialist for Digital Products",
-   "context": "Dy. Manager \u2013 Testing Specialist for Digital Products | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Deputy Manager: Product - ONDC (Open Network for Digital Commerce)",
-   "context": "Deputy Manager: Product - ONDC (Open Network for Digital Commerce) | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Deputy Manager: Digital Product - CBDC",
-   "context": "Deputy Manager: Digital Product - CBDC | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Deputy Manager: Product - Mobile Business Application",
-   "context": "Deputy Manager: Product - Mobile Business Application | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 28/12/2026",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-28",
-   "exam": false,
-   "regions": []
-  },
   {
    "title": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO:CRPD/SCO/2026-27/33 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTI",
    "context": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO:CRPD/SCO/2026-27/33 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTISEMENT ( Hindi (565 KB) / English (1024 KB) (NEW) APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW) (NEW) BIODATA (NEW) Apply Now",
@@ -621,6 +298,281 @@
    "regions": []
   },
   {
+   "title": "RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21",
+   "context": "RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | BOB/HRM/REC/ADVT/2026/21 | Pan India | Last date 14/01/2027 | Experience As per Detailed Advertisement",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Assistant Vice President I \u2013 AI Engineer New Vacancies",
+   "context": "Assistant Vice President I \u2013 AI Engineer New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Assistant Vice President I \u2013 Acquisition & Relationship Manager Unfilled Vacancies^",
+   "context": "Assistant Vice President I \u2013 Acquisition & Relationship Manager Unfilled Vacancies^ | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 PeopleSoft Technical Developer \u2013 HRMS New Vacancies",
+   "context": "Dy. Manager \u2013 PeopleSoft Technical Developer \u2013 HRMS New Vacancies | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Assistant Vice President I \u2013 Threat Hunting Expert",
+   "context": "Assistant Vice President I \u2013 Threat Hunting Expert | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Vice President \u2013 Deputy SOC Head",
+   "context": "Dy. Vice President \u2013 Deputy SOC Head | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Debit Card Support",
+   "context": "Dy. Manager \u2013 Debit Card Support | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Sales",
+   "context": "Dy. Manager \u2013 Digital Sales | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Business Manager \u2014 Payment Aggregator",
+   "context": "Dy. Manager \u2013 Business Manager \u2014 Payment Aggregator | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Fraud prevention specialists",
+   "context": "Dy. Manager \u2013 Digital Fraud prevention specialists | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Marketing Specialist for Analytic Management Platforms",
+   "context": "Dy. Manager \u2013 Digital Marketing Specialist for Analytic Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Marketing Specialist for Personalization Management Platforms",
+   "context": "Dy. Manager \u2013 Digital Marketing Specialist for Personalization Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013Digital Marketing Specialist for Campaign Management Platforms",
+   "context": "Dy. Manager \u2013Digital Marketing Specialist for Campaign Management Platforms | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Vice President \u2013 Digital Partnership Lead \u2013 Fintechs",
+   "context": "Dy. Vice President \u2013 Digital Partnership Lead \u2013 Fintechs | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Digital Payment - International",
+   "context": "Dy. Manager \u2013 Digital Payment - International | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Vice President \u2013 Head - Merchant Business Acquiring",
+   "context": "Dy. Vice President \u2013 Head - Merchant Business Acquiring | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Merchant Acquiring Ops Team",
+   "context": "Dy. Manager \u2013 Merchant Acquiring Ops Team | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 New Age Mobile Banking App Product Manager",
+   "context": "Dy. Manager \u2013 New Age Mobile Banking App Product Manager | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Project Manager",
+   "context": "Dy. Manager \u2013 Project Manager | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Start Up Business Lead \u2013 Late-Stage Startups/Fintech Engagements",
+   "context": "Dy. Manager \u2013 Start Up Business Lead \u2013 Late-Stage Startups/Fintech Engagements | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Testing Specialist",
+   "context": "Dy. Manager \u2013 Testing Specialist | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Dy. Manager \u2013 Testing Specialist for Digital Products",
+   "context": "Dy. Manager \u2013 Testing Specialist for Digital Products | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Deputy Manager: Product - ONDC (Open Network for Digital Commerce)",
+   "context": "Deputy Manager: Product - ONDC (Open Network for Digital Commerce) | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Deputy Manager: Digital Product - CBDC",
+   "context": "Deputy Manager: Digital Product - CBDC | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Deputy Manager: Product - Mobile Business Application",
+   "context": "Deputy Manager: Product - Mobile Business Application | part of: RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21 | Last date 14/01/2027",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-professionals-on-contractual-basis-in-various-department-28-12",
+   "source": "Bank of Baroda",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": "2027-01-14",
+   "exam": false,
+   "regions": []
+  },
+  {
    "title": "Recruitment of Financial Literacy Counsellor on Contractual Basis",
    "context": "Recruitment of Financial Literacy Counsellor on Contractual Basis |  | Ahwa,  District \u2013 Dang | Last date 15/01/2027 | Experience As per Detailed Advertisement",
    "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-financial-literacy-counsellor-on-contractual-basis-15-01",
@@ -649,28 +601,6 @@
    "source": "C-DAC current jobs",
    "category": "tech",
    "first_seen": "2026-12-26",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Walk-In Interview for the positions of Project Manager, Senior Project Engineer, Project Engineer, Project Associate and Project Support Staff to be posted in Guwahati, Assam",
-   "context": "Walk-In Interview for the positions of Project Manager, Senior Project Engineer, Project Engineer, Project Associate and Project Support Staff to be posted in Guwahati, Assam",
-   "url": "https://www.cdac.in/index.aspx?id=pdf_hrd_sil&dynamicId=walkin-CINE-REC-2026-01.pdf",
-   "source": "C-DAC current jobs",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Recruitment for Project Staff on Various Contract positions @ Various locations for CDAC, Thiruvananthapuram through WALK IN/ONLINE interview",
-   "context": "Recruitment for Project Staff on Various Contract positions @ Various locations for CDAC, Thiruvananthapuram through WALK IN/ONLINE interview",
-   "url": "https://www.cdac.in/index.aspx?id=ca_TvmContractStaff130526",
-   "source": "C-DAC current jobs",
-   "category": "tech",
-   "first_seen": "2026-12-24",
    "closing": null,
    "exam": false,
    "regions": []
@@ -1516,12 +1446,12 @@
    ]
   },
   {
-   "title": "Senior Associate IMPS, AEPS and NETC Design and Development",
-   "context": "Senior Associate IMPS, AEPS and NETC Design and Development | Chennai | The Opportunity We\\u2019re looking for a skilled Java Full Stack Developer to join our team and take ownership of building scalable, high-performance applications. You\\u2019ll work across the stack\\u2014from designing robust REST APIs to crafting responsive front-end interfaces. This is a critical r",
+   "title": "Associate IMPS, AEPS and NETC Design and Development",
+   "context": "Associate IMPS, AEPS and NETC Design and Development | Chennai | The Opportunity We\\u2019re looking for a skilled Java Full Stack Developer to join our team and take ownership of building scalable, high-performance applications. You\\u2019ll work across the stack\\u2014from designing robust REST APIs to crafting responsive front-end interfaces. This is a critical r",
    "url": "https://careers.npci.org.in/jobs/Careers",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-29",
    "closing": null,
    "exam": false,
    "regions": [
@@ -2036,6 +1966,19 @@
    ]
   },
   {
+   "title": "Senior Associate IMPS, AEPS and NETC Design and Development",
+   "context": "Senior Associate IMPS, AEPS and NETC Design and Development | Chennai | The Opportunity We\\u2019re looking for a skilled Java Full Stack Developer to join our team and take ownership of building scalable, high-performance applications. You\\u2019ll work across the stack\\u2014from designing robust REST APIs to crafting responsive front-end interfaces. This is a critical r",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
    "title": "Senior Associate ART Engineer",
    "context": "Senior Associate ART Engineer | Hyderabad | The opportunity NPCI is looking for a highly skilled DevOps Engineer specializing in automation, Kubernetes, and system reliability engineering, with a strong focus on AI-driven testing and resilience engineering. In this role, you will architect and execute automated reliability testing frameworks,",
    "url": "https://careers.npci.org.in/jobs/Careers",
@@ -2108,12 +2051,12 @@
    "regions": []
   },
   {
-   "title": "30/12/2026 Cloud cum DevOps Engineer Delhi-NCR",
-   "context": "30/12/2026 Cloud cum DevOps Engineer Delhi-NCR",
-   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advertisement-Vande-Mataram-DevOps.pdf",
+   "title": "30/12/2026 Cloud cum DevOps Engineer Delhi, Noida",
+   "context": "30/12/2026 Cloud cum DevOps Engineer Delhi, Noida",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advertisement-Vande-Mataram-DevOps-2.pdf",
    "source": "NeGD careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-29",
    "closing": null,
    "exam": false,
    "regions": [
@@ -2124,19 +2067,6 @@
    "title": "31/12/2026 Sr. Cyber Security Manager Delhi, Noida",
    "context": "31/12/2026 Sr. Cyber Security Manager Delhi, Noida",
    "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advertisement-MY-Bharat-Sr.-Cyber-Security-Manager.pdf",
-   "source": "NeGD careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "NCR"
-   ]
-  },
-  {
-   "title": "28/12/2026 Sr. Associate \u2013 Project Noida",
-   "context": "28/12/2026 Sr. Associate \u2013 Project Noida",
-   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/JD-Sr.-Associate-Projects.pdf",
    "source": "NeGD careers",
    "category": "tech",
    "first_seen": "2026-12-24",
@@ -2163,32 +2093,6 @@
    "title": "31/12/2026 Application Security/ VAPT Engineer Delhi",
    "context": "31/12/2026 Application Security/ VAPT Engineer Delhi",
    "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advt_Application-Security-VAPT-Engineer_NeGD.pdf",
-   "source": "NeGD careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "NCR"
-   ]
-  },
-  {
-   "title": "27/12/2026 Senior Full Stack Developer \u2013 React, Python & Node.js Delhi-NCR",
-   "context": "27/12/2026 Senior Full Stack Developer \u2013 React, Python & Node.js Delhi-NCR",
-   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/FSD-Common-pool-Adv-1.pdf",
-   "source": "NeGD careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "NCR"
-   ]
-  },
-  {
-   "title": "27/12/2026 Full Stack Developer \u2013 React, Python & Node.js Delhi-NCR",
-   "context": "27/12/2026 Full Stack Developer \u2013 React, Python & Node.js Delhi-NCR",
-   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/FSD-Common-pool-Adv.pdf",
    "source": "NeGD careers",
    "category": "tech",
    "first_seen": "2026-12-24",
