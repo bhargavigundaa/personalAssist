@@ -1814,6 +1814,25 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/52947104/12032026_SBI+-+CRPD-SCO-2025-26_27_HINDI.pdf/741dc80c-7966-d15b-1a28-d199b1f22b99?t=1773313432380"
  },
+ "4bcf4d0ecbc05942ba66802a53c88582b8778eb4": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-30",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 149571819 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
+ },
  "4cc2136895886278ce31db760ea09df6bbbaf694": {
   "baseline": true,
   "category": "tech",

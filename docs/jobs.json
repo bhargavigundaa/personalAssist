@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:17+05:30",
+ "generated": "2026-12-30T09:06+05:30",
  "sources_ok": 22,
  "sources_total": 50,
  "failed": [
@@ -77,7 +77,7 @@
   },
   {
    "source": "Canara Bank",
-   "reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.canarabank.bank.in/"
+   "reason": "0 links found (page may be JavaScript-rendered)"
   },
   {
    "source": "Bank of India",
@@ -1124,17 +1124,6 @@
    "regions": []
   },
   {
-   "title": "\u092d\u0930\u094d\u0924\u0940 \u0905\u0927\u093f\u0938\u0942\u091a\u0928\u093e \u0938\u0902\u0916\u094d\u092f\u093e 01/2025 \u0915\u0947 \u0905\u0902\u0924\u0930\u094d\u0917\u0924 KVS \u092e\u0947\u0902 TGT (\u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u090f\u0935\u0902 \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u0936\u093f\u0915\u094d\u0937\u093e) \u0924\u0925\u093e NVS \u092e\u0947\u0902 TGT (\u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u0936\u093f\u0915\u094d\u0937\u093e \u2013 \u092e\u0939\u093f\u0932\u093e \u090f\u0935\u0902 \u092a\u0941\u0930\u0941\u0937) \u092a\u0926\u094b\u0902 \u0939\u0947\u0924\u0941 \u091a\u092f\u0928 \u092a\u0948\u0928\u0932\u0964 \u0928\u0908",
-   "context": "\u092d\u0930\u094d\u0924\u0940 \u0905\u0927\u093f\u0938\u0942\u091a\u0928\u093e \u0938\u0902\u0916\u094d\u092f\u093e 01/2025 \u0915\u0947 \u0905\u0902\u0924\u0930\u094d\u0917\u0924 KVS \u092e\u0947\u0902 TGT (\u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u090f\u0935\u0902 \u0938\u094d\u0935\u093e\u0938\u094d\u0925\u094d\u092f \u0936\u093f\u0915\u094d\u0937\u093e) \u0924\u0925\u093e NVS \u092e\u0947\u0902 TGT (\u0936\u093e\u0930\u0940\u0930\u093f\u0915 \u0936\u093f\u0915\u094d\u0937\u093e \u2013 \u092e\u0939\u093f\u0932\u093e \u090f\u0935\u0902 \u092a\u0941\u0930\u0941\u0937) \u092a\u0926\u094b\u0902 \u0939\u0947\u0924\u0941 \u091a\u092f\u0928 \u092a\u0948\u0928\u0932\u0964 \u0928\u0908 22 Dec, 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf",
-   "source": "KVS employment",
-   "category": "teaching",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
    "title": "Contract Details",
    "context": "Contract Details Over 5 Lakhs",
    "url": "http://j",
@@ -1210,6 +1199,32 @@
    "closing": null,
    "exam": false,
    "regions": []
+  },
+  {
+   "title": "Senior Associate Business Operations",
+   "context": "Senior Associate Business Operations | Mumbai | \\u2022 We are seeking an experienced Tech Operations Lead to join our UPI Back Office team, responsible for leading the technical operations and ensuring seamless execution of NIPL Business in area of Acceptance \\u2013 RuPay cards & UPI, Remittance and Acceptance on UPI and UPI Licensing. \\u2022 Tec",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Product Design (NIPL)",
+   "context": "Senior Associate Product Design (NIPL) | Mumbai | ",
+   "url": "https://careers.npci.org.in/jobs/Careers",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
   },
   {
    "title": "Senior Associate Product Management Acceptance",
@@ -1292,19 +1307,6 @@
   {
    "title": "Associate FinTech Solutions",
    "context": "Associate FinTech Solutions | Mumbai | The opportunity The Associate will support strategic relationships across the digital payments ecosystem, including FinTechs, TPAPs, Issuer Banks, Acquirer Banks, Co-brand Partners, and Merchants. The role involves partner engagement, onboarding, product adoption, business analytics, and cross-funct",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Business Operations",
-   "context": "Senior Associate Business Operations | Mumbai | Job Description and Duties Senior Associate \\u2013 Business Operations , NIPL Reports to: Incharge, Business Operations, NIPL Job Responsibilities: \\u2022 We are seeking a highly skilled and experienced Senior Associate who will play a critical role in managing and optimizing UPI (Unified Payment In",
    "url": "https://careers.npci.org.in/jobs/Careers",
    "source": "NPCI careers",
    "category": "tech",
@@ -1810,19 +1812,6 @@
    ]
   },
   {
-   "title": "Senior Associate Product Design (NIPL)",
-   "context": "Senior Associate Product Design (NIPL) | Mumbai | ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
    "title": "Senior Associate Tech & Project Relationship Management",
    "context": "Senior Associate Tech & Project Relationship Management | Mumbai | Role Overview The Tech Relationship Manager (TRM) is responsible for end\\u2011to\\u2011end technical delivery, production stability, and performance management of NPCI payment products across assigned banking partners. The role blends technology, operations, business analysis, project management, and",
    "url": "https://careers.npci.org.in/jobs/Careers",
@@ -2103,6 +2092,17 @@
    ]
   },
   {
+   "title": "DOWNLOAD ADVERTISEMENT Hindi / English (796 KB)",
+   "context": "DOWNLOAD ADVERTISEMENT Hindi / English (796 KB) (NEW)",
+   "url": "https://sbi.co.in/documents/77530/57941334/SBI+-+CRPD-SCO-2026-27_30+-+Hindi.pdf/d8e4a24c-d80a-23dd-8676-d71c267b979f?t=1793615990478",
+   "source": "SBI careers",
+   "category": "bank",
+   "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
    "title": "DOWNLOAD ADVERTISEMENT Hindi / English (986 KB)",
    "context": "DOWNLOAD ADVERTISEMENT Hindi / English (986 KB)",
    "url": "https://sbi.co.in/documents/77530/57941334/SBI+-+CRPD-SCO-2026-27_24+-+Hindi.pdf/f7e425fd-051c-e9ad-9e4b-d4b258af9636?t=1792068580332",
@@ -2128,17 +2128,6 @@
    "title": "DOWNLOAD ADVERTISEMENT( Hindi/ (532 KB) English (553 KB) )",
    "context": "DOWNLOAD ADVERTISEMENT( Hindi/ (532 KB) English (553 KB) ) (NEW)",
    "url": "https://sbi.co.in/documents/77530/57941334/17082026_SBI+-+CRPD-SCO-2026-27_11+-+Hindi.pdf/9ff22252-f46a-2a64-11a0-a8be1c2c5a9c?t=1786958881441",
-   "source": "SBI careers",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "DOWNLOAD ADVERTISEMENT (Hindi (577 KB) / English (1022 KB) )",
-   "context": "DOWNLOAD ADVERTISEMENT (Hindi (577 KB) / English (1022 KB) )",
-   "url": "https://sbi.co.in/documents/77530/57941334/24062026_ADV_BMO_SC0_2026-27_03.pdf/a9b3e0ca-0f8e-c2ae-756c-aea6c3290a40?t=1782282366406",
    "source": "SBI careers",
    "category": "bank",
    "first_seen": "2026-12-24",
