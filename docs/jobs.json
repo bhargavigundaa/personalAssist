@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T09:06+05:30",
- "sources_ok": 22,
+ "generated": "2026-12-31T09:17+05:30",
+ "sources_ok": 21,
  "sources_total": 50,
  "failed": [
   {
@@ -14,6 +14,10 @@
   {
    "source": "NIC recruitment",
    "reason": "ConnectTimeout: HTTPSConnectionPool(host='recruitment.nic.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutErro"
+  },
+  {
+   "source": "C-DAC current jobs",
+   "reason": "ConnectionError: HTTPSConnectionPool(host='www.cdac.in', port=443): Max retries exceeded with url: /index.aspx?id=current_jobs (Caused by"
   },
   {
    "source": "NIELIT recruitment",
@@ -287,12 +291,12 @@
    "regions": []
   },
   {
-   "title": "RECRUITMENT OF EXPERIENCED PROFESSIONALS ON FIXED TERM ENGAGEMENT (CONTRACTUAL) BASIS IN BANK OF BARODA BOB/HRM/REC/ADVT/2026/24",
-   "context": "RECRUITMENT OF EXPERIENCED PROFESSIONALS ON FIXED TERM ENGAGEMENT (CONTRACTUAL) BASIS IN BANK OF BARODA BOB/HRM/REC/ADVT/2026/24 | BOB/HRM/REC/ADVT/2026/24 |  | Last date 14/01/2027 | Experience As per Detailed Advertisement",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/professionals-on-fixed-term-engagement-contractual-basis-in-bank-of-baroda-14-01",
+   "title": "RECRUITMENT OF EXPERIENCED PROFESSIONALS ON FIXED TERM ENGAGEMENT (CONTRACTUAL) BASIS IN BANK OF BARODA BOB/HRM/REC/ADVT/2026/25",
+   "context": "RECRUITMENT OF EXPERIENCED PROFESSIONALS ON FIXED TERM ENGAGEMENT (CONTRACTUAL) BASIS IN BANK OF BARODA BOB/HRM/REC/ADVT/2026/25 | BOB/HRM/REC/ADVT/2026/25 |  | Last date 14/01/2027 | Experience As per Detailed Advertisement",
+   "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-experienced-professionals-on-fixed-term-engagement-contractual-basis-14-01",
    "source": "Bank of Baroda",
    "category": "bank",
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-31",
    "closing": "2027-01-14",
    "exam": false,
    "regions": []
@@ -603,7 +607,8 @@
    "first_seen": "2026-12-26",
    "closing": null,
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Applications are invited (online only) for C-DAC Adjunct Engineer (CAE) scheme from motivated and experienced researchers for doing research in C-DAC interest areas",
@@ -614,7 +619,8 @@
    "first_seen": "2026-12-24",
    "closing": null,
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Applications are invited (online only) for Adjunct Scientist (ADS) scheme from motivated and experienced researchers for doing research in C-DAC",
@@ -625,7 +631,8 @@
    "first_seen": "2026-12-24",
    "closing": null,
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Executive Committee \u0915\u093e\u0930\u094d\u092f\u0915\u093e\u0930\u0940 \u0938\u092e\u093f\u0924\u093f",
@@ -837,17 +844,6 @@
    "regions": []
   },
   {
-   "title": "Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
-   "context": "CRP-CSA-XVI Posted on 23 Dec, 2026 Updated Vacancies as on 23.12.2026 for Common Recruitment Process for CRP-CSA-XVI",
-   "url": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
-   "source": "IBPS",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
    "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
    "context": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
    "url": "https://ibpsreg.ibps.in/cabocdonov26/",
@@ -939,17 +935,6 @@
    "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
    "context": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
    "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
-   "source": "IBPS",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-   "context": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
-   "url": "https://ibpsreg.ibps.in/sbirajmoct26/",
    "source": "IBPS",
    "category": "bank",
    "first_seen": "2026-12-24",
@@ -1202,11 +1187,11 @@
   },
   {
    "title": "Senior Associate Business Operations",
-   "context": "Senior Associate Business Operations | Mumbai | \\u2022 We are seeking an experienced Tech Operations Lead to join our UPI Back Office team, responsible for leading the technical operations and ensuring seamless execution of NIPL Business in area of Acceptance \\u2013 RuPay cards & UPI, Remittance and Acceptance on UPI and UPI Licensing. \\u2022 Tec",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Senior Associate Business Operations - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004302697/Senior-Associate-Business-Operations?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1215,11 +1200,11 @@
   },
   {
    "title": "Senior Associate Product Design (NIPL)",
-   "context": "Senior Associate Product Design (NIPL) | Mumbai | ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Senior Associate Product Design (NIPL) - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000002985188/Senior-Associate-Product-Design-NIPL-?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1228,11 +1213,11 @@
   },
   {
    "title": "Senior Associate Product Management Acceptance",
-   "context": "Senior Associate Product Management Acceptance | Mumbai | Role Overview : Be the driving force behind Credit on UPI & Credit Card acceptance growth story across India and beyond! Lead initiatives to make Credit Card & Credit Card on UPI the preferred choice for merchants both in domestic & international markets. Own the product roadmap, innovate & build Cr",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Senior Associate Product Management Acceptance - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000009118242/Senior-Associate-Product-Management-Acceptance?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1241,11 +1226,11 @@
   },
   {
    "title": "Associate NPCI Partners",
-   "context": "Associate NPCI Partners | Mumbai | Role Overview : \u00b7 Profile: Associate - NPCI Partner \u00b7 Place of posting: Mumbai \u00b7 Experience: 2 to 5 Years \u00b7 Educational Qualification: \u00b7 Essential: UG: - B. Tech/BE - Any Specialization \u00b7 PG: - M. Tech/MBA/PGDM - Any Specialization \u00b7 Preferred Industry Exp: Fintech / Payment Role Objective: Primary ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Associate NPCI Partners - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000006963736/Associate-NPCI-Partners?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1254,11 +1239,11 @@
   },
   {
    "title": "Senior Associate Customer Connect Unit",
-   "context": "Senior Associate Customer Connect Unit | Mumbai | The opportunity To join our Customer Connect Unit in Mumbai. As a Relationship Manager, you will be responsible for managing a portfolio of co-operative banks and Regional Rural Banks (RRBs), driving business growth, and ensuring exceptional customer experience. Job details Job Title: Senior Associa",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Senior Associate Customer Connect Unit - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000009134634/Senior-Associate-Customer-Connect-Unit?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1267,24 +1252,11 @@
   },
   {
    "title": "Senior Associate Fintech Solutions",
-   "context": "Senior Associate Fintech Solutions | Mumbai | \\u2022 Relationship Management : Actively manage relationships with Large Corporates, Fintech entities including TPAPs, Cobrand Partners, Merchants (NBFC, Retail) and aligning them with NPCI\\u2019s strategic objectives. \\u2022 Ecosystem Enablement: Support the Onboarding, enablement, and scaling of ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Senior Associate Fintech Solutions - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000008435646/Senior-Associate-Fintech-Solutions?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Lead Financial Services",
-   "context": "Lead Financial Services | Mumbai | Division: Relationship Management & Key Initiatives Place of posting: Mumbai Experience: 5 -8years of work experience Qualification: Graduation (preferably BE/B.Tech + Post Graduation (MBA Preferred) Key responsibilities: \\u2022 Relationship Management : Actively manage relationships with Large Corp",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1293,11 +1265,11 @@
   },
   {
    "title": "EA to Executive Director -Growth",
-   "context": "EA to Executive Director -Growth | Mumbai | Executive Assistant (EA) - Job Description Job Title Executive Assistant (EA) Reporting To Managing Director & CEO / Executive Director / Senior Leadership Executive Role Purpose The Executive Assistant provides high-level administrative, operational and coordination support to the MD/CEO or assigne",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "EA to Executive Director -Growth - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004790089/EA-to-Executive-Director--Growth?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1306,11 +1278,11 @@
   },
   {
    "title": "Associate FinTech Solutions",
-   "context": "Associate FinTech Solutions | Mumbai | The opportunity The Associate will support strategic relationships across the digital payments ecosystem, including FinTechs, TPAPs, Issuer Banks, Acquirer Banks, Co-brand Partners, and Merchants. The role involves partner engagement, onboarding, product adoption, business analytics, and cross-funct",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Associate FinTech Solutions - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000008432634/Associate-FinTech-Solutions?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1319,11 +1291,11 @@
   },
   {
    "title": "Senior Associate Relationship Management (BIU)",
-   "context": "Senior Associate Relationship Management (BIU) | Mumbai | About the Role We are looking for a proactive and detail-oriented individual to support strategic initiatives across the digital payments ecosystem. The role involves working closely with banks, internal product teams, business stakeholders, and ecosystem partners to track project progress, drive pa",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Senior Associate Relationship Management (BIU) - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000006217861/Senior-Associate-Relationship-Management-BIU-?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1332,11 +1304,11 @@
   },
   {
    "title": "Senior Associate Tech Relationship Management",
-   "context": "Senior Associate Tech Relationship Management | Mumbai | Role Overview The Tech Relationship Manager (TRM) is responsible for end\\u2011to\\u2011end technical delivery, production stability, and performance management of NPCI payment products across assigned banking partners. The role blends technology, operations, business analysis, project management, and",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Senior Associate Tech Relationship Management - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000007661265/Senior-Associate-Tech-Relationship-Management?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1345,11 +1317,11 @@
   },
   {
    "title": "Associate Product Design",
-   "context": "Associate Product Design | Mumbai | 1. Product Designing & Solutioning, running and tracking of tasks related to delivery of payment product initiatives of UPI Cross Border 2. Managing Technology from product perspective around core payments products of UPI, 3. Co-ordination with Internal tech and project delivery teams 4. Regular int",
-   "url": "https://careers.npci.org.in/jobs/Careers",
+   "context": "Associate Product Design - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001558340/Associate-Product-Design?source=CareerSite",
    "source": "NPCI careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-31",
    "closing": null,
    "exam": false,
    "regions": [
@@ -1358,7 +1330,631 @@
   },
   {
    "title": "Lead - Acceptance Product Manager",
-   "context": "Lead - Acceptance Product Manager | Mumbai | Job role : Play a key role in strengthening Credit Card acceptance, usage, and portfolio performance across the RuPay ecosystem. This role will focus ondriving credit card offers and promotions, backed by strong portfolio analytics and partner collaboration, to enhance activation, usage, and merchan",
+   "context": "Lead - Acceptance Product Manager - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000007973932/Lead---Acceptance-Product-Manager?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate - RuPay Core",
+   "context": "Senior Associate - RuPay Core - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000007794547/Senior-Associate---RuPay-Core?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Business Development",
+   "context": "Senior Associate Business Development - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000005957805/Senior-Associate-Business-Development?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Devops & Cloud Infrastructure Engineer",
+   "context": "Devops & Cloud Infrastructure Engineer - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000008456829/Devops-Cloud-Infrastructure-Engineer?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Associate IMPS, AEPS and NETC Design and Development",
+   "context": "Associate IMPS, AEPS and NETC Design and Development - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000002252606/Associate-IMPS-AEPS-and-NETC-Design-and-Development?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Marketing",
+   "context": "Senior Associate Marketing - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004631251/Senior-Associate-Marketing?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Onboarding",
+   "context": "Senior Associate Onboarding - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001338125/Senior-Associate-Onboarding?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Lead Engineering Delivery, EFRM",
+   "context": "Lead Engineering Delivery, EFRM - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000008109635/Lead-Engineering-Delivery-EFRM?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Control & Monitoring",
+   "context": "Senior Associate Control & Monitoring - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000007897493/Senior-Associate-Control-Monitoring?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Application Development, NBBL",
+   "context": "Senior Associate Application Development, NBBL - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000005786752/Senior-Associate-Application-Development-NBBL?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate NFS",
+   "context": "Senior Associate NFS - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000007989409/Senior-Associate-NFS?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Data Engineer (Real-time Streaming)",
+   "context": "Data Engineer (Real-time Streaming) - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001827841/Data-Engineer-Real-time-Streaming-?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Business Analytics",
+   "context": "Senior Associate Business Analytics - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000007210200/Senior-Associate-Business-Analytics?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Data Scientist",
+   "context": "Senior Data Scientist - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004851173/Senior-Data-Scientist?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate - Identity and Access Management",
+   "context": "Senior Associate - Identity and Access Management - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004885408/Senior-Associate---Identity-and-Access-Management?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Acquiring",
+   "context": "Senior Associate Acquiring - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000007196731/Senior-Associate-Acquiring?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Cryptography Researcher",
+   "context": "Senior Associate Cryptography Researcher - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000007011020/Senior-Associate-Cryptography-Researcher?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Backend Engineer (NodeJS)",
+   "context": "Backend Engineer (NodeJS) - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000006892144/Backend-Engineer-NodeJS-?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Associate FRM Operations",
+   "context": "Associate FRM Operations - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000006824536/Associate-FRM-Operations?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Java Developer",
+   "context": "Senior Associate Java Developer - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000006881731/Senior-Associate-Java-Developer?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate State Government Relationship - North",
+   "context": "Senior Associate State Government Relationship - North - Delhi, Delhi | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000005771016/Senior-Associate-State-Government-Relationship---North?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "Senior Associate IMPS, AEPS and NETC Design and Development",
+   "context": "Senior Associate IMPS, AEPS and NETC Design and Development - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000003277925/Senior-Associate-IMPS-AEPS-and-NETC-Design-and-Development?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Software Development Engineer",
+   "context": "Senior Associate Software Development Engineer - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004123475/Senior-Associate-Software-Development-Engineer?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Application Development",
+   "context": "Senior Associate Application Development - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000006363384/Senior-Associate-Application-Development?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Monitoring & Control (Onboarding)",
+   "context": "Senior Associate Monitoring & Control (Onboarding) - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000005977068/Senior-Associate-Monitoring-Control-Onboarding-?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Relationship Management",
+   "context": "Senior Associate Relationship Management - Delhi, Delhi | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000002239895/Senior-Associate-Relationship-Management?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "NCR"
+   ]
+  },
+  {
+   "title": "Senior Associate Customer Success",
+   "context": "Senior Associate Customer Success - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000005756962/Senior-Associate-Customer-Success?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Lead Application Developer",
+   "context": "Senior Lead Application Developer - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000005860294/Senior-Lead-Application-Developer?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Associate SRM Operations",
+   "context": "Associate SRM Operations - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000005602252/Associate-SRM-Operations?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Agentic AI Data Scientist",
+   "context": "Agentic AI Data Scientist - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001300344/Agentic-AI-Data-Scientist?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Client Implementation & Readiness",
+   "context": "Senior Associate Client Implementation & Readiness - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000005605455/Senior-Associate-Client-Implementation-Readiness?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Onboarding (Cards)",
+   "context": "Senior Associate Onboarding (Cards) - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004788080/Senior-Associate-Onboarding-Cards-?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Tech & Project Relationship Management",
+   "context": "Senior Associate Tech & Project Relationship Management - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004371599/Senior-Associate-Tech-Project-Relationship-Management?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate",
+   "context": "Senior Associate - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001912473/Senior-Associate?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Data Science",
+   "context": "Senior Associate Data Science - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004846433/Senior-Associate-Data-Science?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Control & Monitoring, Customer Excellence",
+   "context": "Senior Associate Control & Monitoring, Customer Excellence - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004825202/Senior-Associate-Control-Monitoring-Customer-Excellence?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Associate NBBL Operations",
+   "context": "Associate NBBL Operations - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001459455/Associate-NBBL-Operations?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Infra & Networking",
+   "context": "Senior Associate Infra & Networking - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000004111103/Senior-Associate-Infra-Networking?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Associate Data Science",
+   "context": "Associate Data Science - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001652226/Associate-Data-Science?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate Office IT",
+   "context": "Senior Associate Office IT - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000003269158/Senior-Associate-Office-IT?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Application Development - CTS Production Engineering",
+   "context": "Application Development - CTS Production Engineering - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000002870481/Application-Development---CTS-Production-Engineering?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate DBA",
+   "context": "Senior Associate DBA - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000002634642/Senior-Associate-DBA?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Senior Associate Database",
+   "context": "Senior Associate Database - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000002632451/Senior-Associate-Database?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Associate Office IT",
+   "context": "Associate Office IT - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001400075/Associate-Office-IT?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Office IT Infra (Tech) Engineering Delivery",
+   "context": "Office IT Infra (Tech) Engineering Delivery - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000002559756/Office-IT-Infra-Tech-Engineering-Delivery?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate ART Engineer",
+   "context": "Senior Associate ART Engineer - Hyderabad, Telangana | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001306100/Senior-Associate-ART-Engineer?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Senior Associate IT Procurement",
+   "context": "Senior Associate IT Procurement - Mumbai, Maharashtra | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000002150391/Senior-Associate-IT-Procurement?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Mumbai"
+   ]
+  },
+  {
+   "title": "Senior Associate Business Analyst, Distributed Systems",
+   "context": "Senior Associate Business Analyst, Distributed Systems - Chennai, Tamil Nadu | Full Time",
+   "url": "https://careers.npci.org.in/jobs/Careers/190737000001292445/Senior-Associate-Business-Analyst-Distributed-Systems?source=CareerSite",
+   "source": "NPCI careers",
+   "category": "tech",
+   "first_seen": "2026-12-31",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Chennai"
+   ]
+  },
+  {
+   "title": "Lead Financial Services",
+   "context": "Lead Financial Services | Mumbai | Division: Relationship Management & Key Initiatives Place of posting: Mumbai Experience: 5 -8years of work experience Qualification: Graduation (preferably BE/B.Tech + Post Graduation (MBA Preferred) Key responsibilities: \\u2022 Relationship Management : Actively manage relationships with Large Corp",
    "url": "https://careers.npci.org.in/jobs/Careers",
    "source": "NPCI careers",
    "category": "tech",
@@ -1383,47 +1979,8 @@
    ]
   },
   {
-   "title": "Senior Associate - RuPay Core",
-   "context": "Senior Associate - RuPay Core | Mumbai | Job Title: RuPay Core (Cards) \\u2013 Platform and solution owner Department: RuPay Product Location: Mumbai Qualifications & Experience Bachelor\\u2019s degree in engineering / computer science / information technology / Electronics, or related technical fields. Candidates with postgraduate programs ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
    "title": "Deputy Incharge IT Procurement",
    "context": "Deputy Incharge IT Procurement | Mumbai | Strategizing IT Procurement Operations (30%) Formulate and institutionalize a partner engagement framework in compliance with the IT Procurement Policy. Design and implement the annual procurement plan aligned with the approved business plan. Develop and manage the annual procurement calendar, ensur",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Business Development",
-   "context": "Senior Associate Business Development | Mumbai | About NBBL- NPCI Bharat BillPay Limited (NBBL) is a wholly owned subsidiary of the National Payments Corporation of India (NPCI), established to operate and manage the Bharat BillPay ecosystem. NBBL plays a pivotal role in India\\u2019s digital payments landscape by offering a unified, interoperable ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Devops & Cloud Infrastructure Engineer",
-   "context": "Devops & Cloud Infrastructure Engineer | Mumbai | ",
    "url": "https://careers.npci.org.in/jobs/Careers",
    "source": "NPCI careers",
    "category": "tech",
@@ -1445,19 +2002,6 @@
    "exam": false,
    "regions": [
     "Hyderabad"
-   ]
-  },
-  {
-   "title": "Associate IMPS, AEPS and NETC Design and Development",
-   "context": "Associate IMPS, AEPS and NETC Design and Development | Chennai | The Opportunity We\\u2019re looking for a skilled Java Full Stack Developer to join our team and take ownership of building scalable, high-performance applications. You\\u2019ll work across the stack\\u2014from designing robust REST APIs to crafting responsive front-end interfaces. This is a critical r",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-29",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
    ]
   },
   {
@@ -1487,99 +2031,8 @@
    ]
   },
   {
-   "title": "Senior Associate Marketing",
-   "context": "Senior Associate Marketing | Mumbai | A. The opportunity - NBBL is looking for a creative and execution-oriented social media professional to own the end-to-end management of NBBL\\u2019s social media presence. The role requires driving content strategy, agency management, community engagement, innovation and platform growth while delive",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Onboarding",
-   "context": "Senior Associate Onboarding | Chennai | Position /Job Title - Senior Associate \\u2013 Onboarding Place of posting - Chennai Year of exp - 2+ years Education - BE/BTech Job Purpose: To deliver a seamless and compliant onboarding experience by coordinating technical and compliance documentation, and readiness activities in line with Quality",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
-   ]
-  },
-  {
-   "title": "Senior Associate Control & Monitoring",
-   "context": "Senior Associate Control & Monitoring | Mumbai | \\u2022 Job Title: Senior Associate \\u2013 Control & Monitoring, Customer Excellence \\u2022 Division: Customer Excellence \\u2022 Years of Experience : 2-4 years \\u2022 Education : Full time Engineering Graduate / Postgraduate/ in any stream from a Tier-1 College/ University in India. \\u2022 Location ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Application Development, NBBL",
-   "context": "Senior Associate Application Development, NBBL | Chennai | Software Engineer (Java 21, Spring Boot, Kafka, PostgreSQL) Experience: 3-5 Years Employment Type: Full-Time Role Overview We are seeking a highly motivated and talented Software Engineer with 3-5 years of experience in backend application development using Java and modern enterprise technologies. T",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
-   ]
-  },
-  {
-   "title": "Senior Associate NFS",
-   "context": "Senior Associate NFS | Mumbai | \\u2022 Manage NFS product requirements from planning, approval and solution design through testing and rollout. \\u2022 Prepare business requirements, process notes, product documents, implementation plans and management updates. \\u2022 Coordinate onboarding, certification, user acceptance testing an",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
    "title": "Relationship Management",
    "context": "Relationship Management | Mumbai | Role Overview The Relationship Manager will be responsible for managing and growing strategic partnerships with issuing and acquiring banks to drive adoption and growth of NPCI\\u2019s Digital payment products UPI, IMPS, AEPS, NFS, Card Acquiring, Debit card & RuPay Credit Card. The role requires str",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Data Engineer (Real-time Streaming)",
-   "context": "Data Engineer (Real-time Streaming) | Hyderabad | The Opportunity To design and implement real-time data streaming pipelines ensuring 24\u00d77 availability of high-volume transactional data. Your role includes building fault-tolerant, scalable systems using modern big data technologies, integrating data from multiple sources into data lakes/lakehouses,",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Senior Associate Business Analytics",
-   "context": "Senior Associate Business Analytics | Mumbai | The Manager/Senior Manager \\u2013 Product Analytics role is responsible for providing data-driven insights and decision support to the Product, Growth, and Commercial teams managing NPCI\\u2019s flagship payment products, including RuPay, UPI, Acceptance, and NETC. The position focuses on transformin",
    "url": "https://careers.npci.org.in/jobs/Careers",
    "source": "NPCI careers",
    "category": "tech",
@@ -1604,73 +2057,8 @@
    ]
   },
   {
-   "title": "Senior Data Scientist",
-   "context": "Senior Data Scientist | Hyderabad | The Opportunity You will be part of NPCI's Market Innovation & AI Engineering team, driving the development of next-generation Machine Learning and Deep Learning systems powering India's largest digital payments ecosystem. This role focuses on solving large-scale real-world problems using advanced M",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Senior Associate Acquiring",
-   "context": "Senior Associate Acquiring | Mumbai | Key Responsibilities Drive end-to-end rollout of NPCI products, features and ecosystem initiatives across banks, Payment Aggregators (PAs), TPAPs, issuers, acquirers and other relevant ecosystem partners. Work closely with Product teams and ecosystem partners to understand product requirements and t",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Associate FRM Operations",
-   "context": "Associate FRM Operations | Mumbai | Prepare and maintain daily, weekly, and monthly fraud monitoring dashboards and reports. Support assessment of financial and non-financial datasets related to fraud incidents and reported modus operandi. Create visualizations and analytical reports to present fraud findings to internal stakeholders.",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate State Government Relationship - North",
-   "context": "Senior Associate State Government Relationship - North | Delhi | Job details \u00b7 Job Role: Senior Associate State Government Relationship - North \u00b7 Division: Government Relationships \u00b7 Years of Experience : 2-5 years of experience in Business Development, Relationship Management, Government Business, Banking, BFSI, Fintech, Payments, or Credit Operations. \u00b7 Educati",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "NCR"
-   ]
-  },
-  {
    "title": "Lead Application Development",
    "context": "Lead Application Development | Mumbai | Job Description \\u2013 Software Engineer / Senior Software Engineer (Java, Product Engineering & Production Support) We are seeking a highly motivated and technically proficient Software Engineer/Senior Software Engineer to join our Product Engineering team. The ideal candidate will have strong hand",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Software Development Engineer",
-   "context": "Senior Associate Software Development Engineer | Mumbai | BACKEND ENGINEER Application Development and Testing Platform Features for the BHIM (Bharat Interface for Money) product at NPCI, this role will play a crucial role in the development and testing of the platform features. This role will be responsible for overseeing the design, development, implemen",
    "url": "https://careers.npci.org.in/jobs/Careers",
    "source": "NPCI careers",
    "category": "tech",
@@ -1695,227 +2083,6 @@
    ]
   },
   {
-   "title": "Senior Associate Application Development",
-   "context": "Senior Associate Application Development | Hyderabad | Experience in enterprise software environment using java & J2EE technologies \uf0b7 Having sufficient design experience in a complex enterprise software environment. \uf0b7 Strong foundation in computer science fundamentals: data structures, algorithms, and coding \uf0b7 Hands on experience in developing code usin",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Senior Associate Monitoring & Control (Onboarding)",
-   "context": "Senior Associate Monitoring & Control (Onboarding) | Hyderabad | Position / Job Title - Senior Associate \\u2013 Certification Run tech Place of Posting - Hyderabad (Preferred) Educational Qualification -B.E /B.Tech / M.Tech Experience - 2- 5 Years Job Purpose Manage and support Certification Systems to ensure high availability, stability, and operational readines",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Senior Associate Relationship Management",
-   "context": "Senior Associate Relationship Management | Delhi | The Relationship Manager will be responsible for managing and growing strategic partnerships with issuing and acquiring banks to drive adoption and growth of NPCI\\u2019s Digital payment products and RuPay Credit Card. The role requires strong stakeholder management, deep domain expertise in credit c",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "NCR"
-   ]
-  },
-  {
-   "title": "Senior Associate Customer Success",
-   "context": "Senior Associate Customer Success | Mumbai | Key Responsibilities A) Operational Excellence & Bank Engagement Monitor and address day-to-day operational issues between internal teams and member banks; act as the SPOC for operational queries and escalations. Drive performance improvement initiatives for major banks through Root Cause Analysis (",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Lead Application Developer",
-   "context": "Senior Lead Application Developer | Hyderabad | Key Responsibilities 1) SDK Architecture, Design, and Development \\u2022 Lead the end-to-end design and development of Android SDKs, reusable libraries, APIs, and framework components for payment, authentication, device interaction, and mobile service enablement. \\u2022 Define clean, modular, scalab",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Associate SRM Operations",
-   "context": "Associate SRM Operations | Mumbai | Job Description: Settlement Risk Management Position: Associate level Number of Positions: 01 Location: Mumbai Qualification: Graduate or MBA, preferably in Finance, Risk Management, Banking, Economics, or Data Analytics Experience: 3 to 6 years Role Summary The role is responsible for identifying, ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Agentic AI Data Scientist",
-   "context": "Agentic AI Data Scientist | Mumbai | Role Overview You will be part of NPCI\\u2019s Market Innovation team, working at the intersection of advanced machine learning, deep learning, graph AI, and Generative AI to build next-generation intelligent systems for India\\u2019s digital payments ecosystem. This role focuses on solving India-scal",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Client Implementation & Readiness",
-   "context": "Senior Associate Client Implementation & Readiness | Mumbai | 1. Be able to independently handle technical assignments, especially around UPI/Cards design and implementation. 2. Have a solid understanding of various infrastructure setups (on prem, cloud based hosting, hybrid models, etc.). 3. Possess strong knowledge of application and infrastructure security ",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Onboarding (Cards)",
-   "context": "Senior Associate Onboarding (Cards) | Chennai | Senior Associate in the Certification Team (Cards) at NPCI will be responsible for ensuring the compliance, testing, and certification of RuPay cards, 3DS and tokenisation solutions as per NPCI standards. Expected to work closely with issuers, acquirers, and application service providers to troubles",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
-   ]
-  },
-  {
-   "title": "Senior Associate Tech & Project Relationship Management",
-   "context": "Senior Associate Tech & Project Relationship Management | Mumbai | Role Overview The Tech Relationship Manager (TRM) is responsible for end\\u2011to\\u2011end technical delivery, production stability, and performance management of NPCI payment products across assigned banking partners. The role blends technology, operations, business analysis, project management, and",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate",
-   "context": "Senior Associate | Chennai | The opportunity Senior Associate in the Certification Team (Non-Cards) at NPCI will be responsible for ensuring the compliance, app-testing, and certification of UPI, IMPS, AePS, IMPS, NeTC products as per NPCI standards. Expected to work closely with Payers, Payee, TPAP and third-party vendors to t",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
-   ]
-  },
-  {
-   "title": "Senior Associate Data Science",
-   "context": "Senior Associate Data Science | Hyderabad | Role Overview You will be part of NPCI\\u2019s Market Innovation team, working at the intersection of advanced machine learning, deep learning, graph AI, and Generative AI to build next-generation intelligent systems for India\\u2019s digital payments ecosystem. This role focuses on solving India-scal",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Senior Associate Control & Monitoring, Customer Excellence",
-   "context": "Senior Associate Control & Monitoring, Customer Excellence | Mumbai | Job details \\u2022 Job Title: Senior Associate \\u2013 Control & Monitoring, Customer Excellence \\u2022 Division: Customer Excellence \\u2022 Years of Experience : 2-4 years \\u2022 Education : Full time Engineering Graduate / Postgraduate/ in any stream from a Tier-1 College/ University in India. \\u20",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Associate NBBL Operations",
-   "context": "Associate NBBL Operations | Chennai | A. The opportunity - The incumbent will be responsible for driving critical operational processes within the Bharat Bill Payment System (BBPS) ecosystem, ensuring efficient settlement management, participant onboarding, customer grievance resolution, regulatory compliance, and stakeholder engagement",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
-   ]
-  },
-  {
-   "title": "Senior Associate Infra & Networking",
-   "context": "Senior Associate Infra & Networking | Chennai | We are looking for an experienced L2 Infrastructure Support Engineer to support and maintain enterprise IT infrastructure across server, virtualization, storage, cloud, and networking environments. The role involves incident resolution, system administration, infrastructure monitoring, troubleshooti",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
-   ]
-  },
-  {
-   "title": "Associate Data Science",
-   "context": "Associate Data Science | Hyderabad | Role Overview You will be part of NPCI\\u2019s Market Innovation team, working at the intersection of advanced machine learning, deep learning, graph AI, and Generative AI to build next-generation intelligent systems for India\\u2019s digital payments ecosystem. This role focuses on solving India-scal",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Application Development - CTS Production Engineering",
-   "context": "Application Development - CTS Production Engineering | Mumbai | About the Role : We are seeking a seasoned technology person to spearhead the design, delivery, and continuous enhancement of IMPS/AEPS/NETC/CTS payment system applications at NPCI. This role is responsible for driving mission\\u2011critical, real\\u2011time payment platforms that demand exceptional l",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
    "title": "EFRM Implementation",
    "context": "EFRM Implementation | Mumbai | The Opportunity In this role, you will lead the design and development of enterprise-scale applications within the eFRM ecosystem, driving architecture, scalability, and performance. You will work closely with stakeholders and engineering teams to deliver robust, distributed, and event-driven system",
    "url": "https://careers.npci.org.in/jobs/Careers",
@@ -1926,84 +2093,6 @@
    "exam": false,
    "regions": [
     "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate DBA",
-   "context": "Senior Associate DBA | Chennai | Key responsibilities: 1. Database Administration \\u2014 Install, configure, and maintain database systems (PostgreSQL / Cassandra / ClickHouse) ensuring high performance, scalability, and security. 2. Data Modeling & Design \\u2014 Design efficient schemas, indexing, and partitioning strategies for h",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
-   ]
-  },
-  {
-   "title": "Senior Associate Database",
-   "context": "Senior Associate Database | Hyderabad | Key responsibilities: 1. Database Administration \\u2014 Install, configure, and maintain database systems (PostgreSQL / Cassandra / ClickHouse) ensuring high performance, scalability, and security. 2. Data Modeling & Design \\u2014 Design efficient schemas, indexing, and partitioning strategies for h",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Senior Associate IMPS, AEPS and NETC Design and Development",
-   "context": "Senior Associate IMPS, AEPS and NETC Design and Development | Chennai | The Opportunity We\\u2019re looking for a skilled Java Full Stack Developer to join our team and take ownership of building scalable, high-performance applications. You\\u2019ll work across the stack\\u2014from designing robust REST APIs to crafting responsive front-end interfaces. This is a critical r",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
-   ]
-  },
-  {
-   "title": "Senior Associate ART Engineer",
-   "context": "Senior Associate ART Engineer | Hyderabad | The opportunity NPCI is looking for a highly skilled DevOps Engineer specializing in automation, Kubernetes, and system reliability engineering, with a strong focus on AI-driven testing and resilience engineering. In this role, you will architect and execute automated reliability testing frameworks,",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Senior Associate IT Procurement",
-   "context": "Senior Associate IT Procurement | Mumbai | The Opportunity: Position Title: Senior Associate IT Procurement Year of experience: 2 to 6 years Job Location: Mumbai Qualifications: BE/BTech/BSc IT/MCA or MBA Functional Skills Strong sourcing and procurement expertise Sound knowledge of GST Market intelligence (vendors, pricing, industry trends)",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Mumbai"
-   ]
-  },
-  {
-   "title": "Senior Associate Business Analyst, Distributed Systems",
-   "context": "Senior Associate Business Analyst, Distributed Systems | Chennai | Key Responsibilities Requirements Gathering: Translating business requirements into detailed functional specs for smart contracts and blockchain applications. Use Case Identification: Evaluating, identifying, and proposing blockchain use cases, such as in DeFi, NFTs, or L2/ZK rollups. Documentation:",
-   "url": "https://careers.npci.org.in/jobs/Careers",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Chennai"
    ]
   },
   {
@@ -2038,19 +2127,6 @@
    "closing": null,
    "exam": false,
    "regions": []
-  },
-  {
-   "title": "30/12/2026 Cloud cum DevOps Engineer Delhi, Noida",
-   "context": "30/12/2026 Cloud cum DevOps Engineer Delhi, Noida",
-   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advertisement-Vande-Mataram-DevOps-2.pdf",
-   "source": "NeGD careers",
-   "category": "tech",
-   "first_seen": "2026-12-29",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "NCR"
-   ]
   },
   {
    "title": "31/12/2026 Sr. Cyber Security Manager Delhi, Noida",

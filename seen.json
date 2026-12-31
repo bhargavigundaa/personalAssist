@@ -169,6 +169,18 @@
   "tier": "main",
   "url": "https://www.ucobank.com/documents/d/guest/advertisement-generalist-specialist-13-01-2026"
  },
+ "07aa17d69f504bbae2383e32608831d87867b3fd": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Product Management Acceptance",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000009118242/Senior-Associate-Product-Management-Acceptance?source=CareerSite"
+ },
  "081f52587a076bb3c0693a6af0abb9708bfda7e5": {
   "baseline": false,
   "category": "bank",
@@ -204,6 +216,18 @@
   "text": "Assessment Centres",
   "tier": "listed",
   "url": "https://www.ibps.in/index.php/services"
+ },
+ "091b473edf1d4483abf5992df12a9f51b104df1a": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Onboarding",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001338125/Senior-Associate-Onboarding?source=CareerSite"
  },
  "092782aa9877a70c1399b4baaebf15922a83951d": {
   "baseline": false,
@@ -328,6 +352,18 @@
   "tier": "main",
   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Technical-Solution-Managers-Data-Engineer-December.pdf"
  },
+ "0da2b99b1b25faaa1efda15de79d8f630e7f2918": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Tech & Project Relationship Management",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004371599/Senior-Associate-Tech-Project-Relationship-Management?source=CareerSite"
+ },
  "0ee5e2240e127e59bf10604fd23980fcd37d40c3": {
   "baseline": false,
   "category": "bank",
@@ -378,6 +414,18 @@
   "tier": "main",
   "url": "https://www.pnbindia.in/FINTECH.html"
  },
+ "0f6a33196698ecca30b621cb6b66120223dae1ea": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate FinTech Solutions",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000008432634/Associate-FinTech-Solutions?source=CareerSite"
+ },
  "0f6dac11eb51e108085bf32b81af2539e3cde183": {
   "baseline": false,
   "category": "tech",
@@ -413,6 +461,18 @@
   "text": "Associate NBBL Operations",
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers"
+ },
+ "0fef181f9e866de9831438be5fe4951eacabe3b6": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Fintech Solutions",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000008435646/Senior-Associate-Fintech-Solutions?source=CareerSite"
  },
  "10a3ed3580ace515ef520497855a04bc0709ff3e": {
   "baseline": false,
@@ -736,6 +796,24 @@
   "tier": "listed",
   "url": "https://www.upsc.gov.in/archived-advertisements/"
  },
+ "1dc39336dbd07cb0b2601caaec31627caaedf2ca": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Analyst",
+   "Senior"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Senior Associate Business Analyst, Distributed Systems",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001292445/Senior-Associate-Business-Analyst-Distributed-Systems?source=CareerSite"
+ },
  "1dd6c63e3a4c3b64744325a17afd2c54423430d2": {
   "baseline": false,
   "category": "bank",
@@ -796,6 +874,24 @@
   "text": "DOWNLOAD OLD ADVERTISEMENT( English / Hindi )",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/52947104/SBI+-+CRPD-SCO-2025-26_05+-+Hindi.pdf/8cef0241-b29e-d982-948b-e979938d9852?t=1753862334576"
+ },
+ "206a928a6a34e3cc95b04eb09ea396f7ed4c6871": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "IT",
+   "Senior"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Senior Associate Office IT",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000003269158/Senior-Associate-Office-IT?source=CareerSite"
  },
  "21206f3d7dc737b0188e7ad973e5f4b0b3298d4e": {
   "baseline": false,
@@ -893,6 +989,18 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/01122026_SCO_30_INT_SCH_GM+AI.pdf/49cbfade-c58e-82bf-ada9-9ed6a7ff3675?t=1796104653682"
  },
+ "27c22861a193912d1ea264b1566de678ef482ccc": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Tech Relationship Management",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000007661265/Senior-Associate-Tech-Relationship-Management?source=CareerSite"
+ },
  "27e678092a98cf398e76416844231e9f145f6cd1": {
   "baseline": true,
   "category": "bank",
@@ -916,6 +1024,24 @@
   "text": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
   "tier": "listed",
   "url": "https://ibpsreg.ibps.in/nseclnove26/"
+ },
+ "29488e8617dd11c5e9cdd62533fc6b32369d6aab": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Data Engineer",
+   "Engineer"
+  ],
+  "score": 1,
+  "source": "NPCI careers",
+  "text": "Data Engineer (Real-time Streaming)",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001827841/Data-Engineer-Real-time-Streaming-?source=CareerSite"
  },
  "295cf366df0d14876eb6f8f5801d0e5b34368881": {
   "baseline": false,
@@ -965,6 +1091,24 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/04112026_SCO_15_INT_SCH.pdf/ed29cb0e-85af-6515-6863-5572fb030080?t=1793776587824"
  },
+ "2ac61f0f2f2c627c1eefd6a8cbb99de1fc5a469c": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "AI",
+   "Engineer"
+  ],
+  "score": 1,
+  "source": "NPCI careers",
+  "text": "AI Engineer",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001343171/AI-Engineer?source=CareerSite"
+ },
  "2b45a1845eb2406685cc51beba45d945c363088b": {
   "baseline": true,
   "category": "tech",
@@ -1000,6 +1144,30 @@
   "text": "Hindi/ (490 KB)",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/52947104/22012026_SBI+-+CRPD-SCO-2025-26_22+-+Hindi.pdf/90e0c06b-74c0-5b65-6967-bcb05e6e27a4?t=1769074511491"
+ },
+ "2c77057972a054f1bc15495115a9279aa9c06273": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate FRM Operations",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000006824536/Associate-FRM-Operations?source=CareerSite"
+ },
+ "2ca73f3c0e4cc72a9a01c170b50102a9ba896e2e": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Client Implementation & Readiness",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000005605455/Senior-Associate-Client-Implementation-Readiness?source=CareerSite"
  },
  "2cff7b351a4b35cb26ecd7aa7ad51106ab8b1b7e": {
   "baseline": true,
@@ -1151,6 +1319,25 @@
   "text": "Tentative Schedule",
   "tier": "listed",
   "url": "https://rac.gov.in/download/advt_156_calendar02.pdf"
+ },
+ "32aebaf0c9a7a8bf9df1150a9abef8f16f47be18": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "AI",
+   "Data Scientist",
+   "Scientist"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Agentic AI Data Scientist",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001300344/Agentic-AI-Data-Scientist?source=CareerSite"
  },
  "32e041f619f99ff2c5aa10b49218dd7a7e84599d": {
   "baseline": true,
@@ -1428,6 +1615,18 @@
   "tier": "main",
   "url": "https://www.liferay.com/"
  },
+ "3ca30e98e12bca00a73b6a04fe7f6b4a33cd682b": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Control & Monitoring, Customer Excellence",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004825202/Senior-Associate-Control-Monitoring-Customer-Excellence?source=CareerSite"
+ },
  "3ca63868e505bc129ebec0c54a4971ff917e84d3": {
   "baseline": false,
   "category": "bank",
@@ -1506,6 +1705,30 @@
   "tier": "listed",
   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL0RZLUUtTy1OT1RJRk4yMDI2MjAyNjA2MDUxODQ1NTkucGRmr95v17a0y2d8i13v"
  },
+ "415194debf7119037c0b83fac99c976ffc9d5551": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate IMPS, AEPS and NETC Design and Development",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000003277925/Senior-Associate-IMPS-AEPS-and-NETC-Design-and-Development?source=CareerSite"
+ },
+ "41d264cc23bbadde2ace5b9a785cbdec492df0d6": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate SRM Operations",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000005602252/Associate-SRM-Operations?source=CareerSite"
+ },
  "41e51f8e3097843a6fcd2de20fd74ee08bfff666": {
   "baseline": false,
   "category": "tech",
@@ -1549,6 +1772,18 @@
   "text": "Contact details of Group Chief Compliance Officer",
   "tier": "listed",
   "url": "https://www.pnbindia.in/downloadprocess.aspx?fid=aQir1pLPoUMEJ+fl4bfTfA=="
+ },
+ "436ef2cca53b2e1c567b0f17088a30e392b386bc": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Database",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000002632451/Senior-Associate-Database?source=CareerSite"
  },
  "4388eb4d1c1bbafe8321da4aacc1ad57a95ae34a": {
   "baseline": true,
@@ -1646,6 +1881,30 @@
   "tier": "listed",
   "url": "https://banksboardbureau.org.in/leadership-development"
  },
+ "45a751cc618f2be5fd735c49314cd2728da41f0a": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001912473/Senior-Associate?source=CareerSite"
+ },
+ "462be47cc133d168f871915daf0e7b009a952930": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate Office IT",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001400075/Associate-Office-IT?source=CareerSite"
+ },
  "479e2d37dd10f940a2f8862f76dc8143c26e8797": {
   "baseline": true,
   "category": "tech",
@@ -1735,6 +1994,18 @@
   "text": "Chief Vigilance Officer (CVO)",
   "tier": "listed",
   "url": "https://www.stpi.in/en/cvo"
+ },
+ "4980eddfeb9b8a759056c4dd3265045ef1dfa563": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate NBBL Operations",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001459455/Associate-NBBL-Operations?source=CareerSite"
  },
  "49aa4d415b9e0026496cd62a504dd7391e690970": {
   "baseline": true,
@@ -1972,6 +2243,23 @@
   "tier": "listed",
   "url": "https://rac.gov.in/download/advt_152_payEquiMatrix_v01.pdf"
  },
+ "5196cd4c7e5e2359b64d5db221c60b29f2f950dc": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Director"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "EA to Executive Director -Growth",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004790089/EA-to-Executive-Director--Growth?source=CareerSite"
+ },
  "51a3c78f94f476d0a198cfd64b0d2b477d79d23e": {
   "baseline": true,
   "category": "bank",
@@ -2043,6 +2331,18 @@
   "text": "Advertisement",
   "tier": "listed",
   "url": "https://www.ecil.co.in/jobs/Advt_12_2026.pdf"
+ },
+ "54f9c4d693b9aadcbe1d3319f81c362011004889": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Onboarding (Cards)",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004788080/Senior-Associate-Onboarding-Cards-?source=CareerSite"
  },
  "5528003353cf2c767c017be814b2b898673a2732": {
   "baseline": true,
@@ -2488,6 +2788,18 @@
   "tier": "main",
   "url": "https://www.planetecomsolutions.com/"
  },
+ "6644937ee8853f513ade9b675f4de25ca7d93f9b": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate DBA",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000002634642/Senior-Associate-DBA?source=CareerSite"
+ },
  "66b3c22fe73cad7becfd9c853c4dc83e2e3e7052": {
   "baseline": true,
   "category": "teaching",
@@ -2549,6 +2861,18 @@
   "text": "Canara Bank Investor/Analyst Interaction Calendar",
   "tier": "listed",
   "url": "https://www.canarabank.bank.in/pages/canara-bank-investor/analyst-interaction-calendar"
+ },
+ "69fb593d5e84295579c3a3bb1ab2e05afe3ca876": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Data Science",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004846433/Senior-Associate-Data-Science?source=CareerSite"
  },
  "6a01218dd8f90ae48fd5c7fa6f55bf535a4a618c": {
   "baseline": false,
@@ -2754,6 +3078,18 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/18082026_SBI+-+CRPD-SCO-2026-27_12+-+Hindi.pdf/4d341c72-29d3-bb72-840d-8941ce726706?t=1787038348981"
  },
+ "6e2773c8e41a18fa9c4df99dc0ef7358402a5feb": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Application Development",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000006363384/Senior-Associate-Application-Development?source=CareerSite"
+ },
  "6e40aa9b99fc8d17734c483e031593b554378a4e": {
   "baseline": false,
   "category": "bank",
@@ -2890,6 +3226,18 @@
   "tier": "main",
   "url": "https://careers.npci.org.in/jobs/Careers"
  },
+ "71d7d2e180e4a2a2a1021d5147fa13b5cad2b91a": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Lead - Acceptance Product Manager",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000007973932/Lead---Acceptance-Product-Manager?source=CareerSite"
+ },
  "72260476eaf87948a3d5e9c7e913acade20fe096": {
   "baseline": false,
   "category": "bank",
@@ -2944,6 +3292,18 @@
   "text": "Engagement of Information Technology Advisor (IT Advisor) on Contractual Basis Advertisement No. HO/HRM/RECR/2025-26/COM-05 CLICK HERE TO APPLY ONLINE",
   "tier": "listed",
   "url": "https://www.ucobank.com/english/job-opportunities.aspx"
+ },
+ "75467c28206cd710504e15eabe33b30edc174d73": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Customer Success",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000005756962/Senior-Associate-Customer-Success?source=CareerSite"
  },
  "7558c773d1498fe77b07da183218ec59eb00edbb": {
   "baseline": false,
@@ -3093,6 +3453,24 @@
   "tier": "listed",
   "url": "https://rac.gov.in/download/payEquivalenceCriteria_advt154.pdf"
  },
+ "7ad93b940824c00da3b55fedc05f05589aaed323": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "IT",
+   "Senior"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Senior Associate IT Procurement",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000002150391/Senior-Associate-IT-Procurement?source=CareerSite"
+ },
  "7b3887641bcefe6393a55102a97ca458837f9209": {
   "baseline": false,
   "category": "bank",
@@ -3140,6 +3518,24 @@
   "text": "Call for Applications for Chief Technology Officer",
   "tier": "listed",
   "url": "https://www.idrbt.ac.in/wp-content/uploads/2026/12/CTO-Dec2026.pdf"
+ },
+ "7c4ce8c0afffb2cee40ee4e8e75981ee89db3870": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Engineer",
+   "Lead"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Lead Engineering Delivery, EFRM",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000008109635/Lead-Engineering-Delivery-EFRM?source=CareerSite"
  },
  "7c5f4a5c25d9ae0ee9eacbb19dc7fb64cc7abbf3": {
   "baseline": false,
@@ -3510,6 +3906,18 @@
   "tier": "main",
   "url": "https://www.ibps.in/index.php/specialist-officers/"
  },
+ "8d94765d4186c3f62bd7b14bade54953e3bb7d1c": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Monitoring & Control (Onboarding)",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000005977068/Senior-Associate-Monitoring-Control-Onboarding-?source=CareerSite"
+ },
  "8de4b9405d842e833f83d8708819e0059204f645": {
   "baseline": true,
   "category": "tech",
@@ -3601,6 +4009,30 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/52947104/SBI+-+CRPD-SCO-2025-26_05_REVISED+-+Hindi.pdf/8ce0e151-2be4-e7e3-ee21-b34967d5f209?t=1758542421880"
  },
+ "923a649215ca8712d4ce2514967e81fb5644e815": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Relationship Management",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000002239895/Senior-Associate-Relationship-Management?source=CareerSite"
+ },
+ "92f0b54515bb0eaf2a9fb72b573f7309a44c4369": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Marketing",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004631251/Senior-Associate-Marketing?source=CareerSite"
+ },
  "9301789c7b99c32d0c90265dd706be57276bc49f": {
   "baseline": false,
   "category": "tech",
@@ -3624,6 +4056,24 @@
   "text": "17 Nov 2026 Vacancy for the position of CMD in AICIL",
   "tier": "listed",
   "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-for-CMD-AICIL-1.pdf"
+ },
+ "93e801f66020e85a542304fe024e96fdaff78703": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Developer",
+   "Senior"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Senior Associate Java Developer",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000006881731/Senior-Associate-Java-Developer?source=CareerSite"
  },
  "94398f57a79d7cc94790fd487750bd3ec80c2185": {
   "baseline": false,
@@ -3660,6 +4110,18 @@
   "text": "Programmes Recruitment Assessment Selection for PG LDCE",
   "tier": "listed",
   "url": "https://rac.gov.in/content.php?lang=en&id=17"
+ },
+ "95982558ce44d15bb4bedd0c6409c190c62f6597": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Business Operations",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004302697/Senior-Associate-Business-Operations?source=CareerSite"
  },
  "95e403288faa4ab444edf75617a42b818b4c4370": {
   "baseline": false,
@@ -3794,6 +4256,25 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/26122026_CTC+Negotiation+Form.pdf/eea91f4b-a860-f4e2-c168-505116eebae3?t=1797933954383"
  },
+ "9856a30886f99bfcc71e24afd46748e4ec0a64ed": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Data Scientist",
+   "Scientist",
+   "Senior"
+  ],
+  "score": 3,
+  "source": "NPCI careers",
+  "text": "Senior Data Scientist",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004851173/Senior-Data-Scientist?source=CareerSite"
+ },
  "98633088a6760dbd93a76b7763c4d6109482d812": {
   "baseline": false,
   "category": "bank",
@@ -3848,6 +4329,18 @@
   "text": "English (930 KB)",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/52947104/20012026_Final_ADV_CRPD_SCO_2025-26_22.pdf/8a966148-5ba7-8cbd-4eec-776c1a2ccc33?t=1768902276361"
+ },
+ "9afa65e1f4c01bba176ed35770bf10bece250e7c": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Office IT Infra (Tech) Engineering Delivery",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000002559756/Office-IT-Infra-Tech-Engineering-Delivery?source=CareerSite"
  },
  "9b14598fb422c4c4b0f2335c68b97f93e2c45633": {
   "baseline": true,
@@ -4062,6 +4555,25 @@
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers"
  },
+ "a1e2698cfcc2cedc135033500dce4ab902ee3840": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Engineer",
+   "Senior",
+   "Software"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Senior Associate Software Development Engineer",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004123475/Senior-Associate-Software-Development-Engineer?source=CareerSite"
+ },
  "a2097daf2e3d26be9cad29f6d2b43b8c5f0be097": {
   "baseline": true,
   "category": "bank",
@@ -4174,6 +4686,25 @@
   "text": "Senior Associate - RuPay Core",
   "tier": "main",
   "url": "https://careers.npci.org.in/jobs/Careers"
+ },
+ "a5d2d953aa44fd2dc3c70519d5669db7ac911330": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Developer",
+   "Lead",
+   "Senior"
+  ],
+  "score": 4,
+  "source": "NPCI careers",
+  "text": "Senior Lead Application Developer",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000005860294/Senior-Lead-Application-Developer?source=CareerSite"
  },
  "a5d598db9add4784b95f222ecfe5900c2d26cff4": {
   "baseline": false,
@@ -4291,6 +4822,25 @@
   "tier": "listed",
   "url": "https://rac.gov.in/download/advt_157_brief.pdf"
  },
+ "aa9a7a7cb69a9a0b42cefeb282b5df672f90a9f1": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Cloud",
+   "Devops",
+   "Engineer"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Devops & Cloud Infrastructure Engineer",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000008456829/Devops-Cloud-Infrastructure-Engineer?source=CareerSite"
+ },
  "aac2653120255c5c1c5e58f73f051cf300d607ba": {
   "baseline": false,
   "category": "bank",
@@ -4333,6 +4883,18 @@
   "text": "Senior Data Scientist",
   "tier": "main",
   "url": "https://careers.npci.org.in/jobs/Careers"
+ },
+ "ab94596a3ef48a1869bde78fc457908cfc8147d6": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Product Design (NIPL)",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000002985188/Senior-Associate-Product-Design-NIPL-?source=CareerSite"
  },
  "abdd9104c28a47b34d9c4ebbd0458247b139f4d5": {
   "baseline": false,
@@ -4411,6 +4973,18 @@
   "text": "Engagement of Graduate Engineer Apprentice (GEA) / Technician (Diploma) Apprentices (TA) for 2026-27 Advertisement (pdf / 586.51 KiB)",
   "tier": "listed",
   "url": "https://www.ecil.co.in/jobs/Advt_12_2026.pdf"
+ },
+ "ae05a98e960e1dfc59ef85398e86cd2b11a5ad93": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Relationship Management (BIU)",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000006217861/Senior-Associate-Relationship-Management-BIU-?source=CareerSite"
  },
  "ae570a851e7d52b14fce10eda9aafeb248aeaa5e": {
   "baseline": true,
@@ -4501,6 +5075,18 @@
   "text": "Apprenticeship Opportunities",
   "tier": "listed",
   "url": "https://www.ecil.co.in/apprenticeship"
+ },
+ "b1bb1cf58453b8cb1e6db329edf0f488714690e0": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate NFS",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000007989409/Senior-Associate-NFS?source=CareerSite"
  },
  "b1dc9bc9c77d966f96b85721dd1d283f34ff5bf8": {
   "baseline": false,
@@ -4598,6 +5184,18 @@
   "tier": "listed",
   "url": "https://rac.gov.in/download/advt_156_v3.pdf"
  },
+ "b4447e01c3b3fe8a42cb632c1aec3bfb58a5b421": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate - Identity and Access Management",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004885408/Senior-Associate---Identity-and-Access-Management?source=CareerSite"
+ },
  "b462fb6684918f334163343116ea27c0a34a7e5a": {
   "baseline": false,
   "category": "tech",
@@ -4609,6 +5207,18 @@
   "text": "Know your ministers",
   "tier": "listed",
   "url": "https://www.stpi.in/en/main-know-your-minister"
+ },
+ "b554ce1977cbb14bd7b187fdce56a702de1149a2": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "Bank of Baroda",
+  "text": "RECRUITMENT OF EXPERIENCED PROFESSIONALS ON FIXED TERM ENGAGEMENT (CONTRACTUAL) BASIS IN BANK OF BARODA BOB/HRM/REC/ADVT/2026/25",
+  "tier": "listed",
+  "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-experienced-professionals-on-fixed-term-engagement-contractual-basis-14-01"
  },
  "b71adcdcb7ab550ffaaa5e4a7ecfada5bbeff615": {
   "baseline": false,
@@ -4713,6 +5323,18 @@
   "tier": "listed",
   "url": "https://www.ecil.co.in/jobs/Advt_13_2026.pdf"
  },
+ "bb5dfe1d2bf1fec00cfc8eb2eb6e661bd4a965d0": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Business Analytics",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000007210200/Senior-Associate-Business-Analytics?source=CareerSite"
+ },
  "bc2a0b7509a89f2be08a31b493826502b27fc721": {
   "baseline": false,
   "category": "bank",
@@ -4736,6 +5358,30 @@
   "text": "DOWNLOAD ADVERTISEMENT( HINDI (645 KB) / English) (959 KB) (NEW)",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/21082026_JA+2026+-+Detailed+Ad+-+Hindi.pdf/935be45b-8796-77d0-0701-eecc6ba02abe?t=1787300674572"
+ },
+ "bdb4a536bb64917b29e1a00e7e6193bdc1b4dcdb": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Cryptography Researcher",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000007011020/Senior-Associate-Cryptography-Researcher?source=CareerSite"
+ },
+ "bddde0699318fe5101a07c72602dba6479c9a788": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Application Development - CTS Production Engineering",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000002870481/Application-Development---CTS-Production-Engineering?source=CareerSite"
  },
  "be38942080f93ad2e0fe1054696431616207e35c": {
   "baseline": true,
@@ -4832,6 +5478,18 @@
   "text": "Senior Associate Customer Success",
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers"
+ },
+ "c1fba093768ea39156b6065f6dd802ad22e1bee0": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate IMPS, AEPS and NETC Design and Development",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000002252606/Associate-IMPS-AEPS-and-NETC-Design-and-Development?source=CareerSite"
  },
  "c1fcdd3b594eae8eab66735a1bf1ee6552cb7c69": {
   "baseline": true,
@@ -4991,6 +5649,36 @@
   "text": "RELATIONSHIP MANAGER",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/0/03122024-SCO_09_SELECT_LIST_RM.pdf/6807986c-7598-35dd-9ab8-682a8c8a1683?t=1733204687360"
+ },
+ "c6d8c6cbfb43db130e7ea925a1f4939b862ebef8": {
+  "baseline": false,
+  "category": "tech",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "Engineer",
+   "Senior"
+  ],
+  "score": 2,
+  "source": "NPCI careers",
+  "text": "Senior Associate ART Engineer",
+  "tier": "main",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001306100/Senior-Associate-ART-Engineer?source=CareerSite"
+ },
+ "c71ccdd40fa4b9c271fb9a23e595a235a73fdd5d": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Business Development",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000005957805/Senior-Associate-Business-Development?source=CareerSite"
  },
  "c747301ec25a7b22082ba02599474eb5adadf9b3": {
   "baseline": true,
@@ -5294,6 +5982,18 @@
   "tier": "main",
   "url": "https://www.planetecomsolutions.com/"
  },
+ "d2b85af1e791f9772e7c58a9f79c63fd13a75b35": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Application Development, NBBL",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000005786752/Senior-Associate-Application-Development-NBBL?source=CareerSite"
+ },
  "d2dfe29aea7251f4fae130297bb2260198a8a344": {
   "baseline": false,
   "category": "bank",
@@ -5434,6 +6134,18 @@
   "tier": "listed",
   "url": "https://www.pnbindia.in/downloadprocess.aspx?fid=MG8GtHz5S3Vcwy9hFs85Gw=="
  },
+ "d5b03e10ee5f7c1419e8153065385676c4f15806": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate State Government Relationship - North",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000005771016/Senior-Associate-State-Government-Relationship---North?source=CareerSite"
+ },
  "d5dacdd542e5e8f4421096e9962bdbd2ac259cf8": {
   "baseline": true,
   "category": "bank",
@@ -5525,6 +6237,18 @@
   "tier": "listed",
   "url": "https://upsconline.nic.in/"
  },
+ "d83a4add2fcf66200280e24f866afa9dca03393b": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Backend Engineer (NodeJS)",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000006892144/Backend-Engineer-NodeJS-?source=CareerSite"
+ },
  "d93fe2acb101140ce3d171b38ca78a054dc7c106": {
   "baseline": false,
   "category": "bank",
@@ -5615,6 +6339,42 @@
   "text": "Senior Associate Customer Connect Unit",
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers"
+ },
+ "dc2654703bfe898a5112868e818c0b0996852d7c": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate - RuPay Core",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000007794547/Senior-Associate---RuPay-Core?source=CareerSite"
+ },
+ "dc78d9861550c0c1923c912e724cc3ad0b353e4e": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Acquiring",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000007196731/Senior-Associate-Acquiring?source=CareerSite"
+ },
+ "dc8cb52ab342c70646e7ef7fb05f5635c60fb26b": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate NPCI Partners",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000006963736/Associate-NPCI-Partners?source=CareerSite"
  },
  "dd3e018582b666ee2166d81e52dfe01576d211bf": {
   "baseline": true,
@@ -5738,6 +6498,25 @@
   "text": "English (1 MB)",
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/16092026_ADV_CRPD_SCO_2026-27_20_SBIL.pdf/72f2a326-b338-3ea8-84d9-2fb56c3253a2?t=1789538665520"
+ },
+ "e5552c7612d4d0cc3fbf4dae616f1355f8c38899": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2026-12-31",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 149868641 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
  },
  "e583cac5faab135a4d6e8da6ccacd2dd3cf0e60b": {
   "baseline": true,
@@ -5975,6 +6754,18 @@
   "tier": "listed",
   "url": "https://rac.gov.in/download/advt_152_calendar08.pdf"
  },
+ "eba86b8a6e1a6acafd3f1a04655d358ad27c1a9e": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate Data Science",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001652226/Associate-Data-Science?source=CareerSite"
+ },
  "ec12122debc2b53e5588cfce30e2d3ae50b4010e": {
   "baseline": false,
   "category": "bank",
@@ -6042,6 +6833,18 @@
   "tier": "listed",
   "url": "https://www.upsc.gov.in/status-of-recruitment-cases-advertisement-wise/recruitment-cases-kept-on-hold-on-account-of-pending-litigations/"
  },
+ "ef1a0251a225b6c84712446b0d51a767bbc55b48": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Customer Connect Unit",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000009134634/Senior-Associate-Customer-Connect-Unit?source=CareerSite"
+ },
  "f130dc8d1750e89d3950ae4c27af88f70fe5b5ec": {
   "baseline": false,
   "category": "tech",
@@ -6077,6 +6880,18 @@
   "text": "Contact Details of Nodal Officer for providing documents/information to CBI/ED/SFIO/Police/other LEAs",
   "tier": "listed",
   "url": "https://www.pnbindia.in/downloadprocess.aspx?fid=ID9loSeafOhh/qxh17aokw=="
+ },
+ "f194e0fe1dfccefce30e1cd4e9109e628b6f6cc3": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Associate Product Design",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000001558340/Associate-Product-Design?source=CareerSite"
  },
  "f1f92bd392f18cd6293cc645d79d0a20d6bf1633": {
   "baseline": false,
@@ -6167,6 +6982,18 @@
   "text": "CLICK HERE TO APPLY ONLINE FOR REGISTRATION FOR EXAMINATION FOR RECRUITMENT OF SPECIALIST OFFICERS ON REGULAR BASIS 2025-26",
   "tier": "main",
   "url": "https://ibpsonline.ibps.in/ucojun25/"
+ },
+ "f5a7c84ecbab580200456c4fbe083beb1b24018d": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Infra & Networking",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000004111103/Senior-Associate-Infra-Networking?source=CareerSite"
  },
  "f5f5d7730cb2c66ee4adc32a02508c405726d5ea": {
   "baseline": false,
@@ -6288,6 +7115,18 @@
   "text": "Book Appointment with Branch Head",
   "tier": "listed",
   "url": "https://bobcrm.bankofbaroda.bank.in/Book_Online_Appointment/"
+ },
+ "fa3819bbf1570e9a244b664a54048e46d7c8ef38": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2026-12-31",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NPCI careers",
+  "text": "Senior Associate Control & Monitoring",
+  "tier": "listed",
+  "url": "https://careers.npci.org.in/jobs/Careers/190737000007897493/Senior-Associate-Control-Monitoring?source=CareerSite"
  },
  "fa61739b756a1ffbcbcbde86d280048bc543c922": {
   "baseline": true,
