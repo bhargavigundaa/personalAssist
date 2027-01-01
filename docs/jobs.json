@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31T09:17+05:30",
- "sources_ok": 21,
+ "generated": "2027-01-01T09:23+05:30",
+ "sources_ok": 20,
  "sources_total": 50,
  "failed": [
   {
@@ -80,6 +80,10 @@
    "reason": "0 links found (page may be JavaScript-rendered)"
   },
   {
+   "source": "SBI careers",
+   "reason": "fetched with ssl-unverified (works, but certificate is broken)"
+  },
+  {
    "source": "Canara Bank",
    "reason": "0 links found (page may be JavaScript-rendered)"
   },
@@ -116,6 +120,10 @@
    "reason": "ConnectTimeout: HTTPSConnectionPool(host='tsemrs.telangana.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
   },
   {
+   "source": "AEES",
+   "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.aees.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<"
+  },
+  {
    "source": "KV Gachibowli",
    "reason": "ConnectionError: HTTPSConnectionPool(host='gachibowli.kvs.ac.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
   },
@@ -129,28 +137,6 @@
   }
  ],
  "jobs": [
-  {
-   "title": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO:CRPD/SCO/2026-27/33 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTI",
-   "context": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO:CRPD/SCO/2026-27/33 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTISEMENT ( Hindi (565 KB) / English (1024 KB) (NEW) APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW) (NEW) BIODATA (NEW) Apply Now",
-   "url": "https://sbi.co.in/documents/77530/57941334/24122026_SBI+-+CRPD-SCO-2026-27_33+-+Hindi.pdf/9fdab78b-3454-511d-455c-145ef7e78708?t=1798106437628",
-   "source": "SBI careers",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-31",
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "RECRUITMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO: CRPD/SCO/2026-27/35 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVER",
-   "context": "RECRUITMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (Apply Online from 10.12.2026 TO 31.12.2026) ADVERTISEMENT NO: CRPD/SCO/2026-27/35 LAST DATE TO APPLY : 31-12-2026 DOWNLOAD ADVERTISEMENT ( Hindi (496 KB) / English (1354 KB) (NEW) APPLY ONLINE (10.12.2026 TO 31.12.2026) (NEW) (NEW) BIODATA (NEW) CTC NEGOTIATION FORM (NEW) Apply Now",
-   "url": "https://sbi.co.in/documents/77530/57941334/24122026_SBI+-+CRPD-SCO-2026-27_35+-+Hindi.pdf/7b070bb4-a652-2340-d552-6499d4869dfa?t=1798108160189",
-   "source": "SBI careers",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": "2026-12-31",
-   "exam": false,
-   "regions": []
-  },
   {
    "title": "Work Assistant (Auxiliary) Administration",
    "context": "3. Work Assistant (Auxiliary) Administration \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
@@ -588,47 +574,12 @@
    "regions": []
   },
   {
-   "title": "Recruitment of Professionals on Regular Basis for Retail Liabilities and Rural & Agri Banking Departments Advt No. BOB/HRM/REC/ADVT/2025/11",
-   "context": "Recruitment of Professionals on Regular Basis for Retail Liabilities and\u00a0Rural\u00a0& Agri Banking Departments Advt No. BOB/HRM/REC/ADVT/2025/11 | Advt. No. BOB/HRM/REC/ADVT/2025/11 |  | Last date  | Experience As per Detailed Advertisement",
-   "url": "https://bankofbaroda.bank.in/career/current-opportunities/liabilities-and-rural-and-agri-banking-departments-advt-no-26-08",
-   "source": "Bank of Baroda",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
    "title": "Recruitment of various Group A S&T and Non S&T posts in C-DAC",
    "context": "Recruitment of various Group A S&T and Non S&T posts in C-DAC",
    "url": "https://careers.cdac.in",
    "source": "C-DAC current jobs",
    "category": "tech",
    "first_seen": "2026-12-26",
-   "closing": null,
-   "exam": false,
-   "regions": [],
-   "carried_over": true
-  },
-  {
-   "title": "Applications are invited (online only) for C-DAC Adjunct Engineer (CAE) scheme from motivated and experienced researchers for doing research in C-DAC interest areas",
-   "context": "Applications are invited (online only) for C-DAC Adjunct Engineer (CAE) scheme from motivated and experienced researchers for doing research in C-DAC interest areas",
-   "url": "https://www.cdac.in/index.aspx?id=job_corp_CAE_2020",
-   "source": "C-DAC current jobs",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [],
-   "carried_over": true
-  },
-  {
-   "title": "Applications are invited (online only) for Adjunct Scientist (ADS) scheme from motivated and experienced researchers for doing research in C-DAC",
-   "context": "Applications are invited (online only) for Adjunct Scientist (ADS) scheme from motivated and experienced researchers for doing research in C-DAC",
-   "url": "https://www.cdac.in/index.aspx?id=job_corp_ADS_2020",
-   "source": "C-DAC current jobs",
-   "category": "tech",
-   "first_seen": "2026-12-24",
    "closing": null,
    "exam": false,
    "regions": [],
@@ -657,48 +608,25 @@
    "regions": []
   },
   {
-   "title": "Canara Bank Investor/Analyst Interaction Calendar",
-   "context": "Canara Bank Investor/Analyst Interaction Calendar",
-   "url": "https://www.canarabank.bank.in/pages/canara-bank-investor/analyst-interaction-calendar",
-   "source": "Canara Bank",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [],
-   "carried_over": true
-  },
-  {
-   "title": "DESIGNATED OFFICERS FOR LEA MATTERS (.pdf - 85.31 KB)",
-   "context": "RTI ACT REGULATIONS REGULATORY DISCLOSURES DISCLAIMER DESIGNATED OFFICERS FOR LEA MATTERS (.pdf - 85.31 KB)",
-   "url": "https://www.canarabank.bank.in/documents/d/guest/designated-officers-1",
-   "source": "Canara Bank",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [],
-   "carried_over": true
-  },
-  {
-   "title": "Direct Recruitment",
-   "context": "Career Opportunity Direct Recruitment Lateral Entry",
-   "url": "https://rac.gov.in/content.php?lang=en&id=62",
-   "source": "DRDO RAC",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [],
-   "carried_over": true
-  },
-  {
    "title": "Apprenticeship Opportunities",
    "context": "Apprenticeship Opportunities",
    "url": "https://www.ecil.co.in/apprenticeship",
    "source": "ECIL what's new",
    "category": "tech",
    "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": [
+    "Hyderabad"
+   ]
+  },
+  {
+   "title": "Inviting Online Applications for engagement of ITI Trade Apprentices by Walkins for the year 2026-27. Advertisement (pdf / 412.15 KiB)",
+   "context": "Inviting Online Applications for engagement of ITI Trade Apprentices by Walkins for the year 2026-27. Advertisement (pdf / 412.15 KiB)",
+   "url": "https://www.ecil.co.in/jobs/ITI_Advt_15_2026.pdf",
+   "source": "ECIL what's new",
+   "category": "tech",
+   "first_seen": "2027-01-01",
    "closing": null,
    "exam": false,
    "regions": [
@@ -811,17 +739,6 @@
    "regions": []
   },
   {
-   "title": "Nov 2026 Vacancy for the position of MD & CEO in Punjab & Sind Bank",
-   "context": "16 Nov 2026 Vacancy for the position of MD & CEO in Punjab & Sind Bank",
-   "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-1.pdf",
-   "source": "FSIB",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
    "title": "Leadership Development",
    "context": "Services The Financial Services Institutions Bureau is mandated to recommend persons for appointment as whote-time Directors and non-executive Chairpersons on the Boards of financial services institutions and for advising on certain other matters relating to personnel management in these institutions. Public Sector Banks Insurance Companies Financial Institutions Leadership Development",
    "url": "https://banksboardbureau.org.in/leadership-development",
@@ -839,6 +756,94 @@
    "source": "FSIB",
    "category": "bank",
    "first_seen": "2026-12-24",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "IBPS Careers",
+   "context": "IBPS Careers Posted on 01 Jan, 2027 Apply Online for Various Posts in IBPS",
+   "url": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2027-01-01",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "IBPS Careers Posted on 01 Jan, 2027 Apply Online for Various Posts in IBPS",
+   "context": "IBPS Careers Posted on 01 Jan, 2027 Apply Online for Various Posts in IBPS",
+   "url": "https://ibpsreg.ibps.in/ibpsvapdec26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2027-01-01",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "CRP-RRBs\u2013XIV",
+   "context": "CRP-RRBs\u2013XIV Posted on 31 Dec, 2026 Provisional Allotment under Reserve List for CRP-RRBs\u2013XIV -Office Assistants (Multipurpose)",
+   "url": "https://www.ibps.in/index.php/rural-bank-xiv/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2027-01-01",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "Provisional Allotment under Reserve List for CRP-RRBs\u2013XIV -Office Assistants (Multipurpose)",
+   "context": "CRP-RRBs\u2013XIV Posted on 31 Dec, 2026 Provisional Allotment under Reserve List for CRP-RRBs\u2013XIV -Office Assistants (Multipurpose)",
+   "url": "https://www.ibps.in/index.php/rural-bank-xiv/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2027-01-01",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
+   "context": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/nabsagnov26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2027-01-01",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
+   "context": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/naboftnov26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2027-01-01",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
+   "context": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/oiclaoapr26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2027-01-01",
+   "closing": null,
+   "exam": false,
+   "regions": []
+  },
+  {
+   "title": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
+   "context": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
+   "url": "https://ibpsreg.ibps.in/uiiclajul26/",
+   "source": "IBPS",
+   "category": "bank",
+   "first_seen": "2027-01-01",
    "closing": null,
    "exam": false,
    "regions": []
@@ -891,28 +896,6 @@
    "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
    "context": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
    "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
-   "source": "IBPS",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
-   "context": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
-   "url": "https://ibpsreg.ibps.in/bomgeooct26/",
-   "source": "IBPS",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-   "context": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
    "source": "IBPS",
    "category": "bank",
    "first_seen": "2026-12-24",
@@ -2129,12 +2112,12 @@
    "regions": []
   },
   {
-   "title": "31/12/2026 Sr. Cyber Security Manager Delhi, Noida",
-   "context": "31/12/2026 Sr. Cyber Security Manager Delhi, Noida",
-   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advertisement-MY-Bharat-Sr.-Cyber-Security-Manager.pdf",
+   "title": "15/01/2027 General Manager \u2013 Compute Delhi-NCR",
+   "context": "15/01/2027 General Manager \u2013 Compute Delhi-NCR",
+   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Jd_General-Manager_Compute.pdf",
    "source": "NeGD careers",
    "category": "tech",
-   "first_seen": "2026-12-24",
+   "first_seen": "2027-01-01",
    "closing": null,
    "exam": false,
    "regions": [
@@ -2145,19 +2128,6 @@
    "title": "06/01/2027 Assistant Manager/ Deputy Manager/ Manager, Technical Solutions \u2013 Data Engineer Delhi, Noida",
    "context": "06/01/2027 Assistant Manager/ Deputy Manager/ Manager, Technical Solutions \u2013 Data Engineer Delhi, Noida",
    "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Technical-Solution-Managers-Data-Engineer-December.pdf",
-   "source": "NeGD careers",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "NCR"
-   ]
-  },
-  {
-   "title": "31/12/2026 Application Security/ VAPT Engineer Delhi",
-   "context": "31/12/2026 Application Security/ VAPT Engineer Delhi",
-   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Advt_Application-Security-VAPT-Engineer_NeGD.pdf",
    "source": "NeGD careers",
    "category": "tech",
    "first_seen": "2026-12-24",
@@ -2355,146 +2325,6 @@
    "regions": []
   },
   {
-   "title": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS",
-   "context": "08/G/MS/2026 - GENERAL RECRUITMENT FOR VARIOUS TECHNICAL POSTS IN VARIOUS DEPARTMENTS Start Date: 23/12/2026 End Date 20/01/2027 05:00 PM Exam Date",
-   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGTi0wOEdNUzIwMjYtMjExMjIwMjYyMDI2MTIyMTIwMDEzOTIwMjYxMjIyMTAzNjMzLnBkZg==r95v17a0y2d8i13v",
-   "source": "TGPSC direct recruitment",
-   "category": "state",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": true,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS",
-   "context": "07/G/ES/2026 - GENERAL RECRUITMENT FOR THE POST OF MANDAL PLANNING AND STATISTICAL OFFICERS / ASSISTANT STATISTICAL OFFICERS IN DIRECTORATE OF ECONOMICS & STATISTICS Start Date: 30/10/2026 End Date 27/11/2026 05:00 PM Exam Date",
-   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA3LUctMjAyNi1NUFNPLU5PVElGTjIwMjYxMDI4MjI1NDE2LnBkZg==r95v17a0y2d8i13v",
-   "source": "TGPSC direct recruitment",
-   "category": "state",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": true,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "06/G/TP/2026 - GENERAL RECRUITMENT TO THE POST OF TOWN PLANNING ASSISTANT IN TOWN AND COUNTRY PLANNING DEPARTMENT",
-   "context": "06/G/TP/2026 - GENERAL RECRUITMENT TO THE POST OF TOWN PLANNING ASSISTANT IN TOWN AND COUNTRY PLANNING DEPARTMENT Start Date: 15/07/2026 End Date 22/08/2026 05:00 PM Exam Date 28/12/2026",
-   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGSUNBVElPTi1UT1dOLVBMQU5OSU5HLUFTU1QyMDI2MDcxMDE2NTcxNC5wZGY=r95v17a0y2d8i13v",
-   "source": "TGPSC direct recruitment",
-   "category": "state",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": true,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "05/G/TP/2026 - DIRECT RECRUITMENT FOR THE POST OF ASSISTANT DIRECTOR OF TOWN PLANNING IN TOWN AND COUNTRY PLANNING DEPARTMENT",
-   "context": "05/G/TP/2026 - DIRECT RECRUITMENT FOR THE POST OF ASSISTANT DIRECTOR OF TOWN PLANNING IN TOWN AND COUNTRY PLANNING DEPARTMENT Start Date: 10/07/2026 End Date 17/08/2026 05:00 PM Exam Date 29/12/2026",
-   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJLzA1LUctTk9USUZJQ0FUSU9OLUFTU1QtRElSLVRPV04tUExBTklORzIwMjYwNzE2MTYwODI5LnBkZg==r95v17a0y2d8i13v",
-   "source": "TGPSC direct recruitment",
-   "category": "state",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": true,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "03/OG/SD/2026 - GENERAL RECRUITMENT FOR THE POST OF SEED CERTIFICATION OFFICER IN TELANGANA SEED & ORGANIC CERTIFICATION AUTHORITY",
-   "context": "03/OG/SD/2026 - GENERAL RECRUITMENT FOR THE POST OF SEED CERTIFICATION OFFICER IN TELANGANA SEED & ORGANIC CERTIFICATION AUTHORITY Start Date: 07/07/2026 End Date 12/08/2026 05:00 PM Exam Date 30/12/2026",
-   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL05PVElGSUNBVElPTi1TRUVELUNFUlRJLU9GRklDRVIgKDEpMjAyNjA3MDIxNzIzMzIucGRmr95v17a0y2d8i13v",
-   "source": "TGPSC direct recruitment",
-   "category": "state",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": true,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "03/G/SE/2026 - GENERAL RECRUITMENT FOR THE POST OF DEPUTY EDUCATIONAL OFFICERS / GAZETTED HEAD MASTER GRADE-I IN SCHOOL EDUCATION DEPARTMENT",
-   "context": "03/G/SE/2026 - GENERAL RECRUITMENT FOR THE POST OF DEPUTY EDUCATIONAL OFFICERS / GAZETTED HEAD MASTER GRADE-I IN SCHOOL EDUCATION DEPARTMENT Start Date: 12/06/2026 End Date 19/07/2026 05:00 PM Exam Date 12/11/2026 & 13/11/2026",
-   "url": "https://websitenew.tgpsc.gov.in/preview/RElSRUNUUkVDUlVJVE1FTlROT1RJL0RZLUUtTy1OT1RJRk4yMDI2MjAyNjA2MDUxODQ1NTkucGRmr95v17a0y2d8i13v",
-   "source": "TGPSC direct recruitment",
-   "category": "state",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": true,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "Notifications for All Recruitments",
-   "context": "Notifications for All Recruitments",
-   "url": "https://websitenew.tgpsc.gov.in/directRecruitment",
-   "source": "TGPSC direct recruitment",
-   "category": "state",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "State Officers",
-   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
-   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=2&T=State Officers",
-   "source": "TSEMRS",
-   "category": "teaching",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "Regional Officers",
-   "context": "Key Contacts Hon'ble Minister State Officers Regional Officers School Principals",
-   "url": "https://tsemrs.telangana.gov.in/keycontacts.php?c=3&T=Regional Officers",
-   "source": "TSEMRS",
-   "category": "teaching",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
-   "title": "Admisison into VIth Class and Backlog Vacancies in TGEMRS Institutions Apply Online",
-   "context": "Announcements Admisison into VIth Class and Backlog Vacancies in TGEMRS Institutions Apply Online",
-   "url": "https://tgemrs.aptonline.in/tgemrs/",
-   "source": "TSEMRS",
-   "category": "teaching",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ],
-   "carried_over": true
-  },
-  {
    "title": "Engagement of AI/ML Advisor and Cyber Security Advisor on Contractual Basis>Advertisement No. HO/HRM/RECR/2026-27/COM-04",
    "context": "Engagement of AI/ML Advisor and Cyber Security Advisor on Contractual Basis>Advertisement No. HO/HRM/RECR/2026-27/COM-04",
    "url": "https://www.ucobank.com/documents/20120/1243995/Advertisement+AI-ML+%26+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923",
@@ -2528,53 +2358,9 @@
    "regions": []
   },
   {
-   "title": "Engagement of Information Technology Advisor (IT Advisor) on Contractual Basis Advertisement No. HO/HRM/RECR/2025-26/COM-05 CLICK HERE TO APPLY ONLINE",
-   "context": "Engagement of Information Technology Advisor (IT Advisor) on Contractual Basis Advertisement No. HO/HRM/RECR/2025-26/COM-05 CLICK HERE TO APPLY ONLINE",
-   "url": "https://www.ucobank.com/english/job-opportunities.aspx",
-   "source": "UCO Bank",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
    "title": "RECRUITMENT OF GENERALIST AND SPECIALIST OFFICERS ON REGULAR BASIS 2026-27",
    "context": "RECRUITMENT OF GENERALIST AND SPECIALIST OFFICERS ON REGULAR BASIS 2026-27",
    "url": "https://www.ucobank.com/documents/d/guest/advertisement-generalist-specialist-13-01-2026",
-   "source": "UCO Bank",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "CLICK HERE TO APPLY ONLINE FOR LOCAL BANK OFFICER (LBO) 2025-26",
-   "context": "CLICK HERE TO APPLY ONLINE FOR LOCAL BANK OFFICER (LBO) 2025-26",
-   "url": "https://ibpsonline.ibps.in/ucolbodec24/",
-   "source": "UCO Bank",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "CLICK HERE TO APPLY ONLINE FOR REGISTRATION FOR EXAMINATION FOR RECRUITMENT OF SPECIALIST OFFICERS ON REGULAR BASIS 2025-26",
-   "context": "CLICK HERE TO APPLY ONLINE FOR REGISTRATION FOR EXAMINATION FOR RECRUITMENT OF SPECIALIST OFFICERS ON REGULAR BASIS 2025-26",
-   "url": "https://ibpsonline.ibps.in/ucojun25/",
-   "source": "UCO Bank",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Notice Examination for Recruitment of Specilaist Officer on Regular Basis 2025-26",
-   "context": "Notice Examination for Recruitment of Specilaist Officer on Regular Basis 2025-26",
-   "url": "https://www.ucobank.com/documents/d/guest/notice-intimation-for-exam-recruitment-of-specialists-officers-2025-26-1",
    "source": "UCO Bank",
    "category": "bank",
    "first_seen": "2026-12-24",

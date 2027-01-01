@@ -265,6 +265,18 @@
   "tier": "listed",
   "url": "https://rac.gov.in/download/advt_157_faq.pdf?ver=2"
  },
+ "0a9627e2b523c53c744c039619c670e175f6428d": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "IBPS Careers",
+  "tier": "listed",
+  "url": "https://ibpsreg.ibps.in/ibpsvapdec26/"
+ },
  "0aa468f88d3b56d684a56229cd8b3f14995c2a0b": {
   "baseline": true,
   "category": "bank",
@@ -351,6 +363,25 @@
   "text": "06/01/2027 Assistant Manager/ Deputy Manager/ Manager, Technical Solutions \u2013 Data Engineer Delhi, Noida",
   "tier": "main",
   "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Technical-Solution-Managers-Data-Engineer-December.pdf"
+ },
+ "0c7c1a31bf5d095bd99e04ed5f30f03c9e785869": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2027-01-01",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 150286409 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
  },
  "0da2b99b1b25faaa1efda15de79d8f630e7f2918": {
   "baseline": false,
@@ -589,6 +620,18 @@
   "text": "Vyay-Niyam Sahayak: DOE AI Assistant",
   "tier": "listed",
   "url": "https://negd.gov.in/our_projects/vyay-niyam-sahayak-doe-ai-assistant/"
+ },
+ "1430d790cfcdb3689188b27fd9df65c1c73849af": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
+  "tier": "listed",
+  "url": "https://ibpsreg.ibps.in/uiiclajul26/"
  },
  "15a7bc827e82860c0bfb4dbe12643a58ccf85e23": {
   "baseline": true,
@@ -1211,6 +1254,18 @@
   "tier": "main",
   "url": "https://sbi.co.in/documents/77530/57941334/24122026_SBI+-+CRPD-SCO-2026-27_33+-+Hindi.pdf/9fdab78b-3454-511d-455c-145ef7e78708?t=1798106437628"
  },
+ "2e7c7535a75f4fd56fcc70a4972b487714ea8b3c": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "ECIL what's new",
+  "text": "Inviting Online Applications for engagement of ITI Trade Apprentices by Walkins for the year 2026-27. Advertisement (pdf / 412.15 KiB)",
+  "tier": "listed",
+  "url": "https://www.ecil.co.in/jobs/ITI_Advt_15_2026.pdf"
+ },
  "2e9866a4f366fcc73918110cdb8e1c59f09e350b": {
   "baseline": false,
   "category": "bank",
@@ -1410,6 +1465,18 @@
   "text": "MDN/HR/E/NE/2/26",
   "tier": "listed",
   "url": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf"
+ },
+ "357a007bf9c46169b85d6628861bfcc671abcc3a": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
+  "tier": "listed",
+  "url": "https://ibpsreg.ibps.in/naboftnov26/"
  },
  "357c131f4b2d803e376d2716f64087920b669db6": {
   "baseline": true,
@@ -2230,6 +2297,18 @@
   "text": "REGULATORY DISCLOSURES",
   "tier": "listed",
   "url": "https://www.canarabank.bank.in/regulatory-disclosure"
+ },
+ "50c5e58d3b4d434d64493d70228eb81ab521aa98": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "IBPS Careers Posted on 01 Jan, 2027 Apply Online for Various Posts in IBPS",
+  "tier": "listed",
+  "url": "https://ibpsreg.ibps.in/ibpsvapdec26/"
  },
  "515d513766c3eeb3ba687af4b14e2ba4afa92906": {
   "baseline": false,
@@ -3803,6 +3882,18 @@
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers"
  },
+ "85b5d1851ce317aecd88cadba0f6a7688f39f4e7": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
+  "tier": "listed",
+  "url": "https://ibpsreg.ibps.in/oiclaoapr26/"
+ },
  "869d0925ed5e5a27cc7be1b9a192098ce2292c08": {
   "baseline": false,
   "category": "tech",
@@ -4554,6 +4645,18 @@
   "text": "Senior Associate State Government Relationship - North",
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers"
+ },
+ "9ff1de8d38f5898ebc47ec32352ebd39e3a98667": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
+  "tier": "listed",
+  "url": "https://ibpsreg.ibps.in/nabsagnov26/"
  },
  "a1e2698cfcc2cedc135033500dce4ab902ee3840": {
   "baseline": false,
@@ -5359,6 +5462,18 @@
   "tier": "listed",
   "url": "https://sbi.co.in/documents/77530/57941334/21082026_JA+2026+-+Detailed+Ad+-+Hindi.pdf/935be45b-8796-77d0-0701-eecc6ba02abe?t=1787300674572"
  },
+ "bce493cfde8fdf7f4f96f4fc1319e1ba98f6c268": {
+  "baseline": false,
+  "category": "tech",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "NeGD careers",
+  "text": "15/01/2027 General Manager \u2013 Compute Delhi-NCR",
+  "tier": "listed",
+  "url": "https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/Jd_General-Manager_Compute.pdf"
+ },
  "bdb4a536bb64917b29e1a00e7e6193bdc1b4dcdb": {
   "baseline": false,
   "category": "tech",
@@ -5703,6 +5818,18 @@
   "text": "Office IT Infra (Tech) Engineering Delivery",
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers"
+ },
+ "c7842bdc4b7b4d7b979605c5558d31573d07b752": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "CRP-RRBs\u2013XIV",
+  "tier": "listed",
+  "url": "https://www.ibps.in/index.php/rural-bank-xiv/"
  },
  "c83a985ca0972b48a1c01c125612aac4a3bd26d3": {
   "baseline": true,
@@ -6844,6 +6971,18 @@
   "text": "Senior Associate Customer Connect Unit",
   "tier": "listed",
   "url": "https://careers.npci.org.in/jobs/Careers/190737000009134634/Senior-Associate-Customer-Connect-Unit?source=CareerSite"
+ },
+ "f0b063c0311c5ee66a863c7a048e7ac9399c5c7d": {
+  "baseline": false,
+  "category": "bank",
+  "first_seen": "2027-01-01",
+  "flags": [],
+  "matched": [],
+  "score": 0,
+  "source": "IBPS",
+  "text": "Provisional Allotment under Reserve List for CRP-RRBs\u2013XIV -Office Assistants (Multipurpose)",
+  "tier": "listed",
+  "url": "https://www.ibps.in/index.php/rural-bank-xiv/"
  },
  "f130dc8d1750e89d3950ae4c27af88f70fe5b5ec": {
   "baseline": false,
