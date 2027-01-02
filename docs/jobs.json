@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T09:23+05:30",
- "sources_ok": 20,
+ "generated": "2027-01-02T09:04+05:30",
+ "sources_ok": 19,
  "sources_total": 50,
  "failed": [
   {
@@ -18,6 +18,10 @@
   {
    "source": "C-DAC current jobs",
    "reason": "ConnectionError: HTTPSConnectionPool(host='www.cdac.in', port=443): Max retries exceeded with url: /index.aspx?id=current_jobs (Caused by"
+  },
+  {
+   "source": "STPI vacancies",
+   "reason": "HTTPError: 500 Server Error: 500 Service unavailable (with message) for url: https://www.stpi.in/en/jobs"
   },
   {
    "source": "NIELIT recruitment",
@@ -80,8 +84,8 @@
    "reason": "0 links found (page may be JavaScript-rendered)"
   },
   {
-   "source": "SBI careers",
-   "reason": "fetched with ssl-unverified (works, but certificate is broken)"
+   "source": "Bank of Baroda",
+   "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.bankofbaroda.in', port=443): Max retries exceeded with url: /career/current-opportunities "
   },
   {
    "source": "Canara Bank",
@@ -120,10 +124,6 @@
    "reason": "ConnectTimeout: HTTPSConnectionPool(host='tsemrs.telangana.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeou"
   },
   {
-   "source": "AEES",
-   "reason": "ConnectTimeout: HTTPSConnectionPool(host='www.aees.gov.in', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<"
-  },
-  {
    "source": "KV Gachibowli",
    "reason": "ConnectionError: HTTPSConnectionPool(host='gachibowli.kvs.ac.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionEr"
   },
@@ -138,123 +138,6 @@
  ],
  "jobs": [
   {
-   "title": "Work Assistant (Auxiliary) Administration",
-   "context": "3. Work Assistant (Auxiliary) Administration \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/13",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Work Assistant (Technical) - IT IT",
-   "context": "5. Work Assistant (Technical) - IT IT \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/15",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Project Scientific Officer (F) .",
-   "context": "6. Project Scientific Officer (F) . \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/16",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Project Scientific Officer (C) Material Science Group",
-   "context": "7. Project Scientific Officer (C) Material Science Group \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/17",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Project Scientific Officer (C) Microscopy facility",
-   "context": "8. Project Scientific Officer (C) Microscopy facility \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/18",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Project Scientific Officer (C) IT",
-   "context": "9. Project Scientific Officer (C) IT \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/19",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Project Engineer (C) HVAC",
-   "context": "10. Project Engineer (C) HVAC \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/20",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Project Scientific Officer (B) IT",
-   "context": "11. Project Scientific Officer (B) IT \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/21",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
-   "title": "Project Scientific Assistant (B) .",
-   "context": "12. Project Scientific Assistant (B) . \u2014 Start: 12 Dec 2026, 10:00 AM Last Date: 01 Jan 2027, 05:00 PM Apply",
-   "url": "https://recruitment.tifrh.res.in/apply-now/22",
-   "source": "TIFR Hyderabad",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": "2027-01-01",
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
    "title": "Recruitment of MD & CEO for Baroda Sun Technologies Ltd. (BSTL) a Wholly Owned Subsidiary of Bank of Baroda on Fixed Term Engagement (Contractual) Basis Advt. No. BOB/HRM/REC/ADVT/2026/23",
    "context": "Recruitment of MD & CEO for Baroda Sun Technologies Ltd. (BSTL) a Wholly Owned Subsidiary of Bank of Baroda on Fixed Term Engagement (Contractual) Basis Advt. No. BOB/HRM/REC/ADVT/2026/23 |  |  | Last date 11/01/2027 | Experience As per Detailed Advertisement",
    "url": "https://bankofbaroda.bank.in/career/current-opportunities/recruitment-of-md-ceo-for-baroda-sun-technologies-ltd-11-01",
@@ -263,7 +146,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-11",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "ENGAGEMENT OF SPECIALIST CADRE OFFICER ON FIXED TERM EMPLOYMENT BASIS (FTE) (Apply Online from 22.12.2026 TO 11.01.2027) ADVERTISEMENT NO: CRPD/SCO/2026-27/37 LAST DATE TO APPLY : 11-01-2027 DOWNLOAD",
@@ -285,7 +169,8 @@
    "first_seen": "2026-12-31",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "RECRUITMENT OF PROFESSIONALS ON CONTRACTUAL BASIS IN VARIOUS DEPARTMENT: BOB/HRM/REC/ADVT/2026/21",
@@ -296,7 +181,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Assistant Vice President I \u2013 AI Engineer New Vacancies",
@@ -307,7 +193,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Assistant Vice President I \u2013 Acquisition & Relationship Manager Unfilled Vacancies^",
@@ -318,7 +205,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 PeopleSoft Technical Developer \u2013 HRMS New Vacancies",
@@ -329,7 +217,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Assistant Vice President I \u2013 Threat Hunting Expert",
@@ -340,7 +229,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Vice President \u2013 Deputy SOC Head",
@@ -351,7 +241,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Debit Card Support",
@@ -362,7 +253,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Digital Sales",
@@ -373,7 +265,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Business Manager \u2014 Payment Aggregator",
@@ -384,7 +277,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Digital Fraud prevention specialists",
@@ -395,7 +289,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Digital Marketing Specialist for Analytic Management Platforms",
@@ -406,7 +301,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Digital Marketing Specialist for Personalization Management Platforms",
@@ -417,7 +313,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013Digital Marketing Specialist for Campaign Management Platforms",
@@ -428,7 +325,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Vice President \u2013 Digital Partnership Lead \u2013 Fintechs",
@@ -439,7 +337,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Digital Payment - International",
@@ -450,7 +349,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Vice President \u2013 Head - Merchant Business Acquiring",
@@ -461,7 +361,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Merchant Acquiring Ops Team",
@@ -472,7 +373,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 New Age Mobile Banking App Product Manager",
@@ -483,7 +385,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Project Manager",
@@ -494,7 +397,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Start Up Business Lead \u2013 Late-Stage Startups/Fintech Engagements",
@@ -505,7 +409,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Testing Specialist",
@@ -516,7 +421,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Dy. Manager \u2013 Testing Specialist for Digital Products",
@@ -527,7 +433,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Deputy Manager: Product - ONDC (Open Network for Digital Commerce)",
@@ -538,7 +445,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Deputy Manager: Digital Product - CBDC",
@@ -549,7 +457,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Deputy Manager: Product - Mobile Business Application",
@@ -560,7 +469,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-14",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Recruitment of Financial Literacy Counsellor on Contractual Basis",
@@ -571,7 +481,8 @@
    "first_seen": "2026-12-24",
    "closing": "2027-01-15",
    "exam": false,
-   "regions": []
+   "regions": [],
+   "carried_over": true
   },
   {
    "title": "Recruitment of various Group A S&T and Non S&T posts in C-DAC",
@@ -720,17 +631,6 @@
    "title": "Nov 2026 Vacancy for the position of DMD in SIDBI",
    "context": "18 Nov 2026 Vacancy for the position of DMD in SIDBI",
    "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-DMD-SIDBI-1.pdf",
-   "source": "FSIB",
-   "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Nov 2026 Vacancy for the position of CMD in AICIL",
-   "context": "17 Nov 2026 Vacancy for the position of CMD in AICIL",
-   "url": "https://fsib.org.in/wp-content/uploads/2026/11/Detailed-Advertisement-for-CMD-AICIL-1.pdf",
    "source": "FSIB",
    "category": "bank",
    "first_seen": "2026-12-24",
@@ -1663,19 +1563,6 @@
    ]
   },
   {
-   "title": "Senior Lead Application Developer",
-   "context": "Senior Lead Application Developer - Hyderabad, Telangana | Full Time",
-   "url": "https://careers.npci.org.in/jobs/Careers/190737000005860294/Senior-Lead-Application-Developer?source=CareerSite",
-   "source": "NPCI careers",
-   "category": "tech",
-   "first_seen": "2026-12-31",
-   "closing": null,
-   "exam": false,
-   "regions": [
-    "Hyderabad"
-   ]
-  },
-  {
    "title": "Associate SRM Operations",
    "context": "Associate SRM Operations - Mumbai, Maharashtra | Full Time",
    "url": "https://careers.npci.org.in/jobs/Careers/190737000005602252/Associate-SRM-Operations?source=CareerSite",
@@ -2264,61 +2151,6 @@
    "url": "https://sbi.co.in/documents/77530/52947104/FINAL+ADVERTISEMENT_CRPD_SCO_2025-26_05_IAD.pdf/2b0e8958-29e3-4a98-69f4-605511cf76ab?t=1752210053818",
    "source": "SBI careers",
    "category": "bank",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "GST Nodal Officers",
-   "context": "GST Nodal Officers",
-   "url": "https://www.stpi.in/en/gst-nodal-officers",
-   "source": "STPI vacancies",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Public and Staff Grievance Officers",
-   "context": "Public and Staff Grievance Officers",
-   "url": "https://www.stpi.in/en/public-and-staff-grievance-officers",
-   "source": "STPI vacancies",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Director General - STPI",
-   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
-   "url": "https://www.stpi.in/en/director-general-stpi",
-   "source": "STPI vacancies",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "Chief Vigilance Officer (CVO)",
-   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
-   "url": "https://www.stpi.in/en/cvo",
-   "source": "STPI vacancies",
-   "category": "tech",
-   "first_seen": "2026-12-24",
-   "closing": null,
-   "exam": false,
-   "regions": []
-  },
-  {
-   "title": "STPI Jurisdictional Directors",
-   "context": "Know your ministers Governing Council Director General - STPI Chief Vigilance Officer (CVO) Management Structure STPI Jurisdictional Directors",
-   "url": "https://www.stpi.in/en/stpi-jurisdictional-directors",
-   "source": "STPI vacancies",
-   "category": "tech",
    "first_seen": "2026-12-24",
    "closing": null,
    "exam": false,

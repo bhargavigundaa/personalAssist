@@ -5390,6 +5390,25 @@
   "tier": "listed",
   "url": "https://www.stpi.in/en/stpi-jurisdictional-directors"
  },
+ "b90ee90d08581eec3cbcc4daa375cf138e09c527": {
+  "baseline": false,
+  "category": "bank",
+  "closing": null,
+  "first_seen": "2027-01-02",
+  "flags": [
+   "closing date not found"
+  ],
+  "matched": [
+   "",
+   "IT",
+   "Manager"
+  ],
+  "score": 2,
+  "source": "UCO Bank",
+  "text": "Web Information Manager Prashant Kumar Singh( IT Officer) VisitorCounter Site Visitors: 150595509 \u00a9 2026 All Rights Reserved Powered by PECS on Liferay DXP",
+  "tier": "main",
+  "url": "https://www.planetecomsolutions.com/"
+ },
  "b91a8a5510708cfed9ef4e6196f35f74a5604bb4": {
   "baseline": false,
   "category": "tech",
